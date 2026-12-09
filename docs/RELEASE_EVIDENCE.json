@@ -1,0 +1,98 @@
+﻿{
+    "project":  "FinVoice AI",
+    "application_version":  "1.0",
+    "intent_model_version":  "2.2",
+    "deployment":  "synthetic_demo_prototype",
+    "languages":  [
+                      "English",
+                      "Hindi",
+                      "Bengali"
+                  ],
+    "machine_learning":  {
+                             "base_dataset_samples":  900,
+                             "development_samples":  810,
+                             "independent_challenge_samples":  90,
+                             "intent_classes":  15,
+                             "independent_accuracy_percentage":  75.56,
+                             "independent_macro_f1_percentage":  72.56,
+                             "accepted_accuracy_percentage":  91.8,
+                             "prediction_coverage_percentage":  67.78
+                         },
+    "regression":  {
+                       "total_suites":  7,
+                       "approved_suites":  7,
+                       "total_test_executions":  1206,
+                       "passed":  1206,
+                       "failed":  0,
+                       "skipped":  0,
+                       "success_rate":  100.0,
+                       "execution_time_seconds":  282.500816
+                   },
+    "database_validation":  {
+                                "original_database_unchanged":  true,
+                                "isolated_database_unchanged":  true
+                            },
+    "approval":  {
+                     "prototype_approved":  true,
+                     "production_approved":  false,
+                     "real_financial_transactions_enabled":  false
+                 },
+    "suites":  [
+                   {
+                       "suite":  "legacy_backend_regression",
+                       "total":  949,
+                       "passed":  949,
+                       "failed":  0,
+                       "skipped":  0,
+                       "approved":  true
+                   },
+                   {
+                       "suite":  "application_unit_tests",
+                       "total":  103,
+                       "passed":  103,
+                       "failed":  0,
+                       "skipped":  0,
+                       "approved":  true
+                   },
+                   {
+                       "suite":  "multilingual_conversation_management",
+                       "total":  6,
+                       "passed":  6,
+                       "failed":  0,
+                       "skipped":  0,
+                       "approved":  true
+                   },
+                   {
+                       "suite":  "interactive_assistant",
+                       "total":  12,
+                       "passed":  12,
+                       "failed":  0,
+                       "skipped":  0,
+                       "approved":  true
+                   },
+                   {
+                       "suite":  "muted_performance_optimization",
+                       "total":  12,
+                       "passed":  12,
+                       "failed":  0,
+                       "skipped":  0,
+                       "approved":  true
+                   },
+                   {
+                       "suite":  "end_to_end_evaluation",
+                       "total":  106,
+                       "passed":  106,
+                       "failed":  0,
+                       "skipped":  0,
+                       "approved":  true
+                   },
+                   {
+                       "suite":  "live_performance_optimization",
+                       "total":  18,
+                       "passed":  18,
+                       "failed":  0,
+                       "skipped":  0,
+                       "approved":  true
+                   }
+               ]
+}

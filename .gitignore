@@ -1,0 +1,89 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# FINVOICE AI RELEASE EXCLUSIONS
+# Python environment
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.egg-info/
+# Test and lint caches
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+coverage.xml
+htmlcov/
+# IDE configuration
+.vscode/
+.idea/
+.antigravity/
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+# Environment variables and local secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+credentials.json
+secrets.json
+token.json
+token.pickle
+# Generated model artifacts
+models/
+*.joblib
+*.pkl
+*.pickle
+*.safetensors
+*.onnx
+*.pt
+*.pth
+# Generated financial databases
+*.db
+*.db-wal
+*.db-shm
+*.db-journal
+*.sqlite
+*.sqlite3
+*.sqlite-wal
+*.sqlite-shm
+# Audio recordings and runtime speech
+audio/
+*.wav
+*.mp3
+*.flac
+*.ogg
+*.m4a
+# Generated reports and temporary files
+reports/
+logs/
+runtime_temp/
+temp/
+tmp/
+*.log
+*.tmp
+*.bak
+*.backup
+README.backup.md
+# Build output
+build/
+dist/
+# Encoding repair backups
+*.encoding_backup
+
+# Encoding repair backups
+*.encoding_backup

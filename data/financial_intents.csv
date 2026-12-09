@@ -1,0 +1,226 @@
+﻿text,intent,language
+नमस्कार,greeting,hi
+Connect me to a support executive,human_agent,en
+Check my loan application status,loan_status,en
+আবার দেখা হবে,goodbye,bn
+আয়ের প্রমাণ কি দরকার,loan_documents,bn
+Play a song,out_of_scope,en
+Transfer me to a representative,human_agent,en
+মাসিক কিস্তি কত হবে,emi_calculation,bn
+আমার থেকে ভুল চার্জ নেওয়া হয়েছে,complaint,bn
+আমি অভিযোগ জানাতে চাই,complaint,bn
+ब्याज दर फिक्स है या फ्लोटिंग,interest_rate,hi
+I need a personal loan,personal_loan,en
+अलविदा,goodbye,hi
+আমার ব্যক্তিগত ঋণ দরকার,personal_loan,bn
+I want a gold loan,gold_loan,en
+Am I eligible for a loan,loan_eligibility,en
+What is the interest rate,interest_rate,en
+আমার ঋণে সমস্যা হয়েছে,complaint,bn
+কিস্তির পেমেন্ট স্ট্যাটাস দেখুন,emi_status,bn
+I want to register a complaint,complaint,en
+Show me the EMI calculator,emi_calculation,en
+I want to borrow money for personal expenses,personal_loan,en
+My payment was incorrectly recorded,complaint,en
+What are the prepayment charges,loan_foreclosure,en
+मेरी किस्त का स्टेटस बताइए,emi_status,hi
+एक लाख की ईएमआई निकालिए,emi_calculation,hi
+সাপোর্ট এজেন্টের সঙ্গে কথা বলব,human_agent,bn
+मेरा भुगतान गलत दर्ज हुआ,complaint,hi
+ক্রিকেটের স্কোর কত,out_of_scope,bn
+আমার মাসিক কিস্তি সফল হয়েছে কি,emi_status,bn
+আমার বকেয়া কিস্তি কত,payment_due,bn
+Calculate my monthly EMI,emi_calculation,en
+How can I apply for a personal loan,personal_loan,en
+Have a nice day,goodbye,en
+धन्यवाद,goodbye,hi
+আমার কোনো বকেয়া আছে কি,payment_due,bn
+Goodbye,goodbye,en
+अगला भुगतान कब करना है,payment_due,hi
+ईएमआई की अंतिम तारीख बताइए,payment_due,hi
+लोन दस्तावेजों की सूची बताइए,loan_documents,hi
+क्या पहचान पत्र जरूरी है,loan_documents,hi
+Book a movie ticket,out_of_scope,en
+क्या आय प्रमाण जरूरी है,loan_documents,hi
+আজকের আবহাওয়া কেমন,out_of_scope,bn
+ऋण के लिए कौन से कागज लगेंगे,loan_documents,hi
+পুরো ঋণ পরিশোধ করতে চাই,loan_foreclosure,bn
+वार्षिक ब्याज दर बताइए,interest_rate,hi
+আমি কি ঋণের জন্য যোগ্য,loan_eligibility,bn
+Is my loan application pending,loan_status,en
+लोन आवेदन ट्रैक करें,loan_status,hi
+কথোপকথন শেষ করুন,goodbye,bn
+ईएमआई कैलकुलेटर दिखाइए,emi_calculation,hi
+Show my EMI payment history,emi_status,en
+क्या पिछला भुगतान मिला,emi_status,hi
+পরবর্তী কিস্তি কবে দিতে হবে,payment_due,bn
+गोल्ड लोन के बारे में बताइए,gold_loan,hi
+क्या आप पर्सनल लोन देते हैं,personal_loan,hi
+পরবর্তী পেমেন্ট কবে করতে হবে,payment_due,bn
+Let me talk to a real person,human_agent,en
+আমাকে কর্মকর্তার সঙ্গে যুক্ত করুন,human_agent,bn
+নমস্কার,greeting,bn
+कितने प्रतिशत ब्याज देना होगा,interest_rate,hi
+আপনারা কি পার্সোনাল লোন দেন,personal_loan,bn
+Do you provide personal loans,personal_loan,en
+What is my outstanding installment,payment_due,en
+लोन पर कितना ब्याज लगेगा,interest_rate,hi
+সুদের হার স্থির না পরিবর্তনশীল,interest_rate,bn
+नमस्ते,greeting,hi
+ঋণের যোগ্যতার শর্ত কী,loan_eligibility,bn
+क्या मेरा कोई भुगतान बाकी है,payment_due,hi
+Which papers are needed for a loan,loan_documents,en
+What documents are required,loan_documents,en
+ब्याज दर कितनी है,interest_rate,hi
+लोन के लिए कौन से दस्तावेज चाहिए,loan_documents,hi
+একজন প্রতিনিধির সঙ্গে কথা বলতে চাই,human_agent,bn
+সিনেমার টিকিট বুক করুন,out_of_scope,bn
+Can I borrow money against gold,gold_loan,en
+আপনি কেমন আছেন,greeting,bn
+मुझे गोल्ड लोन चाहिए,gold_loan,hi
+ব্যক্তিগত খরচের জন্য ঋণ চাই,personal_loan,bn
+গোল্ড লোন কীভাবে কাজ করে,gold_loan,bn
+मेरे लोन का स्टेटस बताइए,loan_status,hi
+मेरी बकाया किस्त कितनी है,payment_due,hi
+I want to repay the full loan,loan_foreclosure,en
+लोन की पात्रता क्या है,loan_eligibility,hi
+I want to speak to customer care,human_agent,en
+Connect me to a human agent,human_agent,en
+How much will my installment be,emi_calculation,en
+সোনা বন্ধক রেখে ঋণ পাব কি,gold_loan,bn
+क्या मेरी ईएमआई जमा हो गई,emi_status,hi
+Is income proof necessary,loan_documents,en
+I want to estimate monthly repayments,emi_calculation,en
+लोन फोरक्लोजर कैसे करें,loan_foreclosure,hi
+পার্সোনাল লোন কীভাবে পাব,personal_loan,bn
+বিদায়,goodbye,bn
+प्रतिनिधि से संपर्क कराइए,human_agent,hi
+क्या मेरा लोन मंजूर हुआ,loan_status,hi
+Hello,greeting,en
+Hi there,greeting,en
+Calculate EMI for one lakh rupees,emi_calculation,en
+What are the eligibility criteria,loan_eligibility,en
+আমার ইএমআই জমা হয়েছে কি,emi_status,bn
+When should I pay my next installment,payment_due,en
+Do I need identity proof,loan_documents,en
+আগাম পরিশোধের চার্জ কত,loan_foreclosure,bn
+Has my EMI been paid,emi_status,en
+আমার ইএমআই হিসাব করুন,emi_calculation,bn
+बकाया राशि का भुगतान करना है,loan_foreclosure,hi
+Can I close my loan early,loan_foreclosure,en
+ईएमआई भुगतान का इतिहास दिखाइए,emi_status,hi
+सोने पर लोन कैसे मिलेगा,gold_loan,hi
+ঋণের আবেদন ট্র্যাক করুন,loan_status,bn
+How much interest do you charge,interest_rate,en
+व्यक्तिगत ऋण के बारे में बताइए,personal_loan,hi
+ঋণের জন্য কোন কাগজ লাগবে,loan_documents,bn
+पूरा लोन चुकाना चाहता हूं,loan_foreclosure,hi
+Can I pledge my jewellery,gold_loan,en
+শুভ সকাল,greeting,bn
+गाना चलाओ,out_of_scope,hi
+আমার পেমেন্ট ভুলভাবে নথিভুক্ত হয়েছে,complaint,bn
+सुप्रभात,greeting,hi
+ব্যক্তিগত ঋণ সম্পর্কে বলুন,personal_loan,bn
+Tell me the loan document checklist,loan_documents,en
+क्रिकेट का स्कोर क्या है,out_of_scope,hi
+मुझे चुटकुला सुनाओ,out_of_scope,hi
+Can I settle the remaining balance,loan_foreclosure,en
+How are you,greeting,en
+Track my loan application,loan_status,en
+How does a gold loan work,gold_loan,en
+ঋণ ফোরক্লোজার কীভাবে করব,loan_foreclosure,bn
+Tell me the annual loan rate,interest_rate,en
+मेरा लोन कब स्वीकृत होगा,loan_status,hi
+What is today's weather,out_of_scope,en
+मुझे शिकायत दर्ज करनी है,complaint,hi
+সুদের হার কত,interest_rate,bn
+मुझसे गलत शुल्क लिया गया,complaint,hi
+What percentage of interest applies,interest_rate,en
+সোনার বিপরীতে ঋণ সম্পর্কে বলুন,gold_loan,bn
+পরিচয়পত্র কি প্রয়োজন,loan_documents,bn
+আমার গোল্ড লোন দরকার,gold_loan,bn
+When will my loan be sanctioned,loan_status,en
+मुझे निजी खर्च के लिए लोन चाहिए,personal_loan,hi
+I was charged an incorrect fee,complaint,en
+বাকি টাকা মিটিয়ে দিতে চাই,loan_foreclosure,bn
+मासिक किस्त कितनी होगी,emi_calculation,hi
+सोने के बदले ऋण चाहिए,gold_loan,hi
+फिल्म की टिकट बुक करो,out_of_scope,hi
+What is the minimum age for a loan,loan_eligibility,en
+Was my monthly installment successful,emi_status,en
+मेरे लोन में समस्या है,complaint,hi
+গয়না বন্ধক রাখতে চাই,gold_loan,bn
+ঋণের জন্য কী কী নথি দরকার,loan_documents,bn
+क्या लोन जल्दी बंद कर सकता हूं,loan_foreclosure,hi
+Good evening,greeting,en
+When is my next payment due,payment_due,en
+क्या नौकरी करने वाले को लोन मिलेगा,loan_eligibility,hi
+আমার ঋণ কবে অনুমোদিত হবে,loan_status,bn
+आपका दिन शुभ हो,goodbye,hi
+कस्टमर केयर से जोड़िए,human_agent,hi
+আপনার দিন ভালো কাটুক,goodbye,bn
+What income is required to qualify,loan_eligibility,en
+मेरी ईएमआई की गणना करें,emi_calculation,hi
+Tell me about loans against gold,gold_loan,en
+आप कैसे हैं,greeting,hi
+अगली किस्त कब देनी है,payment_due,hi
+Check my installment payment status,emi_status,en
+मासिक भुगतान का अनुमान बताइए,emi_calculation,hi
+End the conversation,goodbye,en
+बातचीत समाप्त करें,goodbye,hi
+ইএমআই ক্যালকুলেটর দেখান,emi_calculation,bn
+हेलो,greeting,hi
+হ্যালো,greeting,bn
+ঋণের জন্য কত আয় দরকার,loan_eligibility,bn
+একজন মানুষের সঙ্গে কথা বলতে চাই,human_agent,bn
+আমার ঋণ অনুমোদিত হয়েছে কি,loan_status,bn
+Tell me about unsecured loans,personal_loan,en
+I have a problem with my loan,complaint,en
+বার্ষিক সুদের হার বলুন,interest_rate,bn
+Thank you,goodbye,en
+আমার আবেদন কি অপেক্ষায় আছে,loan_status,bn
+मुझे किसी अधिकारी से बात करनी है,human_agent,hi
+ধন্যবাদ,goodbye,bn
+Is the interest fixed or floating,interest_rate,en
+लोन के लिए कितनी आय चाहिए,loan_eligibility,hi
+Do I have any overdue payments,payment_due,en
+क्या मैं लोन के लिए पात्र हूं,loan_eligibility,hi
+मैं सेवा से संतुष्ट नहीं हूं,complaint,hi
+একটি কৌতুক বলুন,out_of_scope,bn
+See you later,goodbye,en
+I am unhappy with the service,complaint,en
+চাকরি করলে ঋণ পাওয়া যাবে কি,loan_eligibility,bn
+Can a salaried employee get a loan,loan_eligibility,en
+মাসিক পরিশোধের হিসাব দিন,emi_calculation,bn
+पर्सनल लोन कैसे मिलेगा,personal_loan,hi
+ঋণের জন্য ন্যূনতম বয়স কত,loan_eligibility,bn
+আমি কি ঋণ আগেই বন্ধ করতে পারি,loan_foreclosure,bn
+आज मौसम कैसा है,out_of_scope,hi
+किसी इंसान से बात कराइए,human_agent,hi
+কাস্টমার কেয়ারে সংযোগ করুন,human_agent,bn
+क्या मेरा आवेदन लंबित है,loan_status,hi
+क्या गहने गिरवी रख सकते हैं,gold_loan,hi
+प्रीपेमेंट शुल्क कितना है,loan_foreclosure,hi
+Tell me a joke,out_of_scope,en
+Good morning,greeting,en
+लोन के लिए न्यूनतम उम्र क्या है,loan_eligibility,hi
+ঋণের নথির তালিকা দিন,loan_documents,bn
+আমার ঋণের স্ট্যাটাস দেখুন,loan_status,bn
+How do I foreclose my loan,loan_foreclosure,en
+কিস্তির পেমেন্ট ইতিহাস দেখান,emi_status,bn
+क्या मेरी किस्त सफल रही,emi_status,hi
+ইএমআই দেওয়ার শেষ তারিখ বলুন,payment_due,bn
+এক লক্ষ টাকার ইএমআই কত,emi_calculation,bn
+फिर मिलेंगे,goodbye,hi
+কত শতাংশ সুদ লাগবে,interest_rate,bn
+What is the cricket score,out_of_scope,en
+Has my loan been approved,loan_status,en
+একটি গান চালান,out_of_scope,bn
+मुझे पर्सनल लोन चाहिए,personal_loan,hi
+सपोर्ट एजेंट से बात करनी है,human_agent,hi
+ঋণে কত সুদ দিতে হবে,interest_rate,bn
+Tell me my EMI due date,payment_due,en
+শুভ সন্ধ্যা,greeting,bn
+Did you receive my last payment,emi_status,en
+আমি পরিষেবায় সন্তুষ্ট নই,complaint,bn
+আমার শেষ পেমেন্ট পেয়েছেন কি,emi_status,bn
