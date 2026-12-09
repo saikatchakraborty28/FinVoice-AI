@@ -751,3 +751,4 @@ Assistant Prototype**
 - [Application Demonstration Guide](docs/DEMO_GUIDE.md)
 - [Release Notes](CHANGELOG.md)
 - [Verified Evaluation Evidence](docs/RELEASE_EVIDENCE.json)
+- [Final Project Completion Report](docs/PROJECT_COMPLETION_REPORT.md)
