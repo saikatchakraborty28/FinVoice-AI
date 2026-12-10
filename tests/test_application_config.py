@@ -49,6 +49,9 @@ def test_default_configuration():
     assert config.speech_enabled is True
     assert config.online_public_tts_enabled is True
     assert config.online_private_tts_enabled is False
+    assert config.private_text_only is True
+    assert config.private_offline_tts_enabled is False
+    assert ApplicationConfig(private_text_only=False).private_text_only is True
     assert config.financial_transactions_enabled is False
     assert config.synthetic_demo_only is True
 
@@ -80,7 +83,7 @@ def test_supported_input_modes(mode):
 @pytest.mark.parametrize(
     ("argument", "expected"),
     [
-        ("--offline", (True, False, True)),
+        ("--offline", (True, False, False)),
         ("--mute", (False, False, False)),
         ("--private-text-only", (True, True, False)),
     ],

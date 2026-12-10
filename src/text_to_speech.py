@@ -1,7 +1,6 @@
 import asyncio
 import tempfile
 from pathlib import Path
-from subprocess import SubprocessError
 from uuid import uuid4
 
 import edge_tts
@@ -11,8 +10,6 @@ import soundfile as sf
 from aiohttp import ClientError
 from edge_tts.exceptions import EdgeTTSException
 
-from check_tts_environment import find_espeak, run_engine
-
 ROOT = Path(__file__).resolve().parents[1]
 RUNTIME_DIR = ROOT / "audio" / "tts_runtime"
 MAX_TEXT_LENGTH = 600
@@ -21,11 +18,6 @@ VOICES = {
     "en": "en-IN-NeerjaNeural",
     "hi": "hi-IN-SwaraNeural",
     "bn": "bn-IN-TanishaaNeural",
-}
-OFFLINE_SPEED = {
-    "en": 150,
-    "hi": 140,
-    "bn": 140,
 }
 
 
@@ -38,7 +30,7 @@ class TextToSpeech:
     def validate_text(text, language):
         if not isinstance(text, str):
             return False
-        if language not in VOICES:
+        if not isinstance(language, str) or language not in VOICES:
             return False
         return bool(text.strip()) and len(text) <= MAX_TEXT_LENGTH
 
@@ -86,37 +78,6 @@ class TextToSpeech:
             )
         )
 
-    @staticmethod
-    def synthesize_offline(
-        text,
-        language,
-        path,
-    ):
-        executable = find_espeak()
-        input_path = path.with_suffix(".txt")
-        try:
-            input_path.write_text(
-                text,
-                encoding="utf-8",
-            )
-            run_engine(
-                executable,
-                [
-                    "-v",
-                    language,
-                    "-s",
-                    str(OFFLINE_SPEED[language]),
-                    "-b",
-                    "1",
-                    "-f",
-                    str(input_path),
-                    "-w",
-                    str(path),
-                ],
-            )
-        finally:
-            input_path.unlink(missing_ok=True)
-
     def audio_result(
         self,
         path,
@@ -152,63 +113,39 @@ class TextToSpeech:
                 "fallback_used": False,
             }
         text = text.strip()
-        directory = Path(directory)
-        directory.mkdir(
-            parents=True,
-            exist_ok=True,
-        )
-        attempted_neural = self.allow_online and text in self.public_texts
-        if attempted_neural:
-            path = directory / f"{uuid4().hex}.mp3"
-            try:
-                self.synthesize_neural(
-                    text,
-                    language,
-                    path,
-                )
-                return self.audio_result(
-                    path,
-                    language,
-                    "edge-neural",
-                    False,
-                )
-            except (
-                ClientError,
-                EdgeTTSException,
-                OSError,
-                RuntimeError,
-                ValueError,
-                sf.SoundFileError,
-            ):
-                path.unlink(missing_ok=True)
-        path = directory / f"{uuid4().hex}.wav"
+        if not self.allow_online:
+            return self.text_fallback(language, "online_speech_disabled")
+        if text not in self.public_texts:
+            return self.text_fallback(language, "private_or_unapproved_text")
+
+        path = Path(directory) / f"{uuid4().hex}.mp3"
         try:
-            self.synthesize_offline(
-                text,
-                language,
-                path,
-            )
-            return self.audio_result(
-                path,
-                language,
-                "espeak-ng",
-                attempted_neural,
-            )
+            path.parent.mkdir(parents=True, exist_ok=True)
+            self.synthesize_neural(text, language, path)
+            return self.audio_result(path, language, "edge-neural", False)
         except (
-            SubprocessError,
+            ClientError,
+            EdgeTTSException,
             OSError,
             RuntimeError,
             ValueError,
             sf.SoundFileError,
         ):
-            path.unlink(missing_ok=True)
-            return {
-                "status": "text_fallback",
-                "reason": "offline_synthesis_unavailable",
-                "language": language,
-                "engine": None,
-                "fallback_used": attempted_neural,
-            }
+            try:
+                path.unlink(missing_ok=True)
+            except OSError:
+                pass
+            return self.text_fallback(language, "speech_synthesis_failed")
+
+    @staticmethod
+    def text_fallback(language, reason):
+        return {
+            "status": "text_fallback",
+            "reason": reason,
+            "language": language,
+            "engine": None,
+            "fallback_used": True,
+        }
 
     def play(self, path):
         try:
@@ -229,24 +166,21 @@ class TextToSpeech:
             return False
 
     def speak(self, text, language):
-        RUNTIME_DIR.mkdir(
-            parents=True,
-            exist_ok=True,
-        )
-        with tempfile.TemporaryDirectory(
-            dir=RUNTIME_DIR,
-        ) as directory:
-            result = self.synthesize(
-                text,
-                language,
-                directory,
-            )
-            if result["status"] == "success":
-                result["played"] = self.play(result["path"])
-                result.pop("path")
-                if not result["played"]:
-                    result["status"] = "text_fallback"
-                    result["reason"] = "playback_failed"
-            else:
-                result["played"] = False
-            return result
+        try:
+            RUNTIME_DIR.mkdir(parents=True, exist_ok=True)
+            with tempfile.TemporaryDirectory(dir=RUNTIME_DIR) as directory:
+                result = self.synthesize(text, language, directory)
+                if result["status"] != "success":
+                    return {**result, "played": False}
+                played = self.play(result.pop("path"))
+                if not played:
+                    return {
+                        **self.text_fallback(language, "playback_failed"),
+                        "played": False,
+                    }
+                return {**result, "played": True}
+        except OSError:
+            return {
+                **self.text_fallback(language, "audio_storage_unavailable"),
+                "played": False,
+            }

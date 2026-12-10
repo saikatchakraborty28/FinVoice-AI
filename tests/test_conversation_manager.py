@@ -79,11 +79,8 @@ class FakeTTS:
     def speak(self, text, language):
         self.calls.append((text, language))
 
-        engine = (
-            "edge-neural"
-            if self.allow_online and text in self.public_texts
-            else "espeak-ng"
-        )
+        assert self.allow_online and text in self.public_texts
+        engine = "edge-neural"
 
         return {
             "status": "success",
@@ -183,7 +180,7 @@ def test_public_knowledge_neural_summary(language):
         {"next_action": "request_verification"},
     ],
 )
-def test_unapproved_business_metadata_stays_offline(overrides):
+def test_unapproved_business_metadata_stays_text_only(overrides):
     manager = make_manager()
 
     manager.assistant.overrides.update(overrides)
@@ -193,13 +190,13 @@ def test_unapproved_business_metadata_stays_offline(overrides):
         language="en",
     )
 
-    assert result["speech"]["status"] == "success"
-    assert result["speech"]["engine"] == "espeak-ng"
+    assert result["speech"]["status"] == "skipped"
+    assert result["speech"]["engine"] is None
 
     assert result["speech"]["speech_content_type"] == "private_or_unapproved"
 
     assert manager._public_tts is None
-    assert manager._offline_tts.allow_online is False
+    assert manager._offline_tts is None
 
 
 # =========================================================
@@ -371,7 +368,7 @@ def test_public_confirmation_neural_speech(
 
 
 @pytest.mark.parametrize("language", ["hi", "bn"])
-def test_modified_confirmation_response_stays_offline(
+def test_modified_confirmation_response_stays_text_only(
     language,
 ):
     manager = make_manager()
@@ -394,15 +391,12 @@ def test_modified_confirmation_response_stays_offline(
         language=language,
     )
 
-    assert result["speech"]["status"] == "success"
-    assert result["speech"]["engine"] == "espeak-ng"
+    assert result["speech"]["status"] == "skipped"
+    assert result["speech"]["engine"] is None
 
     assert result["speech"]["speech_content_type"] == "private_or_unapproved"
 
     assert manager._public_tts is None
-    assert manager._offline_tts.allow_online is False
+    assert manager._offline_tts is None
 
-    assert manager._offline_tts.calls[-1] == (
-        modified_response,
-        language,
-    )
+    assert result["business_result"]["response"] == modified_response

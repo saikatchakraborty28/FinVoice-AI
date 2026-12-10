@@ -1,152 +1,68 @@
 import json
-import os
-import shutil
-import subprocess
 import tempfile
 import time
-import wave
+from importlib.metadata import version as version_of
 from pathlib import Path
+
+from text_to_speech import VOICES, TextToSpeech
 
 ROOT = Path(__file__).resolve().parents[1]
 AUDIO_DIR = ROOT / "audio" / "tts_demo"
 REPORT_DIR = ROOT / "reports" / "tts"
-VOICE_CONFIG = {
-    "en": {
-        "voice": "en",
-        "speed": 150,
-        "text": ("Welcome to FinVoice AI. How can I assist you today?"),
-    },
-    "hi": {
-        "voice": "hi",
-        "speed": 140,
-        "text": ("फिनवॉइस एआई में आपका स्वागत है। मैं आपकी कैसे सहायता कर सकता हूँ?"),
-    },
-    "bn": {
-        "voice": "bn",
-        "speed": 140,
-        "text": ("ফিনভয়েস এআইতে আপনাকে স্বাগতম। আমি আপনাকে কীভাবে সাহায্য করতে পারি?"),
-    },
+
+PUBLIC_SAMPLES = {
+    "en": "Welcome to FinVoice AI. How can I assist you today?",
+    "hi": "फिनवॉइस एआई में आपका स्वागत है। मैं आपकी कैसे सहायता कर सकता हूँ?",
+    "bn": "ফিনভয়েস এআইতে আপনাকে স্বাগতম। আমি আপনাকে কীভাবে সাহায্য করতে পারি?",
 }
 
 
-def find_espeak():
-    configured = os.environ.get("FINVOICE_ESPEAK_PATH")
-    if configured and Path(configured).is_file():
-        return Path(configured)
-    executable = shutil.which("espeak-ng")
-    if executable:
-        return Path(executable)
-    for variable in ("ProgramFiles", "ProgramFiles(x86)"):
-        directory = os.environ.get(variable)
-        if not directory:
-            continue
-        candidate = Path(directory) / "eSpeak NG" / "espeak-ng.exe"
-        if candidate.is_file():
-            return candidate
-    raise FileNotFoundError("eSpeak NG not found. Configure FINVOICE_ESPEAK_PATH.")
+def test_language(service, language, text):
+    print(f"\nTEST LANGUAGE: {language}")
+    output = AUDIO_DIR / f"demo_{language}.mp3"
+    started = time.perf_counter()
+    with tempfile.TemporaryDirectory(dir=AUDIO_DIR, prefix="tts_") as directory:
+        result = service.synthesize(text, language, directory)
+        passed = (
+            result.get("status") == "success"
+            and result.get("engine") == "edge-neural"
+            and result.get("duration_seconds", 0) > 0
+            and result.get("sample_rate", 0) > 0
+        )
+        if passed:
+            Path(result["path"]).replace(output)
 
-
-def run_engine(executable, arguments):
-    return subprocess.run(
-        [str(executable), *arguments],
-        capture_output=True,
-        text=True,
-        encoding="utf-8",
-        errors="replace",
-        timeout=30,
-        check=True,
-    )
-
-
-def validate_wav(path):
-    with wave.open(str(path), "rb") as audio:
-        channels = audio.getnchannels()
-        sample_rate = audio.getframerate()
-        frames = audio.getnframes()
-        sample_width = audio.getsampwidth()
-        payload = audio.readframes(frames)
-    duration = frames / sample_rate if sample_rate > 0 else 0
-    passed = (
-        channels >= 1
-        and sample_rate > 0
-        and frames > 0
-        and sample_width == 2
-        and duration > 0
-        and any(payload)
-    )
+    elapsed = time.perf_counter() - started
+    status = "PASS" if passed else "FAIL"
+    print(f"[{status}] Neural synthesis: {VOICES[language]}")
+    if passed:
+        print(f"Audio saved: {output}")
+        print(f"Duration: {result['duration_seconds']} seconds")
+    else:
+        print(f"Reason: {result.get('reason', 'invalid_neural_audio')}")
+    print(f"Synthesis time: {elapsed:.3f} seconds")
     return {
-        "channels": channels,
-        "sample_rate": sample_rate,
-        "sample_width": sample_width,
-        "duration_seconds": round(duration, 3),
-        "file_size_bytes": path.stat().st_size,
-        "nonempty_audio": bool(payload),
+        "language": language,
+        "voice": VOICES[language],
+        "engine": result.get("engine"),
+        "status": result.get("status"),
+        "reason": result.get("reason"),
+        "sample_rate": result.get("sample_rate"),
+        "duration_seconds": result.get("duration_seconds", 0),
+        "file": str(output.relative_to(ROOT)) if passed else None,
+        "file_size_bytes": output.stat().st_size if passed else 0,
+        "nonempty_audio": passed,
+        "synthesis_time_seconds": round(elapsed, 4),
         "passed": passed,
     }
-
-
-def test_language(executable, language, config):
-    print(f"\nTEST LANGUAGE: {language}")
-    output = AUDIO_DIR / f"demo_{language}.wav"
-    output.unlink(missing_ok=True)
-    started = time.perf_counter()
-    with tempfile.TemporaryDirectory(
-        dir=AUDIO_DIR,
-        prefix="tts_",
-    ) as directory:
-        input_file = Path(directory) / "input.txt"
-        input_file.write_text(
-            config["text"],
-            encoding="utf-8",
-        )
-        run_engine(
-            executable,
-            [
-                "-v",
-                config["voice"],
-                "-s",
-                str(config["speed"]),
-                "-b",
-                "1",
-                "-f",
-                str(input_file),
-                "-w",
-                str(output),
-            ],
-        )
-    elapsed = time.perf_counter() - started
-    result = validate_wav(output)
-    result.update(
-        {
-            "language": language,
-            "voice": config["voice"],
-            "speed": config["speed"],
-            "file": str(output.relative_to(ROOT)),
-            "synthesis_time_seconds": round(elapsed, 4),
-        }
-    )
-    status = "PASS" if result["passed"] else "FAIL"
-    print(f"[{status}] Speech synthesis completed")
-    print(f"Voice: {config['voice']}")
-    print(f"Duration: {result['duration_seconds']} seconds")
-    print(f"Sample rate: {result['sample_rate']} Hz")
-    print(f"Synthesis time: {elapsed:.3f} seconds")
-    print(f"Audio saved: {output}")
-    return result
 
 
 def main():
     print("=" * 65)
     print("FINVOICE AI - TTS ENVIRONMENT VALIDATION")
     print("=" * 65)
-    executable = find_espeak()
-    version_result = run_engine(
-        executable,
-        ["--version"],
-    )
-    version = version_result.stdout.strip() or version_result.stderr.strip()
-    print("[PASS] eSpeak NG located")
-    print(f"Executable: {executable}")
+    version = version_of("edge-tts")
+    print("[PASS] Neural TTS package located")
     print(f"Engine version: {version}")
     AUDIO_DIR.mkdir(
         parents=True,
@@ -156,21 +72,19 @@ def main():
         parents=True,
         exist_ok=True,
     )
+    service = TextToSpeech(
+        allow_online=True,
+        public_texts=PUBLIC_SAMPLES.values(),
+    )
     results = []
-    for language, config in VOICE_CONFIG.items():
+    for language, text in PUBLIC_SAMPLES.items():
         try:
             result = test_language(
-                executable,
+                service,
                 language,
-                config,
+                text,
             )
-        except (
-            OSError,
-            ValueError,
-            EOFError,
-            wave.Error,
-            subprocess.SubprocessError,
-        ) as error:
+        except (OSError, ValueError, RuntimeError) as error:
             result = {
                 "language": language,
                 "passed": False,
@@ -183,14 +97,16 @@ def main():
     report = {
         "project": "FinVoice AI",
         "task": "07.1-07.2",
-        "version": "1.0",
-        "engine": "eSpeak NG",
+        "version": "1.1",
+        "engine": "edge-neural",
         "engine_version": version,
         "configuration": {
-            "offline_synthesis": True,
-            "audio_format": "wav",
-            "languages": list(VOICE_CONFIG),
-            "cloud_api_required": False,
+            "offline_synthesis": False,
+            "private_text_only": True,
+            "fallback_engine": None,
+            "audio_format": "mp3",
+            "languages": list(PUBLIC_SAMPLES),
+            "cloud_api_required": True,
         },
         "summary": {
             "total_tests": total,

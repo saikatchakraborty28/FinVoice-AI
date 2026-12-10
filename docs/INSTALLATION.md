@@ -10,7 +10,7 @@ assistant prototype.
 The application supports English, Hindi and Bengali
 through voice and text interaction.
 
-Application version: 1.0
+Project release version: 1.1.0
 
 Deployment type: Local Python application.
 
@@ -47,7 +47,6 @@ files, temporary workspaces and reports.
 - uv package manager.
 - Windows PowerShell.
 - Git for repository management.
-- eSpeak NG for optional offline speech.
 - Working microphone and speakers.
 - Internet connectivity for online neural TTS
   and any required model downloads.
@@ -157,7 +156,10 @@ uv run python -c "import sklearn, numpy, scipy, faster_whisper, ctranslate2, sou
 ```
 
 The uv.lock file should be preserved to support
-reproducible dependency installation.
+reproducible dependency installation. After applying the V1.1.0
+package version metadata, refresh the existing lockfile with
+`uv lock` before running `uv sync --locked`. Review lockfile changes
+and re-run tests before tagging the release.
 
 ---
 
@@ -270,33 +272,32 @@ working connectivity to the speech service.
 
 ---
 
-## 12. Verify Optional Offline Speech
+## 12. Verify Neural Synthesis and Text-Only Fallback
+
+Run the public synthetic voice diagnostics (internet required):
 
 ```powershell
-Get-Command espeak-ng -ErrorAction SilentlyContinue
+uv run python -u src/check_tts_environment.py
+uv run python -u src/evaluate_text_to_speech.py
 ```
 
-If the executable is available:
+The expected results are 3/3 and 18/18 respectively, including
+successful neural synthesis for all three languages and safe text-only
+fallback on timeout or disabled online speech.
+
+No offline speech engine is required. Private responses always remain
+text-only, independently of the command-line configuration.
+
+Run the financial normalization tests and integrated TTS evaluator:
 
 ```powershell
-espeak-ng --version
+uv run pytest tests/test_financial_text_normalizer.py tests/test_normalized_tts.py -q --junitxml=reports/tts/tts_regression_report.xml
+uv run python -u src/evaluate_normalized_tts.py
 ```
 
-Inspect language voices:
-
-```powershell
-espeak-ng --voices=en
-espeak-ng --voices=hi
-espeak-ng --voices=bn
-```
-
-If eSpeak NG is installed but its command is not
-recognized, verify the installation directory
-and Windows PATH configuration.
-
-Private responses may use offline speech or
-text according to application settings.
-
+Expected: 82 automated cases and 100 total integrated TTS checks.
+Confirm public listening checks only when the pronunciation and voice
+quality are correct. Private samples do not require audio confirmation.
 ---
 
 ## 13. Start the Application
@@ -365,17 +366,22 @@ uv run python -u src/optimized_assistant.py --language auto
 uv run python -u src/optimized_assistant.py --input-mode text --mute
 ```
 
-### Offline Speech Mode
+### Offline Text-Only Mode
 
 ```powershell
 uv run python -u src/optimized_assistant.py --offline
 ```
+
+Offline mode skips all speech output, including cached audio.
 
 ### Private Text-Only Mode
 
 ```powershell
 uv run python -u src/optimized_assistant.py --private-text-only
 ```
+
+The flag is retained for backwards compatibility. Private/unapproved
+responses are always text-only, even without this flag.
 
 ---
 
@@ -422,8 +428,8 @@ neural speech evaluation:
 uv run python -u src/run_final_regression.py --live
 ```
 
-The final live regression originally completed
-in approximately 4 minutes and 42.5 seconds.
+The V1.1.0 final live regression completed in approximately
+4 minutes and 52.2 seconds.
 
 Execution time varies depending on hardware,
 network connectivity and audio playback.
@@ -480,7 +486,7 @@ metadata and should be reviewed before sharing.
 | Recording too quiet | Check microphone settings and distance |
 | Incorrect transcription | Reject the transcription and repeat or type the question |
 | Neural speech unavailable | Check connectivity or use muted mode |
-| Offline speech unavailable | Verify eSpeak NG installation |
+| Offline mode has no audio | Expected behavior; continue using text or use default online neural mode |
 | Customer verification fails | Use only the configured synthetic demo credentials |
 | Pending workflow blocks a new query | Use /cancel |
 | Incorrect selected language | Use the appropriate /lang command |
@@ -504,8 +510,8 @@ Do not provide actual:
 Only approved public response content is eligible
 for online neural speech generation.
 
-Private financial responses are restricted to
-offline speech or text according to configuration.
+Private financial responses are always text-only. No private content
+is sent for speech synthesis or stored as cached speech.
 
 Financial transaction execution remains disabled.
 

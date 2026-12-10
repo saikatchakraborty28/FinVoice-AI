@@ -378,8 +378,7 @@ class OptimizedConversationManager(ConversationManager):
                 business_result["language"],
             )
 
-        # Preserve the existing offline, private,
-        # and speech configuration safeguards.
+        # Preserve text-only fallback and privacy safeguards.
 
         return super().speak_response(business_result)
 

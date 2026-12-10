@@ -27,15 +27,6 @@ class NormalizedTextToSpeech(TextToSpeech):
             path,
         )
 
-    def synthesize_offline(self, text, language, path):
-        spoken_text = self.prepare_speech(text, language)
-
-        return super().synthesize_offline(
-            spoken_text,
-            language,
-            path,
-        )
-
 
 PUBLIC_DEMO_SAMPLES = {
     "en": (

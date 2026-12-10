@@ -3,7 +3,51 @@
 
 All notable project changes are documented here.
 
-## Version 1.0 — Prototype Release
+## Version 1.1.0 — Neural-Only Prototype Release
+
+Validation date: 2026-12-10
+
+Release status: Prototype approved; local Git tag pending.
+
+### Changed
+
+- Edge Neural TTS is the only speech backend for approved public content.
+- English, Hindi and Bengali neural voices are retained.
+- Private or unapproved responses, neural timeout, offline mode and
+  playback failure remain text-only.
+- The private text-only policy is mandatory; the existing CLI flag is
+  retained for compatibility.
+- Public neural audio caching and financial pronunciation normalization
+  remain active for eligible speech.
+- Environment diagnostics and TTS evaluators use the new policy.
+- Older robotic speech fallback is removed from the application and
+  legacy TTS validation scripts.
+- Package version metadata is updated to 1.1.0; internal component
+  and report schema versions may remain unchanged.
+
+### Validation
+
+| Metric | Result |
+|---|---:|
+| Full pytest suite | 440/440 |
+| Neural environment | 3/3 |
+| Neural TTS service | 18/18 |
+| Integrated TTS evaluation | 100/100 |
+| Unified regression suites | 7/7 |
+| Final regression test executions | 1,206/1,206 |
+| Failed or skipped final regression tests | 0 |
+| Final regression time | 292.199127 seconds |
+
+Original and isolated baseline financial databases remained unchanged.
+Model V2.2 and existing predictive metrics are unchanged; no model
+retraining was performed. Counts may overlap across suites.
+
+The release remains a synthetic demonstration prototype. Real
+financial transactions are disabled; production deployment is not approved.
+
+---
+
+## Version 1.0 — Prototype Release (Historical)
 
 Release date: 2026-12-09
 

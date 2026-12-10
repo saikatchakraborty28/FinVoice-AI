@@ -66,10 +66,8 @@ class FakeTTS:
     def speak(self, text, language):
         self.calls.append((text, language))
 
-        if self.allow_online and text in self.public_texts:
-            engine = "edge-neural"
-        else:
-            engine = "espeak-ng"
+        assert self.allow_online and text in self.public_texts
+        engine = "edge-neural"
 
         return {
             "status": "success",
@@ -128,17 +126,18 @@ def test_multilingual_public_neural_speech(language):
 # =========================================================
 
 
-def test_private_response_uses_offline_speech():
+def test_private_response_stays_text_only():
     app = make_app()
 
     app.assistant.response = "Demo customer C1001 has a balance of 85000 rupees."
 
     result = app.process_text("Check my balance", "en")
 
-    assert result["speech"]["engine"] == "espeak-ng"
+    assert result["speech"]["status"] == "skipped"
+    assert result["speech"]["engine"] is None
     assert result["speech"]["public_content"] is False
     assert app._public_tts is None
-    assert app._offline_tts.allow_online is False
+    assert app._offline_tts is None
 
 
 def test_private_text_only():
@@ -171,9 +170,11 @@ def test_offline_only_public_response():
 
     result = app.process_text("Interest rate", "en")
 
-    assert result["speech"]["engine"] == "espeak-ng"
+    assert result["speech"]["status"] == "skipped"
+    assert result["speech"]["engine"] is None
+    assert result["speech"]["reason"] == "online_speech_disabled"
     assert app._public_tts is None
-    assert app._offline_tts.allow_online is False
+    assert app._offline_tts is None
 
 
 def test_unknown_response_never_sent_online():
@@ -184,7 +185,8 @@ def test_unknown_response_never_sent_online():
     result = app.process_text("Demo question", "en")
 
     assert result["speech"]["public_content"] is False
-    assert result["speech"]["engine"] == "espeak-ng"
+    assert result["speech"]["status"] == "skipped"
+    assert result["speech"]["engine"] is None
     assert app._public_tts is None
 
 

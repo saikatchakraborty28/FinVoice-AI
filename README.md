@@ -18,7 +18,7 @@ an interactive voice and text interface.
 
 | Parameter | Status |
 |---|---|
-| Application version | 1.0 |
+| Project release version | 1.1.0 |
 | Intent classification model | V2.2 |
 | Speech recognition engine | Faster-Whisper |
 | Supported languages | English, Hindi, Bengali |
@@ -28,7 +28,11 @@ an interactive voice and text interface.
 | Skipped | 0 |
 | Regression pass rate | 100% |
 | Prototype approval | Approved |
+| Speech policy | Neural-only approved public speech; text-only fallback |
 | Production deployment | Not approved |
+
+The release version is the project version; internal component banners
+and report schema versions can differ. The intent model remains V2.2.
 
 > FinVoice AI is a synthetic-data financial assistant
 > prototype. It is not affiliated with any bank or
@@ -124,7 +128,7 @@ The project focuses on:
 
 - Natural-sounding neural speech using Edge TTS.
 - English, Hindi and Bengali voice support.
-- Offline speech fallback.
+- Neural-only speech; private or unapproved responses remain text-only.
 - Approved public-response audio caching.
 - Text fallback when speech services are unavailable.
 
@@ -144,7 +148,7 @@ The project focuses on:
 | Audio recording | SoundDevice |
 | Audio processing | SoundFile, PyAV |
 | Neural text-to-speech | Edge TTS |
-| Offline text-to-speech | eSpeak NG |
+| Speech fallback | Text only (no offline speech engine) |
 | Database | SQLite |
 | Knowledge base | JSON |
 | Testing | Pytest |
@@ -176,7 +180,7 @@ flowchart TD
     M --> N
     N --> O{Speech privacy policy}
     O -->|Approved public content| P[Neural TTS and cache]
-    O -->|Private content| Q[Offline speech or text]
+    O -->|Private or unavailable speech| Q[Text only]
     P --> R[Customer response]
     Q --> R
 ```
@@ -336,9 +340,10 @@ Edge TTS using the following configured voices:
 The audio caching system stores only approved public
 response content.
 
-Private or customer-specific responses are restricted
-to local offline speech or text according to the
-application configuration.
+Private, customer-specific and unapproved responses are displayed
+as text only. No private content is synthesized or cached.
+If neural synthesis or playback fails, the response stays available
+as text. No robotic speech backend is used.
 
 Online neural speech requires internet connectivity.
 
@@ -358,8 +363,9 @@ The application includes:
 
 ### Example live benchmark
 
-The following results were obtained from an approved
-18-test live performance evaluation.
+The following historical results were obtained from an approved
+18-test live performance evaluation before the V1.1.0 upgrade.
+They are not a fresh latency benchmark for this release.
 
 | Language | Cold processing | Cached processing | Reduction |
 |---|---:|---:|---:|
@@ -461,7 +467,6 @@ and does not require an NVIDIA CUDA GPU.
 - Python.
 - uv package manager.
 - Microphone and speakers.
-- eSpeak NG for offline speech.
 - Internet connectivity for online speech and initial
   model downloads.
 
@@ -524,17 +529,22 @@ uv run python -u src/optimized_assistant.py --input-mode voice
 uv run python -u src/optimized_assistant.py --input-mode text --mute
 ```
 
-### Offline speech mode
+### Offline text-only mode
 
 ```powershell
 uv run python -u src/optimized_assistant.py --offline
 ```
+
+No speech is played in offline mode, including cached audio.
 
 ### Private text-only policy
 
 ```powershell
 uv run python -u src/optimized_assistant.py --private-text-only
 ```
+
+Private text-only output is always enforced in V1.1.0; this flag is
+retained for backwards compatibility.
 
 ---
 
@@ -606,6 +616,19 @@ Run the complete regression including live neural speech:
 uv run python -u src/run_final_regression.py --live
 ```
 
+### Neural-only TTS verification (V1.1.0)
+
+| Evaluation | Passed |
+|---|---:|
+| Neural environment | 3/3 |
+| Neural TTS service | 18/18 |
+| Integrated TTS evaluation (82 automated + 18 live/policy checks) | 100/100 |
+| Full pytest suite | 440/440 |
+
+All three public voices passed user listening and financial pronunciation
+checks. Private samples in all three languages produced text only.
+These suites overlap; counts must not be added as unique tests.
+
 ### Final verified regression results
 
 | Evaluation suite | Passed | Total |
@@ -626,7 +649,7 @@ uv run python -u src/run_final_regression.py --live
 - Failed tests: 0
 - Skipped tests: 0
 - Regression pass rate: 100%
-- Total execution time: 282.50 seconds
+- Total execution time: 292.20 seconds (V1.1.0 live regression)
 - Original database unchanged: Yes
 - Isolated baseline database unchanged: Yes
 - Prototype approved: Yes
@@ -659,6 +682,7 @@ FinVoice AI applies the following prototype safeguards:
 - Controlled complaint registration.
 - No real payment or financial transaction execution.
 - Restricted online speech content.
+- Private and unapproved speech content always stays text-only.
 - Approved public-content-only audio caching.
 - Isolated regression testing.
 - Database integrity validation.
@@ -678,7 +702,7 @@ audit or financial-sector compliance certification.
 - Hindi and Bengali speech recognition requires broader
   real-world audio evaluation.
 - Neural TTS requires an internet connection.
-- Offline TTS is less natural than neural speech.
+- If online speech is disabled or unavailable, responses use text only.
 - Audio playback contributes substantially to total
   response duration.
 - No real banking API integration.
@@ -739,7 +763,7 @@ or personalized financial advice.
 The project is not affiliated with any bank,
 financial institution or commercial financial service.
 
-**FinVoice AI V1.0 — Multilingual Financial Voice
+**FinVoice AI V1.1.0 — Neural-only Multilingual Financial Voice
 Assistant Prototype**
 ---
 ## Technical Documentation

@@ -6,8 +6,8 @@
 | Parameter | Value |
 |---|---|
 | Project | FinVoice AI |
-| Application version | 1.0 |
-| Document version | 1.0 |
+| Project release version | 1.1.0 |
+| Document version | 1.1 |
 | Author | Saikat Chakraborty |
 | Architecture | Modular layered architecture |
 | Deployment model | Local Python application |
@@ -76,8 +76,8 @@ rather than unrestricted execution.
 Online neural speech generation is restricted to
 approved public response content.
 
-Customer-specific responses use offline speech
-or text according to application configuration.
+Customer-specific and unapproved responses use text only.
+No local robotic speech engine is invoked.
 
 ### 2.5 Reproducible Evaluation
 
@@ -105,7 +105,7 @@ flowchart TD
     H --> J
     J --> K[Speech privacy policy]
     K --> L[Public neural TTS]
-    K --> M[Offline speech or text]
+    K --> M[Text-only response]
     L --> N[Final response]
     M --> N
 ```
@@ -124,7 +124,7 @@ flowchart TD
 | Financial services | EMI calculation, account enquiries and complaint handling |
 | Persistence | Synthetic customer and financial records |
 | Response processing | Response construction and authorization metadata |
-| Speech output | Neural TTS, offline speech, audio caching and fallback |
+| Speech output | Neural TTS, approved public audio caching and text-only fallback |
 | Quality assurance | Automated tests, evaluation reports and regression validation |
 
 ---
@@ -295,7 +295,6 @@ flowchart TD
     D -->|Not found| F[Safe fallback]
     E --> G[Source identifier metadata]
     G --> H[Final response]
-    F --> H
 ```
 
 The implementation uses structured and template-based
@@ -658,15 +657,14 @@ flowchart TD
     B -->|No| C[Display text]
     B -->|Yes| D{Approved public content}
     D -->|Yes| E{Online speech permitted}
-    D -->|No| F[Private output policy]
+    D -->|No| C
     E -->|Yes| G[Neural speech cache]
-    E -->|No| H[Offline speech or text]
+    E -->|No| C
     G --> I{Cached audio available}
     I -->|Yes| J[Play cached audio]
     I -->|No| K[Generate neural speech]
     K --> L[Cache approved audio]
     L --> J
-    F --> H
     G -->|Failure| C
     K -->|Failure| C
     J -->|Playback failure| C
@@ -675,8 +673,9 @@ flowchart TD
 Only approved public content is eligible for online
 neural speech generation and public audio caching.
 
-Private financial content is restricted to the
-configured offline or text-output policy.
+Private and unapproved financial content is always text-only.
+Offline and muted modes disable speech. Neural network and
+playback failures fall back to text; no local speech engine is used.
 
 ---
 
@@ -770,8 +769,8 @@ are rejected by application-level safeguards.
 Approved public response content may be processed
 using online neural TTS.
 
-Private financial information is restricted to
-offline speech or text according to configuration.
+Private financial information is restricted to text output only
+and is not sent to an external speech service or cached as audio.
 
 ### Production limitations
 
@@ -810,7 +809,6 @@ flowchart TD
     C --> H[Result aggregation]
     D --> H
     E --> H
-    F --> H
     G --> H
     H --> I[Database integrity checks]
     I --> J[Final JSON report]
@@ -830,7 +828,7 @@ flowchart TD
 | Failed | 0 |
 | Skipped | 0 |
 | Regression pass rate | 100% |
-| Execution time | 282.50 seconds |
+| Execution time | 292.20 seconds |
 
 Both the original database and the isolated baseline
 database remained unchanged during final regression.
@@ -853,7 +851,7 @@ flowchart TD
         C[Local Whisper model]
         D[Local intent model]
         E[(SQLite and knowledge base)]
-        F[Offline speech engine]
+        F[Text-only private and fallback output]
         G[Public audio cache]
         H[Speaker and text output]
         A --> B
@@ -862,8 +860,7 @@ flowchart TD
         B --> E
         B --> F
         B --> G
-        F --> H
-        G --> H
+            G --> H
         B --> H
     end
 
@@ -892,7 +889,7 @@ speech generation and any necessary model downloads.
 | SQLite | Simple local persistence | Limited production-scale concurrency |
 | Structured knowledge base | Grounded financial responses | Restricted knowledge coverage |
 | Edge neural TTS | Human-like multilingual speech | Internet dependency |
-| Offline TTS | Private local speech processing | Less natural voice quality |
+| Text-only privacy and fallback | No private speech transmission or robotic voice | Private and offline responses are not spoken |
 | Approved audio cache | Avoids repeated synthesis | Requires careful content eligibility |
 | Explicit confirmation | Safer workflow execution | Adds interaction steps |
 

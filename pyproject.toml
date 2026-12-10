@@ -1,7 +1,7 @@
 [project]
 name = "finvoice-ai"
-version = "0.1.0"
-description = "Add your description here"
+version = "1.1.0"
+description = "Multilingual financial voice assistant prototype with neural-only public speech"
 readme = "README.md"
 authors = [
     { name = "Saikat Chakraborty", email = "137819617+saikatchakraborty28@users.noreply.github.com" }

@@ -639,8 +639,8 @@ def main():
             switch_voice_passed = switch_speech["status"] == "skipped"
         elif config.offline_only:
             switch_voice_passed = (
-                switch_speech["status"] == "success"
-                and switch_speech["engine"] == "espeak-ng"
+                switch_speech["status"] == "skipped"
+                and switch_speech["engine"] is None
             )
         else:
             switch_voice_passed = (
@@ -687,7 +687,7 @@ def main():
 
         elif config.offline_only:
             voice_passed = (
-                speech["status"] == "success" and speech["engine"] == "espeak-ng"
+                speech["status"] == "skipped" and speech["engine"] is None
             )
 
         else:

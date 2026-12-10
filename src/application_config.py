@@ -21,7 +21,7 @@ class ApplicationConfig:
 
     speech_enabled: bool = True
     offline_only: bool = False
-    private_text_only: bool = False
+    private_text_only: bool = True
 
     def __post_init__(self):
         object.__setattr__(
@@ -43,6 +43,9 @@ class ApplicationConfig:
         ):
             if not isinstance(value, bool):
                 raise TypeError("Configuration flags must be boolean.")
+
+        # Legacy options must never enable private or robotic speech.
+        object.__setattr__(self, "private_text_only", True)
 
     @property
     def database_path(self):
@@ -74,7 +77,7 @@ class ApplicationConfig:
 
     @property
     def private_offline_tts_enabled(self):
-        return self.speech_enabled and not self.private_text_only
+        return False
 
     @property
     def online_private_tts_enabled(self):
@@ -144,13 +147,14 @@ def parse_config(arguments=None, project_root=None):
     parser.add_argument(
         "--offline",
         action="store_true",
-        help="Disable online neural speech generation.",
+        help="Disable neural speech; use text only.",
     )
 
     parser.add_argument(
         "--private-text-only",
         action="store_true",
-        help="Display private responses without speaking them.",
+        default=True,
+        help="Private responses are always text-only (legacy flag).",
     )
 
     args = parser.parse_args(arguments)

@@ -8,10 +8,11 @@
 | Project name | FinVoice AI |
 | Developer | Saikat Chakraborty |
 | Domain | Artificial Intelligence and Machine Learning |
-| Application version | V1.0 |
-| Release version | v1.0.0 |
+| Project release version | V1.1.0 |
+| Previous release | v1.0.0 |
 | Intent model version | V2.2 |
-| Project completion date | 9 December 2026 |
+| Initial prototype completion date | 9 December 2026 |
+| Neural-only evaluation date | 10 December 2026 |
 | Deployment | Local Python application |
 | Project type | Multilingual financial voice assistant |
 | Data type | Synthetic demonstration data |
@@ -68,7 +69,7 @@ and incorporates controlled financial workflows.
 - Workflow cancellation and confirmation.
 - Multilingual neural speech synthesis.
 - Approved public-response audio caching.
-- Offline speech and text fallback.
+- Neural-only public speech and mandatory text-only private/failure fallback.
 - Interactive session and language management.
 
 ---
@@ -150,6 +151,17 @@ Total processing time includes audio playback.
 | Live performance optimization | 18 | 18 |
 | Total | 1,206 | 1,206 |
 
+### Neural-only speech verification
+
+- Full Python unit suite: 440/440.
+- Neural environment: 3/3.
+- TTS service: 18/18.
+- Integrated TTS: 100/100 (82 unit checks and 18 live/policy checks).
+- English, Hindi and Bengali: user-confirmed natural voice and correct financial pronunciation.
+- Private responses and neural timeout: text-only.
+
+The counts overlap and must not be treated as unique scenarios.
+
 ### Final Regression Summary
 
 - Total evaluation suites: 7
@@ -158,7 +170,7 @@ Total processing time includes audio playback.
 - Failed tests: 0
 - Skipped tests: 0
 - Regression pass rate: 100%
-- Execution time: 282.500816 seconds
+- Execution time: 292.199127 seconds
 - Original database unchanged: True
 - Isolated baseline database unchanged: True
 - Prototype approval: True
@@ -185,6 +197,7 @@ The prototype includes:
 - Controlled synthetic database writes.
 - Cancellation and logout.
 - Restricted online speech content.
+- Private/unapproved content remains text-only; no robotic fallback.
 - Approved public-content audio caching.
 - Isolated regression testing.
 
@@ -206,7 +219,6 @@ Real financial transactions remain disabled.
 - SoundFile
 - SQLite
 - Edge TTS
-- eSpeak NG
 - Pytest
 - Ruff
 - uv
@@ -282,8 +294,8 @@ must be available before execution.
 | Application development | Completed |
 | Model development | Completed |
 | Final regression | Passed |
-| Technical documentation | Completed |
-| Local Git repository | Prepared |
+| Technical documentation | Updated for V1.1.0 |
+| Local Git repository | Prepared; V1.1.0 commit and tag pending |
 | GitHub publication | Pending |
 | Educational prototype | Approved |
 | Production deployment | Not approved |
@@ -311,6 +323,6 @@ or real customer financial transactions.
 
 **Developer: Saikat Chakraborty**
 
-**FinVoice AI V1.0 — Prototype Development Completed**
+**FinVoice AI V1.1.0 — Neural-only Prototype Validated**
 
 **End of Project Completion Report**

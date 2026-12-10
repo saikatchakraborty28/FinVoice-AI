@@ -2,6 +2,7 @@ import json
 import time
 import xml.etree.ElementTree as ET
 from pathlib import Path
+from unittest.mock import patch
 
 from normalized_tts import (
     PUBLIC_DEMO_SAMPLES,
@@ -85,63 +86,57 @@ def evaluate_sample(
 
     print(f"Original: {text}")
 
-    print(
-        "Normalized:",
-        tts.prepare_speech(text, language),
-    )
-
     started = time.perf_counter()
+    prefix = f"{sample_type} - {language}"
+    confirmed = None
 
-    result = tts.speak(text, language)
+    if sample_type == "public":
+        print("Normalized:", tts.prepare_speech(text, language))
+        result = tts.speak(text, language)
+        success = result.get("status") == "success" and result.get("played") is True
+        add_result(results, f"{prefix}: Audio generation and playback", success)
+        add_result(
+            results,
+            f"{prefix}: Correct engine selection",
+            result.get("engine") == expected_engine,
+        )
+        confirmed = False
+        if success:
+            confirmed = input(
+                "Was the voice natural, and were the financial values "
+                "pronounced correctly? (y/n): "
+            ).strip().lower() == "y"
+        add_result(results, f"{prefix}: Human listening validation", confirmed)
+    else:
+        # Prevent real network requests or playback even if the policy regresses.
+        with (
+            patch.object(tts, "synthesize_neural", side_effect=RuntimeError) as neural,
+            patch.object(tts, "play", return_value=False) as playback,
+        ):
+            result = tts.speak(text, language)
+        add_result(
+            results,
+            f"{prefix}: Text-only fallback",
+            result.get("status") == "text_fallback"
+            and result.get("reason") == "private_or_unapproved_text",
+        )
+        add_result(
+            results,
+            f"{prefix}: No speech engine or playback",
+            result.get("engine") is None
+            and result.get("played") is False
+            and not playback.called,
+        )
+        add_result(
+            results,
+            f"{prefix}: Private text never sent to neural service",
+            not neural.called,
+        )
 
     elapsed = time.perf_counter() - started
-
     print(f"Engine: {result.get('engine')}")
     print(f"Status: {result.get('status')}")
     print(f"Time including playback: {elapsed:.2f}s")
-
-    success = result.get("status") == "success"
-
-    correct_engine = result.get("engine") == expected_engine
-
-    prefix = f"{sample_type} - {language}"
-
-    add_result(
-        results,
-        f"{prefix}: Audio generation and playback",
-        success,
-    )
-
-    add_result(
-        results,
-        f"{prefix}: Correct engine selection",
-        correct_engine,
-    )
-
-    confirmed = False
-
-    if success:
-        if sample_type == "public":
-            prompt = (
-                "Was the voice natural, and were the "
-                "financial values pronounced correctly? "
-                "(y/n): "
-            )
-        else:
-            prompt = (
-                "Was the offline voice audible, and were "
-                "the financial values understandable? "
-                "(y/n): "
-            )
-
-        confirmed = input(prompt).strip().lower() == "y"
-
-    add_result(
-        results,
-        f"{prefix}: Human listening validation",
-        confirmed,
-    )
-
     return {
         "language": language,
         "sample_type": sample_type,
@@ -207,7 +202,7 @@ def main():
             language,
             text,
             "private",
-            "espeak-ng",
+            None,
             results,
         )
 
@@ -235,11 +230,13 @@ def main():
         "project": "FinVoice AI",
         "task": "07.7",
         "component": "Final Integrated TTS",
-        "version": "1.1",
+        "version": "1.2",
         "configuration": {
             "languages": ["en", "hi", "bn"],
             "primary_engine": "edge-neural",
-            "offline_engine": "espeak-ng",
+            "offline_engine": None,
+            "fallback_mode": "text_only",
+            "private_text_only": True,
             "financial_normalization": True,
             "original_text_allowlist": True,
             "synthetic_data_only": True,
@@ -296,6 +293,7 @@ def main():
         print("\nTEXT-TO-SPEECH SUBSYSTEM APPROVED")
     else:
         print("\nTEXT-TO-SPEECH SUBSYSTEM NEEDS REVIEW")
+        raise SystemExit(1)
 
 
 if __name__ == "__main__":

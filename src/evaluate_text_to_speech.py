@@ -60,60 +60,46 @@ def test_privacy(service, directory, results):
     private_text = (
         "Your synthetic outstanding loan balance is eighty-five thousand rupees."
     )
-    with patch.object(
-        service,
-        "synthesize_neural",
-    ) as neural:
-        result = service.synthesize(
-            private_text,
-            "en",
-            directory,
-        )
+    existing_files = set(Path(directory).iterdir())
+    with patch.object(service, "synthesize_neural") as neural:
+        result = service.synthesize(private_text, "en", directory)
+        check(results, "Private response not sent to cloud", not neural.called)
         check(
             results,
-            "Private response not sent to cloud",
-            not neural.called,
-        )
-        check(
-            results,
-            "Private response uses local synthesis",
-            result["status"] == "success" and result["engine"] == "espeak-ng",
+            "Private response remains text-only",
+            result["status"] == "text_fallback"
+            and result["engine"] is None
+            and result["reason"] == "private_or_unapproved_text"
+            and set(Path(directory).iterdir()) == existing_files,
         )
 
 
 def test_fallback(service, directory, results):
-    with patch.object(
-        service,
-        "synthesize_neural",
-        side_effect=TimeoutError,
-    ):
-        result = service.synthesize(
-            SAMPLES["en"],
-            "en",
-            directory,
-        )
+    existing_files = set(Path(directory).iterdir())
+    with patch.object(service, "synthesize_neural", side_effect=TimeoutError):
+        result = service.synthesize(SAMPLES["en"], "en", directory)
         check(
             results,
-            "Neural timeout activates offline fallback",
-            result["status"] == "success"
-            and result["engine"] == "espeak-ng"
-            and result["fallback_used"] is True,
+            "Neural timeout returns text-only fallback",
+            result["status"] == "text_fallback"
+            and result["engine"] is None
+            and result["fallback_used"] is True
+            and result["reason"] == "speech_synthesis_failed"
+            and set(Path(directory).iterdir()) == existing_files,
         )
-        with patch.object(
-            service,
-            "synthesize_offline",
-            side_effect=OSError,
-        ):
-            result = service.synthesize(
-                SAMPLES["en"],
-                "en",
-                directory,
-            )
-            check(
-                results,
-                "Both engines unavailable returns text fallback",
-                result["status"] == "text_fallback",
-            )
+
+    offline = TextToSpeech(allow_online=False, public_texts=SAMPLES.values())
+    with patch.object(offline, "synthesize_neural") as neural:
+        result = offline.synthesize(SAMPLES["en"], "en", directory)
+        check(
+            results,
+            "Offline mode returns text without synthesizing",
+            result["status"] == "text_fallback"
+            and result["engine"] is None
+            and result["reason"] == "online_speech_disabled"
+            and not neural.called
+            and set(Path(directory).iterdir()) == existing_files,
+        )
 
 
 def test_invalid_inputs(service, directory, results):
@@ -183,10 +169,12 @@ def main():
         "project": "FinVoice AI",
         "task": "07.3-07.4",
         "component": "Neural TTS and Audio Playback",
-        "version": "1.0",
+        "version": "1.1",
         "configuration": {
             "primary_engine": "edge-neural",
-            "fallback_engine": "espeak-ng",
+            "fallback_engine": None,
+            "fallback_mode": "text_only",
+            "private_text_only": True,
             "languages": ["en", "hi", "bn"],
             "online_text_allowlist": True,
         },

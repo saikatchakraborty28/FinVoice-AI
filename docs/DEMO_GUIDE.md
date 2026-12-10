@@ -13,7 +13,8 @@ The demonstration highlights:
 - Knowledge-grounded financial responses.
 - English, Hindi and Bengali support.
 - Local speech recognition.
-- Neural speech generation.
+- Neural-only speech generation for approved public responses.
+- Private, unapproved, offline or failed speech remains text-only.
 - Customer verification.
 - Financial workflow management.
 - Audio caching.
@@ -259,6 +260,7 @@ When is my next EMI payment due?
 - Customer verification required.
 - Private information withheld until successful
   verification.
+- Private account information is displayed as text only even after verification.
 
 Use only a configured synthetic demo customer
 identifier and its matching demo PIN.
@@ -527,6 +529,23 @@ language synchronization behavior.
 
 ---
 
+### Additional V1.1.0 demonstration — Text-only fallback
+
+Exit the current session and start the assistant in offline mode:
+
+```powershell
+uv run python -u src/optimized_assistant.py --offline --language en --input-mode text
+```
+
+Ask a public financial question. The assistant should display a response
+with speech skipped, without any local voice or cached playback. Use
+the default online mode again to demonstrate neural public speech.
+When demonstrating authenticated synthetic account information, confirm
+that private account details are shown only as text. Never use real
+credentials or customer data.
+
+---
+
 ## 16. Recommended Five-Minute Interview Demo
 
 | Time | Demonstration |
@@ -661,7 +680,8 @@ customer account information or local secrets.
 
 - Voice recognition may be affected by recording
   quality, accent and environmental noise.
-- Online speech depends on connectivity.
+- Online neural speech depends on connectivity; failed synthesis or
+  playback falls back to text, not a robotic voice.
 - Some financial queries may require clarification.
 - Synthetic evaluation does not establish
   production performance.

@@ -124,15 +124,6 @@ class FinVoiceApplication:
 
         return self._public_tts
 
-    def get_offline_tts(self):
-        if self._offline_tts is None:
-            self._offline_tts = self.tts_factory(
-                allow_online=False,
-                public_texts=(),
-            )
-
-        return self._offline_tts
-
     # =====================================================
     # SPEECH STATUS
     # =====================================================
@@ -198,19 +189,22 @@ class FinVoiceApplication:
         )
 
         # Unknown or dynamic responses are private by default.
-        if not public_content and self.config.private_text_only:
+        if not public_content:
             return self.speech_status(
                 "skipped",
                 "private_text_only",
                 public_content=False,
             )
 
-        try:
-            engine = (
-                self.get_public_tts()
-                if public_content and not self.config.offline_only
-                else self.get_offline_tts()
+        if not self.config.online_public_tts_enabled:
+            return self.speech_status(
+                "skipped",
+                "online_speech_disabled",
+                public_content=True,
             )
+
+        try:
+            engine = self.get_public_tts()
 
             result = engine.speak(
                 response,
@@ -239,12 +233,15 @@ class FinVoiceApplication:
                 fallback_used=True,
             )
 
-        speech_success = result.get("status") == "success"
+        speech_success = (
+            result.get("status") == "success"
+            and result.get("engine") == "edge-neural"
+        )
 
         return self.speech_status(
             status=("success" if speech_success else "text_fallback"),
             reason=("speech_completed" if speech_success else "speech_not_available"),
-            engine=result.get("engine"),
+            engine="edge-neural" if speech_success else None,
             public_content=public_content,
             fallback_used=(result.get("fallback_used") is True or not speech_success),
             processing_time=round(

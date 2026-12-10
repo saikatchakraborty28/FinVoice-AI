@@ -6,9 +6,9 @@
 | Parameter | Value |
 |---|---|
 | Project | FinVoice AI |
-| Application version | 1.0 |
+| Project release version | 1.1.0 |
 | Intent model version | V2.2 |
-| Document version | 1.0 |
+| Document version | 1.1 |
 | Developer | Saikat Chakraborty |
 | Evaluation status | Completed |
 | Prototype approval | Approved |
@@ -467,11 +467,34 @@ voices for approved public responses.
 | Hindi | hi-IN-SwaraNeural |
 | Bengali | bn-IN-TanishaaNeural |
 
-The historical Task 07 TTS evaluation recorded:
+The V1.1.0 neural-only evaluation recorded:
 
-- 82 automated test executions.
-- 18 live evaluation test executions.
-- 100 total passed test executions.
+| Evaluation | Passed | Total |
+|---|---:|---:|
+| Neural environment | 3 | 3 |
+| TTS service (including privacy and failure checks) | 18 | 18 |
+| Financial normalization and TTS unit checks | 82 | 82 |
+| Integrated TTS live/policy checks | 18 | 18 |
+| Integrated TTS combined | 100 | 100 |
+| Full pytest suite | 440 | 440 |
+
+These counts overlap. The private sample checks verified no cloud
+synthesis or playback; private information is displayed as text.
+The service checks also validated text-only fallback when neural synthesis
+times out or online speech is disabled.
+
+### V1.1.0 environment synthesis measurements
+
+| Language | Synthesis time | Audio duration |
+|---|---:|---:|
+| English | 1.490s | 5.640s |
+| Hindi | 3.256s | 7.488s |
+| Bengali | 2.096s | 6.768s |
+
+Average measured environment synthesis time: 2.281s.
+The integrated evaluator wall-clock duration (357.8914s) includes human
+confirmation waiting time; it is not a synthesis latency measurement.
+All three public sample listening checks were confirmed by the developer.
 
 The final application regression also includes
 an 18-test live performance evaluation, with
@@ -625,13 +648,13 @@ through the separate live performance suite.
 
 | Evaluation suite | Expected | Passed | Failed | Time |
 |---|---:|---:|---:|---:|
-| Legacy backend regression | 949 | 949 | 0 | 78.525056s |
-| Application unit tests | 103 | 103 | 0 | 5.553552s |
-| Conversation management | 6 | 6 | 0 | 6.096328s |
-| Interactive assistant | 12 | 12 | 0 | 6.310032s |
-| Muted performance optimization | 12 | 12 | 0 | 12.931839s |
-| End-to-end evaluation | 106 | 106 | 0 | 42.709003s |
-| Live performance optimization | 18 | 18 | 0 | 129.845532s |
+| Legacy backend regression | 949 | 949 | 0 | 79.528493s |
+| Application unit tests | 103 | 103 | 0 | 6.330157s |
+| Conversation management | 6 | 6 | 0 | 7.054998s |
+| Interactive assistant | 12 | 12 | 0 | 7.427255s |
+| Muted performance optimization | 12 | 12 | 0 | 13.710792s |
+| End-to-end evaluation | 106 | 106 | 0 | 46.296039s |
+| Live performance optimization | 18 | 18 | 0 | 131.1348s |
 | Total | 1,206 | 1,206 | 0 | — |
 
 ### Final Regression Summary
@@ -647,7 +670,7 @@ through the separate live performance suite.
 | Failed | 0 |
 | Skipped | 0 |
 | Pass rate | 100% |
-| Total wall-clock execution time | 282.500816s |
+| Total wall-clock execution time | 292.199127s |
 
 The total execution time includes isolated
 workspace preparation and regression orchestration.
