@@ -1,0 +1,3 @@
+SEBI securities-market complaint mechanism
+
+Investors with complaints about a listed company or a registered intermediary can first approach the concerned entity. If the matter remains unresolved, the official SEBI Complaints Redress System (SCORES) provides a channel for eligible grievances and tracking. The applicable route depends on the type of dispute and current SEBI rules. A complaint cannot be filed or decided by FinVoice AI.

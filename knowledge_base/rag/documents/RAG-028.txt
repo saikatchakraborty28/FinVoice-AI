@@ -1,0 +1,3 @@
+Tax deducted at source and tax credit mismatch
+
+Tax deducted at source (TDS) is tax withheld by a deductor from certain payments. A mismatch can arise when claimed tax credits do not agree with the recorded tax information. An affected taxpayer may need to contact the deductor to have an incorrect TDS return corrected. The official income-tax portal provides tax-credit information. This explanation does not calculate personal tax liability or promise a refund.

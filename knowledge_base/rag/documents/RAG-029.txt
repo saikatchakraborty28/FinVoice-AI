@@ -1,0 +1,3 @@
+Annual Information Statement (AIS)
+
+AIS displays financial information available to the Income Tax Department for a taxpayer and allows feedback on reported transactions. It is useful when reviewing information before preparing an income tax return, but may omit transactions that still need to be reported. AIS and Form 26AS have different coverage depending on the applicable assessment year. The official portal and complete records determine what is reportable.

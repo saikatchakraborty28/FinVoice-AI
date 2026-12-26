@@ -1,0 +1,3 @@
+IMPS and recurring payments through NACH
+
+Immediate Payment Service (IMPS) supports rapid electronic bank transfers. The National Automated Clearing House (NACH) handles repetitive or bulk collections and disbursements, including recurring loan instalments and salaries. An automatic debit arrangement is different from a one-off transfer. The customer should use the institution's authorized channels for actual mandate or payment changes. FinVoice AI cannot make those changes.

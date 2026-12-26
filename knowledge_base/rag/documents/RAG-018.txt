@@ -1,0 +1,3 @@
+Bank and NBFC grievance escalation
+
+For a service issue involving a regulated bank or other covered entity, first use that institution's complaint mechanism. Where the applicable conditions are met and the response is unsatisfactory or overdue, RBI's complaint management website (https://cms.rbi.org.in) provides a route for Ombudsman complaints. Admissibility and time limits depend on the current scheme; a submitted grievance does not guarantee compensation. Never send credentials in complaint text.

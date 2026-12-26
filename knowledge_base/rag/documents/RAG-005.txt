@@ -1,0 +1,3 @@
+Know Your Customer (KYC)
+
+KYC is the verification of a customer's identity and related information by a regulated institution. It helps establish who is using financial services. Banks and other regulated entities may verify address, identity and other details according to the relevant procedure. Requirements depend on the institution, customer and applicable rules. Verification documents belong in the institution's secure official channel, not an unauthenticated financial assistant.

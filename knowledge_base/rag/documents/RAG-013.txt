@@ -1,0 +1,3 @@
+NEFT versus RTGS
+
+NEFT transfers are processed in batches, while RTGS settles transactions individually as they are processed. Both are electronic transfer systems operated by RBI. RTGS is intended mainly for larger payments. Applicable limits, customer charges and service details must be checked through current official bank and RBI information. A transfer instruction must be confirmed through the actual bank service, not this assistant.

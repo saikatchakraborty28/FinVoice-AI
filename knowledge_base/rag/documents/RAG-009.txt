@@ -1,0 +1,3 @@
+Fixed and floating rates and EMI changes
+
+A fixed-rate loan keeps its specified rate under the contract; a floating-rate loan can change when the linked reference rate resets. For affected instalment-based personal loans, a rise in the reference rate may cause a higher instalment, a longer repayment period or both. Prepayment is another potential option. A switch to fixed interest depends on whether the lender offers that option. Charges and eligibility depend on current terms; this is not an individual restructuring decision.
