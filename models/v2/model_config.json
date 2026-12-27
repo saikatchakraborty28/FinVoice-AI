@@ -1,0 +1,7 @@
+{
+    "version": "2.0",
+    "best_model": "Linear SVM",
+    "confidence_threshold": 0.4,
+    "threshold_status": "target_not_met",
+    "fallback_intent": "clarification_required"
+}

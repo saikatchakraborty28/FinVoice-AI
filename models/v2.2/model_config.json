@@ -1,0 +1,26 @@
+{
+    "version": "2.2",
+    "algorithm": "Linear SVM",
+    "training_samples": 810,
+    "confidence_method": "nested OOF correctness estimator",
+    "confidence_threshold": 0.71,
+    "threshold_status": "target_not_met",
+    "fallback_intent": "clarification_required",
+    "best_parameters": {
+        "classifier__C": 5,
+        "features__char__ngram_range": [
+            3,
+            5
+        ],
+        "features__transformer_weights": {
+            "word": 1.0,
+            "char": 1.0
+        }
+    },
+    "confidence_features": [
+        "top_score",
+        "decision_margin",
+        "score_std",
+        "log_text_length"
+    ]
+}

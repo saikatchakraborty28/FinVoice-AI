@@ -1,0 +1,14 @@
+{
+    "version": "2.1",
+    "algorithm": "Linear SVM",
+    "confidence_method": "OOF correctness estimator",
+    "confidence_threshold": 0.5,
+    "threshold_status": "target_not_met",
+    "fallback_intent": "clarification_required",
+    "confidence_features": [
+        "top_score",
+        "decision_margin",
+        "score_std",
+        "log_text_length"
+    ]
+}
