@@ -1,0 +1,901 @@
+﻿text,intent,language,split,source,group_id
+नमस्कार,greeting,hi,legacy_test,v2_base,V22_G0000
+connect me to a support executive,human_agent,en,development,v2_base,V22_G0001
+check my loan application status,loan_status,en,development,v2_base,V22_G0002
+আবার দেখা হবে,goodbye,bn,development,v2_base,V22_G0003
+আয়ের প্রমাণ কি দরকার,loan_documents,bn,development,v2_base,V22_G0004
+play a song,out_of_scope,en,development,v2_base,V22_G0005
+transfer me to a representative,human_agent,en,development,v2_base,V22_G0006
+মাসিক কিস্তি কত হবে,emi_calculation,bn,development,v2_base,V22_G0007
+আমার থেকে ভুল চার্জ নেওয়া হয়েছে,complaint,bn,development,v2_base,V22_G0008
+আমি অভিযোগ জানাতে চাই,complaint,bn,development,v2_base,V22_G0009
+ब्याज दर फिक्स है या फ्लोटिंग,interest_rate,hi,legacy_test,v2_base,V22_G0010
+i need a personal loan,personal_loan,en,development,v2_base,V22_G0011
+अलविदा,goodbye,hi,development,v2_base,V22_G0012
+আমার ব্যক্তিগত ঋণ দরকার,personal_loan,bn,development,v2_base,V22_G0013
+i want a gold loan,gold_loan,en,development,v2_base,V22_G0014
+am i eligible for a loan,loan_eligibility,en,legacy_test,v2_base,V22_G0015
+what is the interest rate,interest_rate,en,development,v2_base,V22_G0016
+আমার ঋণে সমস্যা হয়েছে,complaint,bn,development,v2_base,V22_G0017
+কিস্তির পেমেন্ট স্ট্যাটাস দেখুন,emi_status,bn,legacy_test,v2_base,V22_G0018
+i want to register a complaint,complaint,en,development,v2_base,V22_G0019
+show me the emi calculator,emi_calculation,en,development,v2_base,V22_G0020
+i want to borrow money for personal expenses,personal_loan,en,legacy_test,v2_base,V22_G0021
+my payment was incorrectly recorded,complaint,en,legacy_test,v2_base,V22_G0022
+what are the prepayment charges,loan_foreclosure,en,legacy_test,v2_base,V22_G0023
+मेरी किस्त का स्टेटस बताइए,emi_status,hi,legacy_test,v2_base,V22_G0024
+एक लाख की ईएमआई निकालिए,emi_calculation,hi,development,v2_base,V22_G0025
+সাপোর্ট এজেন্টের সঙ্গে কথা বলব,human_agent,bn,development,v2_base,V22_G0026
+मेरा भुगतान गलत दर्ज हुआ,complaint,hi,development,v2_base,V22_G0027
+ক্রিকেটের স্কোর কত,out_of_scope,bn,development,v2_base,V22_G0028
+আমার মাসিক কিস্তি সফল হয়েছে কি,emi_status,bn,development,v2_base,V22_G0029
+আমার বকেয়া কিস্তি কত,payment_due,bn,development,v2_base,V22_G0030
+calculate my monthly emi,emi_calculation,en,development,v2_base,V22_G0031
+how can i apply for a personal loan,personal_loan,en,development,v2_base,V22_G0032
+have a nice day,goodbye,en,development,v2_base,V22_G0033
+धन्यवाद,goodbye,hi,development,v2_base,V22_G0034
+আমার কোনো বকেয়া আছে কি,payment_due,bn,development,v2_base,V22_G0035
+goodbye,goodbye,en,development,v2_base,V22_G0036
+अगला भुगतान कब करना है,payment_due,hi,legacy_test,v2_base,V22_G0037
+ईएमआई की अंतिम तारीख बताइए,payment_due,hi,development,v2_base,V22_G0038
+लोन दस्तावेजों की सूची बताइए,loan_documents,hi,legacy_test,v2_base,V22_G0039
+क्या पहचान पत्र जरूरी है,loan_documents,hi,development,v2_base,V22_G0040
+book a movie ticket,out_of_scope,en,development,v2_base,V22_G0041
+क्या आय प्रमाण जरूरी है,loan_documents,hi,development,v2_base,V22_G0042
+আজকের আবহাওয়া কেমন,out_of_scope,bn,development,v2_base,V22_G0043
+ऋण के लिए कौन से कागज लगेंगे,loan_documents,hi,development,v2_base,V22_G0044
+পুরো ঋণ পরিশোধ করতে চাই,loan_foreclosure,bn,legacy_test,v2_base,V22_G0045
+वार्षिक ब्याज दर बताइए,interest_rate,hi,development,v2_base,V22_G0046
+আমি কি ঋণের জন্য যোগ্য,loan_eligibility,bn,development,v2_base,V22_G0047
+is my loan application pending,loan_status,en,development,v2_base,V22_G0048
+लोन आवेदन ट्रैक करें,loan_status,hi,development,v2_base,V22_G0049
+কথোপকথন শেষ করুন,goodbye,bn,development,v2_base,V22_G0050
+ईएमआई कैलकुलेटर दिखाइए,emi_calculation,hi,legacy_test,v2_base,V22_G0051
+show my emi payment history,emi_status,en,legacy_test,v2_base,V22_G0052
+क्या पिछला भुगतान मिला,emi_status,hi,legacy_test,v2_base,V22_G0053
+পরবর্তী কিস্তি কবে দিতে হবে,payment_due,bn,legacy_test,v2_base,V22_G0054
+गोल्ड लोन के बारे में बताइए,gold_loan,hi,development,v2_base,V22_G0055
+क्या आप पर्सनल लोन देते हैं,personal_loan,hi,legacy_test,v2_base,V22_G0056
+পরবর্তী পেমেন্ট কবে করতে হবে,payment_due,bn,development,v2_base,V22_G0057
+let me talk to a real person,human_agent,en,development,v2_base,V22_G0058
+আমাকে কর্মকর্তার সঙ্গে যুক্ত করুন,human_agent,bn,development,v2_base,V22_G0059
+নমস্কার,greeting,bn,legacy_test,v2_base,V22_G0060
+कितने प्रतिशत ब्याज देना होगा,interest_rate,hi,development,v2_base,V22_G0061
+আপনারা কি পার্সোনাল লোন দেন,personal_loan,bn,legacy_test,v2_base,V22_G0062
+do you provide personal loans,personal_loan,en,development,v2_base,V22_G0063
+what is my outstanding installment,payment_due,en,development,v2_base,V22_G0064
+लोन पर कितना ब्याज लगेगा,interest_rate,hi,development,v2_base,V22_G0065
+সুদের হার স্থির না পরিবর্তনশীল,interest_rate,bn,legacy_test,v2_base,V22_G0066
+नमस्ते,greeting,hi,development,v2_base,V22_G0067
+ঋণের যোগ্যতার শর্ত কী,loan_eligibility,bn,legacy_test,v2_base,V22_G0068
+क्या मेरा कोई भुगतान बाकी है,payment_due,hi,development,v2_base,V22_G0069
+which papers are needed for a loan,loan_documents,en,development,v2_base,V22_G0070
+what documents are required,loan_documents,en,development,v2_base,V22_G0071
+ब्याज दर कितनी है,interest_rate,hi,development,v2_base,V22_G0072
+लोन के लिए कौन से दस्तावेज चाहिए,loan_documents,hi,development,v2_base,V22_G0073
+একজন প্রতিনিধির সঙ্গে কথা বলতে চাই,human_agent,bn,development,v2_base,V22_G0074
+সিনেমার টিকিট বুক করুন,out_of_scope,bn,development,v2_base,V22_G0075
+can i borrow money against gold,gold_loan,en,legacy_test,v2_base,V22_G0076
+আপনি কেমন আছেন,greeting,bn,development,v2_base,V22_G0077
+मुझे गोल्ड लोन चाहिए,gold_loan,hi,legacy_test,v2_base,V22_G0078
+ব্যক্তিগত খরচের জন্য ঋণ চাই,personal_loan,bn,development,v2_base,V22_G0079
+গোল্ড লোন কীভাবে কাজ করে,gold_loan,bn,development,v2_base,V22_G0080
+मेरे लोन का स्टेटस बताइए,loan_status,hi,legacy_test,v2_base,V22_G0081
+मेरी बकाया किस्त कितनी है,payment_due,hi,development,v2_base,V22_G0082
+i want to repay the full loan,loan_foreclosure,en,development,v2_base,V22_G0083
+लोन की पात्रता क्या है,loan_eligibility,hi,development,v2_base,V22_G0084
+i want to speak to customer care,human_agent,en,development,v2_base,V22_G0085
+connect me to a human agent,human_agent,en,development,v2_base,V22_G0086
+how much will my installment be,emi_calculation,en,development,v2_base,V22_G0087
+সোনা বন্ধক রেখে ঋণ পাব কি,gold_loan,bn,development,v2_base,V22_G0088
+क्या मेरी ईएमआई जमा हो गई,emi_status,hi,development,v2_base,V22_G0089
+is income proof necessary,loan_documents,en,legacy_test,v2_base,V22_G0090
+i want to estimate monthly repayments,emi_calculation,en,legacy_test,v2_base,V22_G0091
+लोन फोरक्लोजर कैसे करें,loan_foreclosure,hi,development,v2_base,V22_G0092
+পার্সোনাল লোন কীভাবে পাব,personal_loan,bn,development,v2_base,V22_G0093
+বিদায়,goodbye,bn,development,v2_base,V22_G0094
+प्रतिनिधि से संपर्क कराइए,human_agent,hi,legacy_test,v2_base,V22_G0095
+क्या मेरा लोन मंजूर हुआ,loan_status,hi,development,v2_base,V22_G0096
+hello,greeting,en,development,v2_base,V22_G0097
+hi there,greeting,en,development,v2_base,V22_G0098
+calculate emi for one lakh rupees,emi_calculation,en,legacy_test,v2_base,V22_G0099
+what are the eligibility criteria,loan_eligibility,en,development,v2_base,V22_G0100
+আমার ইএমআই জমা হয়েছে কি,emi_status,bn,development,v2_base,V22_G0101
+when should i pay my next installment,payment_due,en,development,v2_base,V22_G0102
+do i need identity proof,loan_documents,en,development,v2_base,V22_G0103
+আগাম পরিশোধের চার্জ কত,loan_foreclosure,bn,development,v2_base,V22_G0104
+has my emi been paid,emi_status,en,development,v2_base,V22_G0105
+আমার ইএমআই হিসাব করুন,emi_calculation,bn,legacy_test,v2_base,V22_G0106
+बकाया राशि का भुगतान करना है,loan_foreclosure,hi,development,v2_base,V22_G0107
+can i close my loan early,loan_foreclosure,en,development,v2_base,V22_G0108
+ईएमआई भुगतान का इतिहास दिखाइए,emi_status,hi,development,v2_base,V22_G0109
+सोने पर लोन कैसे मिलेगा,gold_loan,hi,development,v2_base,V22_G0110
+ঋণের আবেদন ট্র্যাক করুন,loan_status,bn,legacy_test,v2_base,V22_G0111
+how much interest do you charge,interest_rate,en,legacy_test,v2_base,V22_G0112
+व्यक्तिगत ऋण के बारे में बताइए,personal_loan,hi,development,v2_base,V22_G0113
+ঋণের জন্য কোন কাগজ লাগবে,loan_documents,bn,development,v2_base,V22_G0114
+पूरा लोन चुकाना चाहता हूं,loan_foreclosure,hi,development,v2_base,V22_G0115
+can i pledge my jewellery,gold_loan,en,development,v2_base,V22_G0116
+শুভ সকাল,greeting,bn,development,v2_base,V22_G0117
+गाना चलाओ,out_of_scope,hi,legacy_test,v2_base,V22_G0118
+আমার পেমেন্ট ভুলভাবে নথিভুক্ত হয়েছে,complaint,bn,legacy_test,v2_base,V22_G0119
+सुप्रभात,greeting,hi,legacy_test,v2_base,V22_G0120
+ব্যক্তিগত ঋণ সম্পর্কে বলুন,personal_loan,bn,development,v2_base,V22_G0121
+tell me the loan document checklist,loan_documents,en,development,v2_base,V22_G0122
+क्रिकेट का स्कोर क्या है,out_of_scope,hi,development,v2_base,V22_G0123
+मुझे चुटकुला सुनाओ,out_of_scope,hi,development,v2_base,V22_G0124
+can i settle the remaining balance,loan_foreclosure,en,development,v2_base,V22_G0125
+how are you,greeting,en,development,v2_base,V22_G0126
+track my loan application,loan_status,en,development,v2_base,V22_G0127
+how does a gold loan work,gold_loan,en,legacy_test,v2_base,V22_G0128
+ঋণ ফোরক্লোজার কীভাবে করব,loan_foreclosure,bn,legacy_test,v2_base,V22_G0129
+tell me the annual loan rate,interest_rate,en,development,v2_base,V22_G0130
+मेरा लोन कब स्वीकृत होगा,loan_status,hi,development,v2_base,V22_G0131
+what is today's weather,out_of_scope,en,development,v2_base,V22_G0132
+मुझे शिकायत दर्ज करनी है,complaint,hi,development,v2_base,V22_G0133
+সুদের হার কত,interest_rate,bn,development,v2_base,V22_G0134
+मुझसे गलत शुल्क लिया गया,complaint,hi,legacy_test,v2_base,V22_G0135
+what percentage of interest applies,interest_rate,en,development,v2_base,V22_G0136
+সোনার বিপরীতে ঋণ সম্পর্কে বলুন,gold_loan,bn,development,v2_base,V22_G0137
+পরিচয়পত্র কি প্রয়োজন,loan_documents,bn,development,v2_base,V22_G0138
+আমার গোল্ড লোন দরকার,gold_loan,bn,legacy_test,v2_base,V22_G0139
+when will my loan be sanctioned,loan_status,en,development,v2_base,V22_G0140
+मुझे निजी खर्च के लिए लोन चाहिए,personal_loan,hi,development,v2_base,V22_G0141
+i was charged an incorrect fee,complaint,en,development,v2_base,V22_G0142
+বাকি টাকা মিটিয়ে দিতে চাই,loan_foreclosure,bn,development,v2_base,V22_G0143
+मासिक किस्त कितनी होगी,emi_calculation,hi,development,v2_base,V22_G0144
+सोने के बदले ऋण चाहिए,gold_loan,hi,development,v2_base,V22_G0145
+फिल्म की टिकट बुक करो,out_of_scope,hi,development,v2_base,V22_G0146
+what is the minimum age for a loan,loan_eligibility,en,development,v2_base,V22_G0147
+was my monthly installment successful,emi_status,en,development,v2_base,V22_G0148
+मेरे लोन में समस्या है,complaint,hi,development,v2_base,V22_G0149
+গয়না বন্ধক রাখতে চাই,gold_loan,bn,development,v2_base,V22_G0150
+ঋণের জন্য কী কী নথি দরকার,loan_documents,bn,development,v2_base,V22_G0151
+क्या लोन जल्दी बंद कर सकता हूं,loan_foreclosure,hi,legacy_test,v2_base,V22_G0152
+good evening,greeting,en,development,v2_base,V22_G0153
+when is my next payment due,payment_due,en,legacy_test,v2_base,V22_G0154
+क्या नौकरी करने वाले को लोन मिलेगा,loan_eligibility,hi,development,v2_base,V22_G0155
+আমার ঋণ কবে অনুমোদিত হবে,loan_status,bn,development,v2_base,V22_G0156
+आपका दिन शुभ हो,goodbye,hi,development,v2_base,V22_G0157
+कस्टमर केयर से जोड़िए,human_agent,hi,development,v2_base,V22_G0158
+আপনার দিন ভালো কাটুক,goodbye,bn,legacy_test,v2_base,V22_G0159
+what income is required to qualify,loan_eligibility,en,development,v2_base,V22_G0160
+मेरी ईएमआई की गणना करें,emi_calculation,hi,legacy_test,v2_base,V22_G0161
+tell me about loans against gold,gold_loan,en,development,v2_base,V22_G0162
+आप कैसे हैं,greeting,hi,development,v2_base,V22_G0163
+अगली किस्त कब देनी है,payment_due,hi,development,v2_base,V22_G0164
+check my installment payment status,emi_status,en,development,v2_base,V22_G0165
+मासिक भुगतान का अनुमान बताइए,emi_calculation,hi,development,v2_base,V22_G0166
+end the conversation,goodbye,en,development,v2_base,V22_G0167
+बातचीत समाप्त करें,goodbye,hi,legacy_test,v2_base,V22_G0168
+ইএমআই ক্যালকুলেটর দেখান,emi_calculation,bn,development,v2_base,V22_G0169
+हेलो,greeting,hi,development,v2_base,V22_G0170
+হ্যালো,greeting,bn,development,v2_base,V22_G0171
+ঋণের জন্য কত আয় দরকার,loan_eligibility,bn,legacy_test,v2_base,V22_G0172
+একজন মানুষের সঙ্গে কথা বলতে চাই,human_agent,bn,legacy_test,v2_base,V22_G0173
+আমার ঋণ অনুমোদিত হয়েছে কি,loan_status,bn,development,v2_base,V22_G0174
+tell me about unsecured loans,personal_loan,en,development,v2_base,V22_G0175
+i have a problem with my loan,complaint,en,development,v2_base,V22_G0176
+বার্ষিক সুদের হার বলুন,interest_rate,bn,development,v2_base,V22_G0177
+thank you,goodbye,en,development,v2_base,V22_G0178
+আমার আবেদন কি অপেক্ষায় আছে,loan_status,bn,development,v2_base,V22_G0179
+मुझे किसी अधिकारी से बात करनी है,human_agent,hi,legacy_test,v2_base,V22_G0180
+ধন্যবাদ,goodbye,bn,development,v2_base,V22_G0181
+is the interest fixed or floating,interest_rate,en,development,v2_base,V22_G0182
+लोन के लिए कितनी आय चाहिए,loan_eligibility,hi,legacy_test,v2_base,V22_G0183
+do i have any overdue payments,payment_due,en,development,v2_base,V22_G0184
+क्या मैं लोन के लिए पात्र हूं,loan_eligibility,hi,development,v2_base,V22_G0185
+मैं सेवा से संतुष्ट नहीं हूं,complaint,hi,development,v2_base,V22_G0186
+একটি কৌতুক বলুন,out_of_scope,bn,legacy_test,v2_base,V22_G0187
+see you later,goodbye,en,legacy_test,v2_base,V22_G0188
+i am unhappy with the service,complaint,en,development,v2_base,V22_G0189
+চাকরি করলে ঋণ পাওয়া যাবে কি,loan_eligibility,bn,development,v2_base,V22_G0190
+can a salaried employee get a loan,loan_eligibility,en,development,v2_base,V22_G0191
+মাসিক পরিশোধের হিসাব দিন,emi_calculation,bn,legacy_test,v2_base,V22_G0192
+पर्सनल लोन कैसे मिलेगा,personal_loan,hi,development,v2_base,V22_G0193
+ঋণের জন্য ন্যূনতম বয়স কত,loan_eligibility,bn,development,v2_base,V22_G0194
+আমি কি ঋণ আগেই বন্ধ করতে পারি,loan_foreclosure,bn,development,v2_base,V22_G0195
+आज मौसम कैसा है,out_of_scope,hi,development,v2_base,V22_G0196
+किसी इंसान से बात कराइए,human_agent,hi,development,v2_base,V22_G0197
+কাস্টমার কেয়ারে সংযোগ করুন,human_agent,bn,development,v2_base,V22_G0198
+क्या मेरा आवेदन लंबित है,loan_status,hi,legacy_test,v2_base,V22_G0199
+क्या गहने गिरवी रख सकते हैं,gold_loan,hi,development,v2_base,V22_G0200
+प्रीपेमेंट शुल्क कितना है,loan_foreclosure,hi,development,v2_base,V22_G0201
+tell me a joke,out_of_scope,en,development,v2_base,V22_G0202
+good morning,greeting,en,development,v2_base,V22_G0203
+लोन के लिए न्यूनतम उम्र क्या है,loan_eligibility,hi,development,v2_base,V22_G0204
+ঋণের নথির তালিকা দিন,loan_documents,bn,development,v2_base,V22_G0205
+আমার ঋণের স্ট্যাটাস দেখুন,loan_status,bn,development,v2_base,V22_G0206
+how do i foreclose my loan,loan_foreclosure,en,development,v2_base,V22_G0207
+কিস্তির পেমেন্ট ইতিহাস দেখান,emi_status,bn,development,v2_base,V22_G0208
+क्या मेरी किस्त सफल रही,emi_status,hi,development,v2_base,V22_G0209
+ইএমআই দেওয়ার শেষ তারিখ বলুন,payment_due,bn,legacy_test,v2_base,V22_G0210
+এক লক্ষ টাকার ইএমআই কত,emi_calculation,bn,development,v2_base,V22_G0211
+फिर मिलेंगे,goodbye,hi,development,v2_base,V22_G0212
+কত শতাংশ সুদ লাগবে,interest_rate,bn,development,v2_base,V22_G0213
+what is the cricket score,out_of_scope,en,legacy_test,v2_base,V22_G0214
+has my loan been approved,loan_status,en,development,v2_base,V22_G0215
+একটি গান চালান,out_of_scope,bn,development,v2_base,V22_G0216
+मुझे पर्सनल लोन चाहिए,personal_loan,hi,development,v2_base,V22_G0217
+सपोर्ट एजेंट से बात करनी है,human_agent,hi,development,v2_base,V22_G0218
+ঋণে কত সুদ দিতে হবে,interest_rate,bn,legacy_test,v2_base,V22_G0219
+tell me my emi due date,payment_due,en,development,v2_base,V22_G0220
+শুভ সন্ধ্যা,greeting,bn,legacy_test,v2_base,V22_G0221
+did you receive my last payment,emi_status,en,development,v2_base,V22_G0222
+আমি পরিষেবায় সন্তুষ্ট নই,complaint,bn,development,v2_base,V22_G0223
+আমার শেষ পেমেন্ট পেয়েছেন কি,emi_status,bn,development,v2_base,V22_G0224
+hey there,greeting,en,development,v2_base,V22_G0225
+हाय जी,greeting,hi,development,v2_base,V22_G0226
+হাই,greeting,bn,development,v2_base,V22_G0227
+greetings to you,greeting,en,legacy_test,v2_base,V22_G0228
+आपको प्रणाम,greeting,hi,development,v2_base,V22_G0229
+আপনাকে প্রণাম,greeting,bn,development,v2_base,V22_G0230
+hello customer support,greeting,en,legacy_test,v2_base,V22_G0231
+हेलो कस्टमर सपोर्ट,greeting,hi,development,v2_base,V22_G0232
+হ্যালো কাস্টমার সাপোর্ট,greeting,bn,development,v2_base,V22_G0233
+bye for now,goodbye,en,development,v2_base,V22_G0234
+अभी के लिए बाय,goodbye,hi,development,v2_base,V22_G0235
+এখনকার মতো বিদায়,goodbye,bn,legacy_test,v2_base,V22_G0236
+thanks for your help,goodbye,en,development,v2_base,V22_G0237
+मदद के लिए शुक्रिया,goodbye,hi,development,v2_base,V22_G0238
+সাহায্যের জন্য ধন্যবাদ,goodbye,bn,development,v2_base,V22_G0239
+please disconnect the call,goodbye,en,legacy_test,v2_base,V22_G0240
+कॉल बंद कर दीजिए,goodbye,hi,legacy_test,v2_base,V22_G0241
+কলটি শেষ করুন,goodbye,bn,development,v2_base,V22_G0242
+i need an unsecured cash loan,personal_loan,en,development,v2_base,V22_G0243
+बिना गारंटी का पर्सनल लोन चाहिए,personal_loan,hi,legacy_test,v2_base,V22_G0244
+জামানত ছাড়া ব্যক্তিগত ঋণ চাই,personal_loan,bn,development,v2_base,V22_G0245
+can i apply for emergency personal finance,personal_loan,en,development,v2_base,V22_G0246
+आपातकालीन व्यक्तिगत ऋण चाहिए,personal_loan,hi,development,v2_base,V22_G0247
+জরুরি ব্যক্তিগত ঋণ নিতে চাই,personal_loan,bn,legacy_test,v2_base,V22_G0248
+i want a personal loan for medical expenses,personal_loan,en,legacy_test,v2_base,V22_G0249
+इलाज के लिए पर्सनल लोन चाहिए,personal_loan,hi,development,v2_base,V22_G0250
+চিকিৎসার জন্য পার্সোনাল লোন চাই,personal_loan,bn,development,v2_base,V22_G0251
+can i get cash against my ornaments,gold_loan,en,development,v2_base,V22_G0252
+गहनों के बदले पैसे चाहिए,gold_loan,hi,development,v2_base,V22_G0253
+গয়নার বিনিময়ে টাকা চাই,gold_loan,bn,development,v2_base,V22_G0254
+i want to mortgage my gold necklace,gold_loan,en,development,v2_base,V22_G0255
+सोने का हार गिरवी रखना है,gold_loan,hi,legacy_test,v2_base,V22_G0256
+সোনার হার বন্ধক রাখতে চাই,gold_loan,bn,legacy_test,v2_base,V22_G0257
+how much loan can i get against jewellery,gold_loan,en,development,v2_base,V22_G0258
+गहनों पर कितना लोन मिलेगा,gold_loan,hi,development,v2_base,V22_G0259
+গয়নার বিপরীতে কত ঋণ পাব,gold_loan,bn,development,v2_base,V22_G0260
+what credit score is needed to qualify,loan_eligibility,en,development,v2_base,V22_G0261
+लोन के लिए कितना क्रेडिट स्कोर चाहिए,loan_eligibility,hi,development,v2_base,V22_G0262
+ঋণের জন্য কত ক্রেডিট স্কোর দরকার,loan_eligibility,bn,development,v2_base,V22_G0263
+can an unemployed person qualify,loan_eligibility,en,development,v2_base,V22_G0264
+क्या बेरोजगार व्यक्ति लोन ले सकता है,loan_eligibility,hi,legacy_test,v2_base,V22_G0265
+বেকার ব্যক্তি কি ঋণ পাওয়ার যোগ্য,loan_eligibility,bn,development,v2_base,V22_G0266
+check whether i qualify for borrowing,loan_eligibility,en,legacy_test,v2_base,V22_G0267
+मेरी ऋण पात्रता जांचिए,loan_eligibility,hi,development,v2_base,V22_G0268
+আমার ঋণের যোগ্যতা যাচাই করুন,loan_eligibility,bn,development,v2_base,V22_G0269
+tell me the borrowing interest percentage,interest_rate,en,development,v2_base,V22_G0270
+ऋण का ब्याज प्रतिशत बताएं,interest_rate,hi,development,v2_base,V22_G0271
+ঋণের সুদের শতাংশ বলুন,interest_rate,bn,development,v2_base,V22_G0272
+what is the yearly interest charged,interest_rate,en,development,v2_base,V22_G0273
+सालाना ब्याज कितना लगता है,interest_rate,hi,legacy_test,v2_base,V22_G0274
+বাৎসরিক সুদ কত লাগে,interest_rate,bn,development,v2_base,V22_G0275
+is there a lower interest rate available,interest_rate,en,legacy_test,v2_base,V22_G0276
+क्या कम ब्याज दर उपलब्ध है,interest_rate,hi,development,v2_base,V22_G0277
+কম সুদের হার পাওয়া যাবে কি,interest_rate,bn,development,v2_base,V22_G0278
+compute installments for 50000 rupees,emi_calculation,en,development,v2_base,V22_G0279
+50000 रुपये की किस्त की गणना करें,emi_calculation,hi,development,v2_base,V22_G0280
+50000 টাকার কিস্তি হিসাব করুন,emi_calculation,bn,development,v2_base,V22_G0281
+estimate monthly emi for two years,emi_calculation,en,development,v2_base,V22_G0282
+दो साल की मासिक ईएमआई निकालिए,emi_calculation,hi,development,v2_base,V22_G0283
+দুই বছরের মাসিক ইএমআই হিসাব করুন,emi_calculation,bn,development,v2_base,V22_G0284
+how much would i repay every month,emi_calculation,en,development,v2_base,V22_G0285
+हर महीने कितनी किस्त चुकानी होगी,emi_calculation,hi,development,v2_base,V22_G0286
+প্রতি মাসে কত কিস্তি দিতে হবে,emi_calculation,bn,development,v2_base,V22_G0287
+was my emi transaction successful,emi_status,en,development,v2_base,V22_G0288
+क्या मेरी ईएमआई ट्रांजैक्शन सफल हुई,emi_status,hi,development,v2_base,V22_G0289
+আমার ইএমআই লেনদেন সফল হয়েছে কি,emi_status,bn,development,v2_base,V22_G0290
+confirm receipt of my installment,emi_status,en,legacy_test,v2_base,V22_G0291
+मेरी किस्त मिलने की पुष्टि करें,emi_status,hi,development,v2_base,V22_G0292
+আমার কিস্তি পাওয়ার বিষয়টি নিশ্চিত করুন,emi_status,bn,development,v2_base,V22_G0293
+check whether my payment has cleared,emi_status,en,development,v2_base,V22_G0294
+जांचें मेरा भुगतान पूरा हुआ या नहीं,emi_status,hi,development,v2_base,V22_G0295
+আমার পেমেন্ট সম্পন্ন হয়েছে কি দেখুন,emi_status,bn,legacy_test,v2_base,V22_G0296
+what is the deadline for my installment,payment_due,en,development,v2_base,V22_G0297
+मेरी किस्त की अंतिम तारीख क्या है,payment_due,hi,development,v2_base,V22_G0298
+আমার কিস্তির শেষ তারিখ কী,payment_due,bn,development,v2_base,V22_G0299
+how much overdue emi do i owe,payment_due,en,legacy_test,v2_base,V22_G0300
+मेरी कितनी ईएमआई बकाया है,payment_due,hi,development,v2_base,V22_G0301
+আমার কত ইএমআই বকেয়া রয়েছে,payment_due,bn,development,v2_base,V22_G0302
+show my upcoming repayment date,payment_due,en,development,v2_base,V22_G0303
+आगामी भुगतान की तारीख दिखाएं,payment_due,hi,legacy_test,v2_base,V22_G0304
+আগামী পরিশোধের তারিখ দেখান,payment_due,bn,development,v2_base,V22_G0305
+has my application been rejected,loan_status,en,legacy_test,v2_base,V22_G0306
+क्या मेरा ऋण आवेदन अस्वीकार हुआ,loan_status,hi,development,v2_base,V22_G0307
+আমার ঋণের আবেদন বাতিল হয়েছে কি,loan_status,bn,development,v2_base,V22_G0308
+is my application still under review,loan_status,en,legacy_test,v2_base,V22_G0309
+क्या मेरा आवेदन अभी जांच में है,loan_status,hi,development,v2_base,V22_G0310
+আমার আবেদন কি এখনও পর্যালোচনাধীন,loan_status,bn,development,v2_base,V22_G0311
+has the loan amount been disbursed,loan_status,en,development,v2_base,V22_G0312
+क्या ऋण राशि जारी हो गई,loan_status,hi,development,v2_base,V22_G0313
+ঋণের টাকা বিতরণ হয়েছে কি,loan_status,bn,legacy_test,v2_base,V22_G0314
+is pan card required for application,loan_documents,en,development,v2_base,V22_G0315
+क्या आवेदन के लिए पैन कार्ड चाहिए,loan_documents,hi,legacy_test,v2_base,V22_G0316
+আবেদনের জন্য প্যান কার্ড লাগবে কি,loan_documents,bn,development,v2_base,V22_G0317
+which kyc documents should i submit,loan_documents,en,legacy_test,v2_base,V22_G0318
+कौन से केवाईसी दस्तावेज जमा करूं,loan_documents,hi,development,v2_base,V22_G0319
+কোন কেওয়াইসি নথি জমা দেব,loan_documents,bn,legacy_test,v2_base,V22_G0320
+do you require bank statements,loan_documents,en,development,v2_base,V22_G0321
+क्या बैंक स्टेटमेंट जरूरी है,loan_documents,hi,development,v2_base,V22_G0322
+ব্যাংক স্টেটমেন্ট কি প্রয়োজন,loan_documents,bn,legacy_test,v2_base,V22_G0323
+i want to close my loan account permanently,loan_foreclosure,en,legacy_test,v2_base,V22_G0324
+मेरा ऋण खाता पूरी तरह बंद करना है,loan_foreclosure,hi,development,v2_base,V22_G0325
+আমার ঋণ অ্যাকাউন্ট পুরোপুরি বন্ধ করতে চাই,loan_foreclosure,bn,development,v2_base,V22_G0326
+can i repay everything before maturity,loan_foreclosure,en,development,v2_base,V22_G0327
+समय से पहले पूरा ऋण चुका सकता हूं,loan_foreclosure,hi,development,v2_base,V22_G0328
+মেয়াদের আগে পুরো ঋণ শোধ করতে পারি কি,loan_foreclosure,bn,development,v2_base,V22_G0329
+tell me the early settlement procedure,loan_foreclosure,en,development,v2_base,V22_G0330
+समयपूर्व ऋण निपटान की प्रक्रिया बताएं,loan_foreclosure,hi,legacy_test,v2_base,V22_G0331
+আগাম ঋণ নিষ্পত্তির পদ্ধতি বলুন,loan_foreclosure,bn,development,v2_base,V22_G0332
+i want to report a billing error,complaint,en,development,v2_base,V22_G0333
+बिलिंग की गलती की शिकायत करनी है,complaint,hi,development,v2_base,V22_G0334
+বিলিংয়ের ভুলের অভিযোগ করতে চাই,complaint,bn,development,v2_base,V22_G0335
+my account was charged twice,complaint,en,legacy_test,v2_base,V22_G0336
+मेरे खाते से दो बार पैसे काटे गए,complaint,hi,development,v2_base,V22_G0337
+আমার অ্যাকাউন্ট থেকে দুবার টাকা কাটা হয়েছে,complaint,bn,legacy_test,v2_base,V22_G0338
+register a grievance about your service,complaint,en,development,v2_base,V22_G0339
+आपकी सेवा के खिलाफ शिकायत दर्ज करें,complaint,hi,legacy_test,v2_base,V22_G0340
+আপনাদের পরিষেবার বিরুদ্ধে অভিযোগ নথিভুক্ত করুন,complaint,bn,development,v2_base,V22_G0341
+i need to speak with a customer service officer,human_agent,en,development,v2_base,V22_G0342
+ग्राहक सेवा अधिकारी से बात करनी है,human_agent,hi,development,v2_base,V22_G0343
+গ্রাহক পরিষেবা কর্মকর্তার সঙ্গে কথা বলতে চাই,human_agent,bn,development,v2_base,V22_G0344
+transfer this call to your staff,human_agent,en,legacy_test,v2_base,V22_G0345
+यह कॉल कर्मचारी को ट्रांसफर करें,human_agent,hi,development,v2_base,V22_G0346
+কলটি কর্মচারীর কাছে ট্রান্সফার করুন,human_agent,bn,legacy_test,v2_base,V22_G0347
+i do not want automated support,human_agent,en,legacy_test,v2_base,V22_G0348
+मुझे ऑटोमेटेड सपोर्ट नहीं चाहिए,human_agent,hi,development,v2_base,V22_G0349
+আমি স্বয়ংক্রিয় পরিষেবা চাই না,human_agent,bn,development,v2_base,V22_G0350
+recommend a restaurant,out_of_scope,en,development,v2_base,V22_G0351
+एक रेस्तरां सुझाइए,out_of_scope,hi,development,v2_base,V22_G0352
+একটি রেস্তোরাঁর পরামর্শ দিন,out_of_scope,bn,development,v2_base,V22_G0353
+who won the football match,out_of_scope,en,development,v2_base,V22_G0354
+फुटबॉल मैच किसने जीता,out_of_scope,hi,legacy_test,v2_base,V22_G0355
+ফুটবল ম্যাচে কে জিতেছে,out_of_scope,bn,legacy_test,v2_base,V22_G0356
+order a pizza for me,out_of_scope,en,legacy_test,v2_base,V22_G0357
+मेरे लिए पिज्जा ऑर्डर करो,out_of_scope,hi,development,v2_base,V22_G0358
+আমার জন্য পিৎজা অর্ডার করুন,out_of_scope,bn,development,v2_base,V22_G0359
+good to speak with you,greeting,en,development,v22_semantic,V22_G0360
+is anybody on the line,greeting,en,development,v22_semantic,V22_G0361
+warm greetings,greeting,en,development,v22_semantic,V22_G0362
+hope you are doing well,greeting,en,development,v22_semantic,V22_G0363
+hello to the finance help desk,greeting,en,development,v22_semantic,V22_G0364
+a very good afternoon,greeting,en,development,v22_semantic,V22_G0365
+can you hear my voice,greeting,en,development,v22_semantic,V22_G0366
+greetings to your team,greeting,en,development,v22_semantic,V22_G0367
+good day to everyone,greeting,en,development,v22_semantic,V22_G0368
+hello there representative,greeting,en,development,v22_semantic,V22_G0369
+nice connecting with you,greeting,en,development,v22_semantic,V22_G0370
+anybody available to talk,greeting,en,development,v22_semantic,V22_G0371
+आपसे बात करके अच्छा लगा,greeting,hi,development,v22_semantic,V22_G0372
+कोई लाइन पर है क्या,greeting,hi,development,v22_semantic,V22_G0373
+सादर नमस्कार,greeting,hi,development,v22_semantic,V22_G0374
+आशा है आप ठीक हैं,greeting,hi,development,v22_semantic,V22_G0375
+ग्राहक सेवा को नमस्ते,greeting,hi,development,v22_semantic,V22_G0376
+शुभ दोपहर,greeting,hi,development,v22_semantic,V22_G0377
+मेरी आवाज सुनाई दे रही है,greeting,hi,development,v22_semantic,V22_G0378
+आपकी टीम को प्रणाम,greeting,hi,development,v22_semantic,V22_G0379
+नमस्कार जी बातचीत शुरू करें,greeting,hi,development,v22_semantic,V22_G0380
+नमस्कार प्रतिनिधि जी,greeting,hi,development,v22_semantic,V22_G0381
+आपसे जुड़कर खुशी हुई,greeting,hi,development,v22_semantic,V22_G0382
+बात करने के लिए कोई उपलब्ध है,greeting,hi,development,v22_semantic,V22_G0383
+আপনার সঙ্গে কথা বলে ভালো লাগছে,greeting,bn,development,v22_semantic,V22_G0384
+লাইনে কেউ আছেন কি,greeting,bn,development,v22_semantic,V22_G0385
+সাদর অভিবাদন,greeting,bn,development,v22_semantic,V22_G0386
+আশা করি ভালো আছেন,greeting,bn,development,v22_semantic,V22_G0387
+গ্রাহক পরিষেবাকে নমস্কার,greeting,bn,development,v22_semantic,V22_G0388
+শুভ অপরাহ্ণ,greeting,bn,development,v22_semantic,V22_G0389
+আমার আওয়াজ শুনতে পাচ্ছেন,greeting,bn,development,v22_semantic,V22_G0390
+আপনাদের দলকে প্রণাম,greeting,bn,development,v22_semantic,V22_G0391
+আপনার দিন শুভ হোক,greeting,bn,development,v22_semantic,V22_G0392
+নমস্কার প্রতিনিধি মহাশয়,greeting,bn,development,v22_semantic,V22_G0393
+যোগাযোগ করতে পেরে আনন্দিত,greeting,bn,development,v22_semantic,V22_G0394
+কথা বলার মতো কেউ আছেন,greeting,bn,development,v22_semantic,V22_G0395
+we can finish this conversation,goodbye,en,development,v22_semantic,V22_G0396
+nothing further from my side,goodbye,en,development,v22_semantic,V22_G0397
+i will contact you another day,goodbye,en,development,v22_semantic,V22_G0398
+you may end this session,goodbye,en,development,v22_semantic,V22_G0399
+our discussion is over,goodbye,en,development,v22_semantic,V22_G0400
+have a pleasant evening,goodbye,en,development,v22_semantic,V22_G0401
+i am signing off now,goodbye,en,development,v22_semantic,V22_G0402
+that answers everything,goodbye,en,development,v22_semantic,V22_G0403
+speak with you later,goodbye,en,development,v22_semantic,V22_G0404
+no more assistance needed,goodbye,en,development,v22_semantic,V22_G0405
+i should be leaving now,goodbye,en,development,v22_semantic,V22_G0406
+we are done talking,goodbye,en,development,v22_semantic,V22_G0407
+अब बातचीत समाप्त कर सकते हैं,goodbye,hi,development,v22_semantic,V22_G0408
+मेरी ओर से और कुछ नहीं,goodbye,hi,development,v22_semantic,V22_G0409
+किसी और दिन संपर्क करूंगा,goodbye,hi,development,v22_semantic,V22_G0410
+इस सत्र को समाप्त कर दीजिए,goodbye,hi,development,v22_semantic,V22_G0411
+हमारी चर्चा पूरी हुई,goodbye,hi,development,v22_semantic,V22_G0412
+आपकी शाम अच्छी हो,goodbye,hi,development,v22_semantic,V22_G0413
+अब मैं विदा लेता हूं,goodbye,hi,development,v22_semantic,V22_G0414
+मेरे सभी सवाल हल हो गए,goodbye,hi,development,v22_semantic,V22_G0415
+फिर कभी बात करेंगे,goodbye,hi,development,v22_semantic,V22_G0416
+अब और सहायता नहीं चाहिए,goodbye,hi,development,v22_semantic,V22_G0417
+अब मुझे जाना होगा,goodbye,hi,development,v22_semantic,V22_G0418
+हमारी बातचीत खत्म हुई,goodbye,hi,development,v22_semantic,V22_G0419
+এবার কথোপকথন শেষ করা যায়,goodbye,bn,development,v22_semantic,V22_G0420
+আমার আর কিছু বলার নেই,goodbye,bn,development,v22_semantic,V22_G0421
+অন্যদিন যোগাযোগ করব,goodbye,bn,development,v22_semantic,V22_G0422
+এই সেশনটি শেষ করুন,goodbye,bn,development,v22_semantic,V22_G0423
+আমাদের আলোচনা সম্পূর্ণ হয়েছে,goodbye,bn,development,v22_semantic,V22_G0424
+আপনার সন্ধ্যা ভালো কাটুক,goodbye,bn,development,v22_semantic,V22_G0425
+এবার বিদায় নিচ্ছি,goodbye,bn,development,v22_semantic,V22_G0426
+সব প্রশ্নের উত্তর পেয়েছি,goodbye,bn,development,v22_semantic,V22_G0427
+পরে আবার কথা হবে,goodbye,bn,development,v22_semantic,V22_G0428
+আর সাহায্যের প্রয়োজন নেই,goodbye,bn,development,v22_semantic,V22_G0429
+এবার আমাকে যেতে হবে,goodbye,bn,development,v22_semantic,V22_G0430
+আমাদের কথা শেষ হয়েছে,goodbye,bn,development,v22_semantic,V22_G0431
+i need unsecured borrowing for medical expenses,personal_loan,en,development,v22_semantic,V22_G0432
+can i finance my family celebration,personal_loan,en,development,v22_semantic,V22_G0433
+i require money for home renovation,personal_loan,en,development,v22_semantic,V22_G0434
+need emergency funds without pledging property,personal_loan,en,development,v22_semantic,V22_G0435
+can you finance my education expenses,personal_loan,en,development,v22_semantic,V22_G0436
+i want credit for household purchases,personal_loan,en,development,v22_semantic,V22_G0437
+need cash for an unexpected hospital bill,personal_loan,en,development,v22_semantic,V22_G0438
+can i borrow for a vacation,personal_loan,en,development,v22_semantic,V22_G0439
+i require an unsecured credit facility,personal_loan,en,development,v22_semantic,V22_G0440
+need funds for shifting my residence,personal_loan,en,development,v22_semantic,V22_G0441
+can i finance a family emergency,personal_loan,en,development,v22_semantic,V22_G0442
+i want borrowing for private expenses,personal_loan,en,development,v22_semantic,V22_G0443
+इलाज के खर्च के लिए बिना जमानत ऋण चाहिए,personal_loan,hi,development,v22_semantic,V22_G0444
+पारिवारिक समारोह के लिए पैसे चाहिए,personal_loan,hi,development,v22_semantic,V22_G0445
+घर की मरम्मत के लिए उधार चाहिए,personal_loan,hi,development,v22_semantic,V22_G0446
+संपत्ति गिरवी रखे बिना आपातकालीन धन चाहिए,personal_loan,hi,development,v22_semantic,V22_G0447
+पढ़ाई के खर्च के लिए ऋण चाहिए,personal_loan,hi,development,v22_semantic,V22_G0448
+घरेलू सामान खरीदने के लिए उधार चाहिए,personal_loan,hi,development,v22_semantic,V22_G0449
+अस्पताल के अचानक खर्च के लिए पैसे चाहिए,personal_loan,hi,development,v22_semantic,V22_G0450
+यात्रा के लिए उधार मिल सकता है,personal_loan,hi,development,v22_semantic,V22_G0451
+बिना सुरक्षा वाला कर्ज चाहिए,personal_loan,hi,development,v22_semantic,V22_G0452
+घर बदलने के खर्च के लिए धन चाहिए,personal_loan,hi,development,v22_semantic,V22_G0453
+पारिवारिक आपात स्थिति के लिए ऋण चाहिए,personal_loan,hi,development,v22_semantic,V22_G0454
+निजी खर्च के लिए उधार लेना है,personal_loan,hi,development,v22_semantic,V22_G0455
+চিকিৎসার জন্য জামানত ছাড়া ঋণ চাই,personal_loan,bn,development,v22_semantic,V22_G0456
+পারিবারিক অনুষ্ঠানের জন্য টাকা দরকার,personal_loan,bn,development,v22_semantic,V22_G0457
+বাড়ি মেরামতের জন্য ধার চাই,personal_loan,bn,development,v22_semantic,V22_G0458
+সম্পত্তি বন্ধক না দিয়ে জরুরি টাকা চাই,personal_loan,bn,development,v22_semantic,V22_G0459
+পড়াশোনার খরচের জন্য ঋণ চাই,personal_loan,bn,development,v22_semantic,V22_G0460
+গৃহস্থালির জিনিস কেনার জন্য ধার চাই,personal_loan,bn,development,v22_semantic,V22_G0461
+হাসপাতালের হঠাৎ খরচের জন্য টাকা দরকার,personal_loan,bn,development,v22_semantic,V22_G0462
+ভ্রমণের জন্য ধার নিতে চাই,personal_loan,bn,development,v22_semantic,V22_G0463
+জামানতবিহীন ঋণ সুবিধা চাই,personal_loan,bn,development,v22_semantic,V22_G0464
+বাসা বদলের খরচের জন্য টাকা চাই,personal_loan,bn,development,v22_semantic,V22_G0465
+পারিবারিক জরুরি অবস্থায় ঋণ দরকার,personal_loan,bn,development,v22_semantic,V22_G0466
+ব্যক্তিগত খরচের জন্য ধার নিতে চাই,personal_loan,bn,development,v22_semantic,V22_G0467
+can i pledge my gold earrings,gold_loan,en,development,v22_semantic,V22_G0468
+borrowing against twenty two carat jewellery,gold_loan,en,development,v22_semantic,V22_G0469
+can inherited ornaments be pledged,gold_loan,en,development,v22_semantic,V22_G0470
+i have a gold bracelet to use as security,gold_loan,en,development,v22_semantic,V22_G0471
+how does jewellery backed borrowing work,gold_loan,en,development,v22_semantic,V22_G0472
+can i get cash against a gold ring,gold_loan,en,development,v22_semantic,V22_G0473
+i want to pledge my wedding jewellery,gold_loan,en,development,v22_semantic,V22_G0474
+do you accept gold chains as collateral,gold_loan,en,development,v22_semantic,V22_G0475
+need financing against family gold,gold_loan,en,development,v22_semantic,V22_G0476
+can i borrow using gold pendants,gold_loan,en,development,v22_semantic,V22_G0477
+is borrowing against gold coins available,gold_loan,en,development,v22_semantic,V22_G0478
+i want a loan secured by ornaments,gold_loan,en,development,v22_semantic,V22_G0479
+क्या सोने की बालियां गिरवी रख सकता हूं,gold_loan,hi,development,v22_semantic,V22_G0480
+बाईस कैरेट के गहनों पर उधार चाहिए,gold_loan,hi,development,v22_semantic,V22_G0481
+विरासत में मिले आभूषण गिरवी रख सकते हैं,gold_loan,hi,development,v22_semantic,V22_G0482
+सोने का कंगन जमानत में देना है,gold_loan,hi,development,v22_semantic,V22_G0483
+गहनों के बदले ऋण कैसे मिलता है,gold_loan,hi,development,v22_semantic,V22_G0484
+सोने की अंगूठी पर पैसे मिलेंगे,gold_loan,hi,development,v22_semantic,V22_G0485
+शादी के गहने गिरवी रखने हैं,gold_loan,hi,development,v22_semantic,V22_G0486
+सोने की चेन जमानत में लेते हैं,gold_loan,hi,development,v22_semantic,V22_G0487
+परिवार के सोने पर वित्तीय सहायता चाहिए,gold_loan,hi,development,v22_semantic,V22_G0488
+सोने के लॉकेट पर उधार चाहिए,gold_loan,hi,development,v22_semantic,V22_G0489
+सोने के सिक्कों पर ऋण उपलब्ध है,gold_loan,hi,development,v22_semantic,V22_G0490
+आभूषणों की सुरक्षा पर कर्ज चाहिए,gold_loan,hi,development,v22_semantic,V22_G0491
+সোনার দুল বন্ধক রাখতে পারি কি,gold_loan,bn,development,v22_semantic,V22_G0492
+বাইশ ক্যারেটের গয়নার বিপরীতে ধার চাই,gold_loan,bn,development,v22_semantic,V22_G0493
+উত্তরাধিকারসূত্রে পাওয়া গয়না বন্ধক রাখা যাবে,gold_loan,bn,development,v22_semantic,V22_G0494
+সোনার বালা জামানত দিতে চাই,gold_loan,bn,development,v22_semantic,V22_G0495
+গয়নার বিপরীতে ঋণ কীভাবে পাওয়া যায়,gold_loan,bn,development,v22_semantic,V22_G0496
+সোনার আংটির বিনিময়ে টাকা পাব কি,gold_loan,bn,development,v22_semantic,V22_G0497
+বিয়ের গয়না বন্ধক রাখতে চাই,gold_loan,bn,development,v22_semantic,V22_G0498
+সোনার চেন জামানত হিসেবে নেন কি,gold_loan,bn,development,v22_semantic,V22_G0499
+পারিবারিক সোনার বিপরীতে ঋণ চাই,gold_loan,bn,development,v22_semantic,V22_G0500
+সোনার লকেটের বিপরীতে ধার চাই,gold_loan,bn,development,v22_semantic,V22_G0501
+সোনার মুদ্রার বিপরীতে ঋণ পাওয়া যায়,gold_loan,bn,development,v22_semantic,V22_G0502
+অলংকার জামানত দিয়ে ঋণ চাই,gold_loan,bn,development,v22_semantic,V22_G0503
+what income level is needed to qualify,loan_eligibility,en,development,v22_semantic,V22_G0504
+can a temporary employee qualify for credit,loan_eligibility,en,development,v22_semantic,V22_G0505
+does my credit history meet your requirements,loan_eligibility,en,development,v22_semantic,V22_G0506
+are pensioners eligible for borrowing,loan_eligibility,en,development,v22_semantic,V22_G0507
+can someone without a permanent job qualify,loan_eligibility,en,development,v22_semantic,V22_G0508
+is there an upper age restriction,loan_eligibility,en,development,v22_semantic,V22_G0509
+will existing debts affect my eligibility,loan_eligibility,en,development,v22_semantic,V22_G0510
+can a self employed applicant qualify,loan_eligibility,en,development,v22_semantic,V22_G0511
+do first time borrowers meet your criteria,loan_eligibility,en,development,v22_semantic,V22_G0512
+is a low credit rating acceptable,loan_eligibility,en,development,v22_semantic,V22_G0513
+what employment duration is required,loan_eligibility,en,development,v22_semantic,V22_G0514
+can a recent graduate qualify for financing,loan_eligibility,en,development,v22_semantic,V22_G0515
+ऋण की पात्रता के लिए कितनी आमदनी चाहिए,loan_eligibility,hi,development,v22_semantic,V22_G0516
+अस्थायी कर्मचारी कर्ज के पात्र हैं क्या,loan_eligibility,hi,development,v22_semantic,V22_G0517
+मेरा क्रेडिट इतिहास आपकी शर्तों के अनुसार है क्या,loan_eligibility,hi,development,v22_semantic,V22_G0518
+पेंशन पाने वाले ऋण के पात्र हैं क्या,loan_eligibility,hi,development,v22_semantic,V22_G0519
+स्थायी नौकरी के बिना पात्रता मिलेगी,loan_eligibility,hi,development,v22_semantic,V22_G0520
+अधिकतम आयु सीमा क्या है,loan_eligibility,hi,development,v22_semantic,V22_G0521
+पुराने कर्ज से पात्रता प्रभावित होगी,loan_eligibility,hi,development,v22_semantic,V22_G0522
+स्वरोजगार करने वाले आवेदन कर सकते हैं,loan_eligibility,hi,development,v22_semantic,V22_G0523
+पहली बार उधार लेने वाले पात्र हैं क्या,loan_eligibility,hi,development,v22_semantic,V22_G0524
+कम क्रेडिट रेटिंग स्वीकार होगी,loan_eligibility,hi,development,v22_semantic,V22_G0525
+कितने समय की नौकरी आवश्यक है,loan_eligibility,hi,development,v22_semantic,V22_G0526
+नए स्नातक ऋण के पात्र हो सकते हैं,loan_eligibility,hi,development,v22_semantic,V22_G0527
+ঋণের যোগ্যতার জন্য কত আয় দরকার,loan_eligibility,bn,development,v22_semantic,V22_G0528
+অস্থায়ী কর্মচারী ঋণের যোগ্য কি,loan_eligibility,bn,development,v22_semantic,V22_G0529
+আমার ঋণের ইতিহাস আপনাদের শর্ত পূরণ করে কি,loan_eligibility,bn,development,v22_semantic,V22_G0530
+পেনশনভোগীরা ঋণের যোগ্য কি,loan_eligibility,bn,development,v22_semantic,V22_G0531
+স্থায়ী চাকরি ছাড়া যোগ্যতা হবে কি,loan_eligibility,bn,development,v22_semantic,V22_G0532
+সর্বোচ্চ বয়সসীমা কত,loan_eligibility,bn,development,v22_semantic,V22_G0533
+পুরনো ঋণ যোগ্যতাকে প্রভাবিত করবে কি,loan_eligibility,bn,development,v22_semantic,V22_G0534
+স্বনিযুক্ত ব্যক্তি আবেদন করতে পারেন কি,loan_eligibility,bn,development,v22_semantic,V22_G0535
+প্রথমবার ঋণগ্রহীতারা যোগ্য কি,loan_eligibility,bn,development,v22_semantic,V22_G0536
+কম ক্রেডিট রেটিং গ্রহণযোগ্য কি,loan_eligibility,bn,development,v22_semantic,V22_G0537
+কতদিনের চাকরি প্রয়োজন,loan_eligibility,bn,development,v22_semantic,V22_G0538
+নতুন স্নাতক ঋণের যোগ্য হতে পারেন কি,loan_eligibility,bn,development,v22_semantic,V22_G0539
+what is the cost of borrowing annually,interest_rate,en,development,v22_semantic,V22_G0540
+do you charge fixed or floating interest,interest_rate,en,development,v22_semantic,V22_G0541
+what percentage is charged on principal,interest_rate,en,development,v22_semantic,V22_G0542
+how expensive is the borrowing rate,interest_rate,en,development,v22_semantic,V22_G0543
+can the interest percentage change later,interest_rate,en,development,v22_semantic,V22_G0544
+what is your annual lending rate,interest_rate,en,development,v22_semantic,V22_G0545
+explain the applicable rate of interest,interest_rate,en,development,v22_semantic,V22_G0546
+is interest charged on reducing balance,interest_rate,en,development,v22_semantic,V22_G0547
+what rate applies to unsecured credit,interest_rate,en,development,v22_semantic,V22_G0548
+does the interest rate depend on tenure,interest_rate,en,development,v22_semantic,V22_G0549
+tell me the percentage cost of this loan,interest_rate,en,development,v22_semantic,V22_G0550
+how much interest is charged each year,interest_rate,en,development,v22_semantic,V22_G0551
+सालाना उधार लेने की दर क्या है,interest_rate,hi,development,v22_semantic,V22_G0552
+ब्याज स्थिर है या परिवर्तनीय,interest_rate,hi,development,v22_semantic,V22_G0553
+मूलधन पर कितना प्रतिशत लगता है,interest_rate,hi,development,v22_semantic,V22_G0554
+कर्ज की ब्याज दर कितनी महंगी है,interest_rate,hi,development,v22_semantic,V22_G0555
+क्या ब्याज प्रतिशत बाद में बदल सकता है,interest_rate,hi,development,v22_semantic,V22_G0556
+आपकी वार्षिक ऋण दर क्या है,interest_rate,hi,development,v22_semantic,V22_G0557
+लागू ब्याज दर समझाइए,interest_rate,hi,development,v22_semantic,V22_G0558
+घटती शेष राशि पर ब्याज लगता है क्या,interest_rate,hi,development,v22_semantic,V22_G0559
+बिना जमानत ऋण की दर क्या है,interest_rate,hi,development,v22_semantic,V22_G0560
+अवधि के अनुसार ब्याज दर बदलती है क्या,interest_rate,hi,development,v22_semantic,V22_G0561
+इस कर्ज की प्रतिशत लागत बताइए,interest_rate,hi,development,v22_semantic,V22_G0562
+हर साल कितना ब्याज लगता है,interest_rate,hi,development,v22_semantic,V22_G0563
+বার্ষিক ঋণ নেওয়ার হার কত,interest_rate,bn,development,v22_semantic,V22_G0564
+সুদ স্থির না পরিবর্তনশীল,interest_rate,bn,development,v22_semantic,V22_G0565
+মূলধনের উপর কত শতাংশ লাগে,interest_rate,bn,development,v22_semantic,V22_G0566
+ঋণের সুদের হার কত বেশি,interest_rate,bn,development,v22_semantic,V22_G0567
+সুদের শতাংশ পরে বদলাতে পারে কি,interest_rate,bn,development,v22_semantic,V22_G0568
+আপনাদের বার্ষিক ঋণের হার কত,interest_rate,bn,development,v22_semantic,V22_G0569
+প্রযোজ্য সুদের হার বুঝিয়ে দিন,interest_rate,bn,development,v22_semantic,V22_G0570
+কমতে থাকা বকেয়ার উপর সুদ লাগে কি,interest_rate,bn,development,v22_semantic,V22_G0571
+জামানতবিহীন ঋণের হার কত,interest_rate,bn,development,v22_semantic,V22_G0572
+মেয়াদ অনুযায়ী সুদের হার বদলায় কি,interest_rate,bn,development,v22_semantic,V22_G0573
+এই ঋণের শতাংশ খরচ বলুন,interest_rate,bn,development,v22_semantic,V22_G0574
+প্রতি বছর কত সুদ লাগে,interest_rate,bn,development,v22_semantic,V22_G0575
+estimate monthly instalments for fifty thousand,emi_calculation,en,development,v22_semantic,V22_G0576
+work out repayment for two years,emi_calculation,en,development,v22_semantic,V22_G0577
+what would monthly borrowing costs be,emi_calculation,en,development,v22_semantic,V22_G0578
+calculate instalments using principal and tenure,emi_calculation,en,development,v22_semantic,V22_G0579
+show repayment amount for eighteen months,emi_calculation,en,development,v22_semantic,V22_G0580
+compute monthly payment at twelve percent,emi_calculation,en,development,v22_semantic,V22_G0581
+how much should i budget every month,emi_calculation,en,development,v22_semantic,V22_G0582
+estimate instalments if i borrow three lakh,emi_calculation,en,development,v22_semantic,V22_G0583
+calculate repayment for a five year term,emi_calculation,en,development,v22_semantic,V22_G0584
+compare monthly instalments for different durations,emi_calculation,en,development,v22_semantic,V22_G0585
+what is the monthly amount for this principal,emi_calculation,en,development,v22_semantic,V22_G0586
+help me work out an affordable instalment,emi_calculation,en,development,v22_semantic,V22_G0587
+पचास हजार की मासिक किस्त निकालिए,emi_calculation,hi,development,v22_semantic,V22_G0588
+दो साल की मासिक अदायगी की गणना करें,emi_calculation,hi,development,v22_semantic,V22_G0589
+हर महीने कर्ज की कितनी किस्त बनेगी,emi_calculation,hi,development,v22_semantic,V22_G0590
+मूलधन और अवधि से किस्त निकालिए,emi_calculation,hi,development,v22_semantic,V22_G0591
+अठारह महीने की किस्त बताइए,emi_calculation,hi,development,v22_semantic,V22_G0592
+बारह प्रतिशत पर मासिक भुगतान निकालिए,emi_calculation,hi,development,v22_semantic,V22_G0593
+हर महीने कितना बजट रखना होगा,emi_calculation,hi,development,v22_semantic,V22_G0594
+तीन लाख की मासिक किस्त का अनुमान दें,emi_calculation,hi,development,v22_semantic,V22_G0595
+पांच साल की किस्त की गणना करें,emi_calculation,hi,development,v22_semantic,V22_G0596
+अलग अवधियों की मासिक किस्त की तुलना करें,emi_calculation,hi,development,v22_semantic,V22_G0597
+इस मूलधन की मासिक राशि कितनी होगी,emi_calculation,hi,development,v22_semantic,V22_G0598
+मेरे लिए उचित किस्त की गणना करें,emi_calculation,hi,development,v22_semantic,V22_G0599
+পঞ্চাশ হাজারের মাসিক কিস্তি হিসাব করুন,emi_calculation,bn,development,v22_semantic,V22_G0600
+দুই বছরের মাসিক পরিশোধ হিসাব করুন,emi_calculation,bn,development,v22_semantic,V22_G0601
+প্রতি মাসে ঋণের কত কিস্তি হবে,emi_calculation,bn,development,v22_semantic,V22_G0602
+মূলধন ও মেয়াদ দিয়ে কিস্তি বের করুন,emi_calculation,bn,development,v22_semantic,V22_G0603
+আঠারো মাসের কিস্তি বলুন,emi_calculation,bn,development,v22_semantic,V22_G0604
+বারো শতাংশে মাসিক পেমেন্ট হিসাব করুন,emi_calculation,bn,development,v22_semantic,V22_G0605
+প্রতি মাসে কত বাজেট রাখতে হবে,emi_calculation,bn,development,v22_semantic,V22_G0606
+তিন লাখের মাসিক কিস্তির অনুমান দিন,emi_calculation,bn,development,v22_semantic,V22_G0607
+পাঁচ বছরের কিস্তি হিসাব করুন,emi_calculation,bn,development,v22_semantic,V22_G0608
+বিভিন্ন মেয়াদের মাসিক কিস্তি তুলনা করুন,emi_calculation,bn,development,v22_semantic,V22_G0609
+এই মূলধনের মাসিক পরিমাণ কত হবে,emi_calculation,bn,development,v22_semantic,V22_G0610
+সাশ্রয়ী কিস্তি হিসাব করতে সাহায্য করুন,emi_calculation,bn,development,v22_semantic,V22_G0611
+has my recent repayment been recorded,emi_status,en,development,v22_semantic,V22_G0612
+did the automatic debit go through,emi_status,en,development,v22_semantic,V22_G0613
+verify my last instalment transaction,emi_status,en,development,v22_semantic,V22_G0614
+is the previous payment reflected in your records,emi_status,en,development,v22_semantic,V22_G0615
+has my bank transfer been credited,emi_status,en,development,v22_semantic,V22_G0616
+confirm receipt of my monthly repayment,emi_status,en,development,v22_semantic,V22_G0617
+was my instalment successfully processed,emi_status,en,development,v22_semantic,V22_G0618
+can you verify my repayment receipt,emi_status,en,development,v22_semantic,V22_G0619
+is my recent transaction settled,emi_status,en,development,v22_semantic,V22_G0620
+has the amount paid been posted,emi_status,en,development,v22_semantic,V22_G0621
+did my online instalment payment succeed,emi_status,en,development,v22_semantic,V22_G0622
+check whether my previous instalment is marked paid,emi_status,en,development,v22_semantic,V22_G0623
+क्या हाल की अदायगी दर्ज हुई है,emi_status,hi,development,v22_semantic,V22_G0624
+स्वचालित कटौती सफल हुई क्या,emi_status,hi,development,v22_semantic,V22_G0625
+पिछली किस्त का लेनदेन जांचिए,emi_status,hi,development,v22_semantic,V22_G0626
+पिछला भुगतान आपके रिकॉर्ड में दिख रहा है,emi_status,hi,development,v22_semantic,V22_G0627
+बैंक से भेजी राशि जमा हुई क्या,emi_status,hi,development,v22_semantic,V22_G0628
+मासिक भुगतान की प्राप्ति की पुष्टि करें,emi_status,hi,development,v22_semantic,V22_G0629
+मेरी किस्त सफलतापूर्वक जमा हुई क्या,emi_status,hi,development,v22_semantic,V22_G0630
+अदायगी की रसीद सत्यापित करें,emi_status,hi,development,v22_semantic,V22_G0631
+हाल का लेनदेन पूरा हुआ क्या,emi_status,hi,development,v22_semantic,V22_G0632
+भुगतान की गई राशि दर्ज हुई क्या,emi_status,hi,development,v22_semantic,V22_G0633
+ऑनलाइन किस्त का भुगतान सफल हुआ,emi_status,hi,development,v22_semantic,V22_G0634
+पिछली किस्त चुकाई हुई दिख रही है क्या,emi_status,hi,development,v22_semantic,V22_G0635
+সাম্প্রতিক পরিশোধ নথিভুক্ত হয়েছে কি,emi_status,bn,development,v22_semantic,V22_G0636
+স্বয়ংক্রিয় টাকা কাটা সফল হয়েছে কি,emi_status,bn,development,v22_semantic,V22_G0637
+শেষ কিস্তির লেনদেন যাচাই করুন,emi_status,bn,development,v22_semantic,V22_G0638
+আগের পেমেন্ট রেকর্ডে দেখা যাচ্ছে কি,emi_status,bn,development,v22_semantic,V22_G0639
+ব্যাংক থেকে পাঠানো টাকা জমা হয়েছে কি,emi_status,bn,development,v22_semantic,V22_G0640
+মাসিক পরিশোধ প্রাপ্তির নিশ্চয়তা দিন,emi_status,bn,development,v22_semantic,V22_G0641
+আমার কিস্তি সফলভাবে জমা হয়েছে কি,emi_status,bn,development,v22_semantic,V22_G0642
+পরিশোধের রসিদ যাচাই করুন,emi_status,bn,development,v22_semantic,V22_G0643
+সাম্প্রতিক লেনদেন সম্পন্ন হয়েছে কি,emi_status,bn,development,v22_semantic,V22_G0644
+পরিশোধ করা টাকা নথিভুক্ত হয়েছে কি,emi_status,bn,development,v22_semantic,V22_G0645
+অনলাইন কিস্তির পেমেন্ট সফল হয়েছে কি,emi_status,bn,development,v22_semantic,V22_G0646
+আগের কিস্তি পরিশোধিত দেখাচ্ছে কি,emi_status,bn,development,v22_semantic,V22_G0647
+when must i make the next repayment,payment_due,en,development,v22_semantic,V22_G0648
+tell me the upcoming instalment deadline,payment_due,en,development,v22_semantic,V22_G0649
+is any repayment currently overdue,payment_due,en,development,v22_semantic,V22_G0650
+what is the last day to pay this month,payment_due,en,development,v22_semantic,V22_G0651
+do i have an unpaid instalment,payment_due,en,development,v22_semantic,V22_G0652
+when will the next debit happen,payment_due,en,development,v22_semantic,V22_G0653
+how many days remain before payment,payment_due,en,development,v22_semantic,V22_G0654
+what date should i keep funds available,payment_due,en,development,v22_semantic,V22_G0655
+is my repayment deadline approaching,payment_due,en,development,v22_semantic,V22_G0656
+which instalment is currently outstanding,payment_due,en,development,v22_semantic,V22_G0657
+when does the payment window close,payment_due,en,development,v22_semantic,V22_G0658
+tell me my upcoming repayment schedule,payment_due,en,development,v22_semantic,V22_G0659
+अगली अदायगी कब करनी है,payment_due,hi,development,v22_semantic,V22_G0660
+आने वाली किस्त की अंतिम तारीख बताइए,payment_due,hi,development,v22_semantic,V22_G0661
+क्या कोई भुगतान समय से बाकी है,payment_due,hi,development,v22_semantic,V22_G0662
+इस महीने भुगतान का आखिरी दिन क्या है,payment_due,hi,development,v22_semantic,V22_G0663
+क्या मेरी कोई किस्त बकाया है,payment_due,hi,development,v22_semantic,V22_G0664
+अगली कटौती कब होगी,payment_due,hi,development,v22_semantic,V22_G0665
+भुगतान करने में कितने दिन बाकी हैं,payment_due,hi,development,v22_semantic,V22_G0666
+किस तारीख तक खाते में पैसे रखने हैं,payment_due,hi,development,v22_semantic,V22_G0667
+क्या अदायगी की अंतिम तारीख पास है,payment_due,hi,development,v22_semantic,V22_G0668
+अभी कौन सी किस्त बकाया है,payment_due,hi,development,v22_semantic,V22_G0669
+भुगतान की समय सीमा कब समाप्त होगी,payment_due,hi,development,v22_semantic,V22_G0670
+आने वाली अदायगी का कार्यक्रम बताइए,payment_due,hi,development,v22_semantic,V22_G0671
+পরবর্তী পরিশোধ কখন করতে হবে,payment_due,bn,development,v22_semantic,V22_G0672
+আসন্ন কিস্তির শেষ তারিখ বলুন,payment_due,bn,development,v22_semantic,V22_G0673
+কোনো পরিশোধের সময় পেরিয়ে গেছে কি,payment_due,bn,development,v22_semantic,V22_G0674
+এই মাসে পেমেন্টের শেষ দিন কোনটি,payment_due,bn,development,v22_semantic,V22_G0675
+আমার কোনো কিস্তি বাকি আছে কি,payment_due,bn,development,v22_semantic,V22_G0676
+পরবর্তী টাকা কাটা কখন হবে,payment_due,bn,development,v22_semantic,V22_G0677
+পেমেন্ট করতে কতদিন বাকি,payment_due,bn,development,v22_semantic,V22_G0678
+কোন তারিখে অ্যাকাউন্টে টাকা রাখতে হবে,payment_due,bn,development,v22_semantic,V22_G0679
+পরিশোধের শেষ তারিখ কাছে এসেছে কি,payment_due,bn,development,v22_semantic,V22_G0680
+বর্তমানে কোন কিস্তি বকেয়া,payment_due,bn,development,v22_semantic,V22_G0681
+পেমেন্টের সময়সীমা কখন শেষ হবে,payment_due,bn,development,v22_semantic,V22_G0682
+আসন্ন পরিশোধের সময়সূচি বলুন,payment_due,bn,development,v22_semantic,V22_G0683
+has the underwriting process finished,loan_status,en,development,v22_semantic,V22_G0684
+is my credit request still being reviewed,loan_status,en,development,v22_semantic,V22_G0685
+did you sanction my borrowing request,loan_status,en,development,v22_semantic,V22_G0686
+when will approved funds be released,loan_status,en,development,v22_semantic,V22_G0687
+has the verification stage been completed,loan_status,en,development,v22_semantic,V22_G0688
+track the progress of my credit request,loan_status,en,development,v22_semantic,V22_G0689
+was my financing request rejected,loan_status,en,development,v22_semantic,V22_G0690
+has the sanction letter been issued,loan_status,en,development,v22_semantic,V22_G0691
+is my application awaiting a decision,loan_status,en,development,v22_semantic,V22_G0692
+what stage is my borrowing request at,loan_status,en,development,v22_semantic,V22_G0693
+have the approved funds been transferred,loan_status,en,development,v22_semantic,V22_G0694
+check the progress of my submitted application,loan_status,en,development,v22_semantic,V22_G0695
+क्या ऋण मूल्यांकन की प्रक्रिया पूरी हुई,loan_status,hi,development,v22_semantic,V22_G0696
+मेरा कर्ज आवेदन अभी जांच में है क्या,loan_status,hi,development,v22_semantic,V22_G0697
+क्या मेरा उधार स्वीकृत हुआ,loan_status,hi,development,v22_semantic,V22_G0698
+स्वीकृत धन कब जारी होगा,loan_status,hi,development,v22_semantic,V22_G0699
+सत्यापन का चरण पूरा हुआ क्या,loan_status,hi,development,v22_semantic,V22_G0700
+मेरे ऋण अनुरोध की प्रगति बताइए,loan_status,hi,development,v22_semantic,V22_G0701
+क्या मेरा वित्तीय अनुरोध अस्वीकार हुआ,loan_status,hi,development,v22_semantic,V22_G0702
+स्वीकृति पत्र जारी हुआ क्या,loan_status,hi,development,v22_semantic,V22_G0703
+मेरे आवेदन पर निर्णय बाकी है क्या,loan_status,hi,development,v22_semantic,V22_G0704
+मेरा कर्ज अनुरोध किस चरण में है,loan_status,hi,development,v22_semantic,V22_G0705
+स्वीकृत राशि भेजी गई क्या,loan_status,hi,development,v22_semantic,V22_G0706
+जमा किए आवेदन की प्रगति जांचिए,loan_status,hi,development,v22_semantic,V22_G0707
+ঋণ মূল্যায়নের প্রক্রিয়া শেষ হয়েছে কি,loan_status,bn,development,v22_semantic,V22_G0708
+আমার ঋণের আবেদন এখনও পর্যালোচনায় আছে কি,loan_status,bn,development,v22_semantic,V22_G0709
+আমার ধার অনুমোদিত হয়েছে কি,loan_status,bn,development,v22_semantic,V22_G0710
+অনুমোদিত টাকা কখন ছাড়া হবে,loan_status,bn,development,v22_semantic,V22_G0711
+যাচাইয়ের ধাপ শেষ হয়েছে কি,loan_status,bn,development,v22_semantic,V22_G0712
+আমার ঋণের অনুরোধের অগ্রগতি বলুন,loan_status,bn,development,v22_semantic,V22_G0713
+আমার অর্থায়নের আবেদন প্রত্যাখ্যাত হয়েছে কি,loan_status,bn,development,v22_semantic,V22_G0714
+অনুমোদনপত্র জারি হয়েছে কি,loan_status,bn,development,v22_semantic,V22_G0715
+আমার আবেদনের সিদ্ধান্ত বাকি আছে কি,loan_status,bn,development,v22_semantic,V22_G0716
+আমার ঋণের অনুরোধ কোন পর্যায়ে আছে,loan_status,bn,development,v22_semantic,V22_G0717
+অনুমোদিত টাকা পাঠানো হয়েছে কি,loan_status,bn,development,v22_semantic,V22_G0718
+জমা দেওয়া আবেদনের অগ্রগতি যাচাই করুন,loan_status,bn,development,v22_semantic,V22_G0719
+which identity proofs are acceptable,loan_documents,en,development,v22_semantic,V22_G0720
+do you require bank account statements,loan_documents,en,development,v22_semantic,V22_G0721
+should i submit employment certificates,loan_documents,en,development,v22_semantic,V22_G0722
+is address verification paperwork necessary,loan_documents,en,development,v22_semantic,V22_G0723
+do i need passport size photographs,loan_documents,en,development,v22_semantic,V22_G0724
+which income evidence should i provide,loan_documents,en,development,v22_semantic,V22_G0725
+are digital copies of documents accepted,loan_documents,en,development,v22_semantic,V22_G0726
+do you need tax return records,loan_documents,en,development,v22_semantic,V22_G0727
+what paperwork must accompany my application,loan_documents,en,development,v22_semantic,V22_G0728
+is a residence certificate required,loan_documents,en,development,v22_semantic,V22_G0729
+should i provide my employer identification,loan_documents,en,development,v22_semantic,V22_G0730
+list the supporting documents for borrowing,loan_documents,en,development,v22_semantic,V22_G0731
+कौन से पहचान प्रमाण स्वीकार हैं,loan_documents,hi,development,v22_semantic,V22_G0732
+बैंक खाते का विवरण देना जरूरी है क्या,loan_documents,hi,development,v22_semantic,V22_G0733
+रोजगार प्रमाणपत्र जमा करना होगा क्या,loan_documents,hi,development,v22_semantic,V22_G0734
+पते के सत्यापन का दस्तावेज जरूरी है,loan_documents,hi,development,v22_semantic,V22_G0735
+पासपोर्ट आकार की तस्वीरें चाहिए क्या,loan_documents,hi,development,v22_semantic,V22_G0736
+आमदनी का कौन सा प्रमाण देना है,loan_documents,hi,development,v22_semantic,V22_G0737
+दस्तावेजों की डिजिटल प्रतियां स्वीकार हैं,loan_documents,hi,development,v22_semantic,V22_G0738
+आयकर रिटर्न का रिकॉर्ड चाहिए क्या,loan_documents,hi,development,v22_semantic,V22_G0739
+आवेदन के साथ कौन से कागजात लगेंगे,loan_documents,hi,development,v22_semantic,V22_G0740
+निवास प्रमाणपत्र आवश्यक है क्या,loan_documents,hi,development,v22_semantic,V22_G0741
+नियोक्ता का पहचान पत्र देना होगा,loan_documents,hi,development,v22_semantic,V22_G0742
+ऋण के लिए जरूरी कागजात की सूची दें,loan_documents,hi,development,v22_semantic,V22_G0743
+কোন পরিচয় প্রমাণ গ্রহণযোগ্য,loan_documents,bn,development,v22_semantic,V22_G0744
+ব্যাংক অ্যাকাউন্টের বিবরণ দিতে হবে কি,loan_documents,bn,development,v22_semantic,V22_G0745
+চাকরির শংসাপত্র জমা দিতে হবে কি,loan_documents,bn,development,v22_semantic,V22_G0746
+ঠিকানা যাচাইয়ের নথি প্রয়োজন কি,loan_documents,bn,development,v22_semantic,V22_G0747
+পাসপোর্ট মাপের ছবি লাগবে কি,loan_documents,bn,development,v22_semantic,V22_G0748
+আয়ের কোন প্রমাণ দিতে হবে,loan_documents,bn,development,v22_semantic,V22_G0749
+নথির ডিজিটাল কপি গ্রহণযোগ্য কি,loan_documents,bn,development,v22_semantic,V22_G0750
+আয়কর রিটার্নের রেকর্ড লাগবে কি,loan_documents,bn,development,v22_semantic,V22_G0751
+আবেদনের সঙ্গে কোন কাগজপত্র লাগবে,loan_documents,bn,development,v22_semantic,V22_G0752
+বাসস্থানের শংসাপত্র প্রয়োজন কি,loan_documents,bn,development,v22_semantic,V22_G0753
+নিয়োগকর্তার পরিচয়পত্র দিতে হবে কি,loan_documents,bn,development,v22_semantic,V22_G0754
+ঋণের সহায়ক নথির তালিকা দিন,loan_documents,bn,development,v22_semantic,V22_G0755
+i want to settle the loan before maturity,loan_foreclosure,en,development,v22_semantic,V22_G0756
+how can i terminate my borrowing early,loan_foreclosure,en,development,v22_semantic,V22_G0757
+tell me the premature settlement procedure,loan_foreclosure,en,development,v22_semantic,V22_G0758
+can i repay the outstanding principal in one transaction,loan_foreclosure,en,development,v22_semantic,V22_G0759
+what are the charges for early closure,loan_foreclosure,en,development,v22_semantic,V22_G0760
+i wish to clear all future instalments together,loan_foreclosure,en,development,v22_semantic,V22_G0761
+how do i obtain a closure statement,loan_foreclosure,en,development,v22_semantic,V22_G0762
+can i finish repayment ahead of schedule,loan_foreclosure,en,development,v22_semantic,V22_G0763
+i want to discharge my remaining liability,loan_foreclosure,en,development,v22_semantic,V22_G0764
+explain full prepayment of the loan,loan_foreclosure,en,development,v22_semantic,V22_G0765
+can i end my credit agreement early,loan_foreclosure,en,development,v22_semantic,V22_G0766
+what amount is needed for complete loan settlement,loan_foreclosure,en,development,v22_semantic,V22_G0767
+अवधि पूरी होने से पहले ऋण निपटाना है,loan_foreclosure,hi,development,v22_semantic,V22_G0768
+कर्ज समय से पहले समाप्त कैसे करें,loan_foreclosure,hi,development,v22_semantic,V22_G0769
+समयपूर्व निपटान की प्रक्रिया बताइए,loan_foreclosure,hi,development,v22_semantic,V22_G0770
+बाकी मूलधन एक बार में चुका सकता हूं,loan_foreclosure,hi,development,v22_semantic,V22_G0771
+जल्दी ऋण बंद करने का शुल्क क्या है,loan_foreclosure,hi,development,v22_semantic,V22_G0772
+भविष्य की सभी किस्तें एक साथ चुकानी हैं,loan_foreclosure,hi,development,v22_semantic,V22_G0773
+ऋण बंद करने का विवरण कैसे मिलेगा,loan_foreclosure,hi,development,v22_semantic,V22_G0774
+निर्धारित समय से पहले अदायगी पूरी कर सकता हूं,loan_foreclosure,hi,development,v22_semantic,V22_G0775
+बाकी देनदारी पूरी समाप्त करनी है,loan_foreclosure,hi,development,v22_semantic,V22_G0776
+कर्ज के पूर्ण पूर्व भुगतान की प्रक्रिया समझाइए,loan_foreclosure,hi,development,v22_semantic,V22_G0777
+ऋण समझौता जल्दी समाप्त कर सकता हूं,loan_foreclosure,hi,development,v22_semantic,V22_G0778
+पूरे कर्ज के निपटान के लिए कितनी राशि चाहिए,loan_foreclosure,hi,development,v22_semantic,V22_G0779
+মেয়াদ শেষ হওয়ার আগে ঋণ মেটাতে চাই,loan_foreclosure,bn,development,v22_semantic,V22_G0780
+সময়ের আগে ধার বন্ধ করব কীভাবে,loan_foreclosure,bn,development,v22_semantic,V22_G0781
+আগাম নিষ্পত্তির পদ্ধতি বলুন,loan_foreclosure,bn,development,v22_semantic,V22_G0782
+বাকি মূলধন একবারে শোধ করতে পারি কি,loan_foreclosure,bn,development,v22_semantic,V22_G0783
+আগে ঋণ বন্ধ করার চার্জ কত,loan_foreclosure,bn,development,v22_semantic,V22_G0784
+ভবিষ্যতের সব কিস্তি একসঙ্গে মেটাতে চাই,loan_foreclosure,bn,development,v22_semantic,V22_G0785
+ঋণ বন্ধের বিবরণ কীভাবে পাব,loan_foreclosure,bn,development,v22_semantic,V22_G0786
+নির্ধারিত সময়ের আগে পরিশোধ শেষ করতে পারি কি,loan_foreclosure,bn,development,v22_semantic,V22_G0787
+বাকি দায় সম্পূর্ণ শেষ করতে চাই,loan_foreclosure,bn,development,v22_semantic,V22_G0788
+ঋণের সম্পূর্ণ আগাম পরিশোধ বুঝিয়ে দিন,loan_foreclosure,bn,development,v22_semantic,V22_G0789
+ঋণের চুক্তি আগে শেষ করতে পারি কি,loan_foreclosure,bn,development,v22_semantic,V22_G0790
+সম্পূর্ণ ঋণ নিষ্পত্তির জন্য কত টাকা লাগবে,loan_foreclosure,bn,development,v22_semantic,V22_G0791
+an unauthorized debit appeared on my account,complaint,en,development,v22_semantic,V22_G0792
+your staff behaved disrespectfully,complaint,en,development,v22_semantic,V22_G0793
+i was billed an incorrect processing fee,complaint,en,development,v22_semantic,V22_G0794
+my refund has not arrived despite repeated requests,complaint,en,development,v22_semantic,V22_G0795
+the repayment amount was wrongly recorded,complaint,en,development,v22_semantic,V22_G0796
+i received misleading information from your employee,complaint,en,development,v22_semantic,V22_G0797
+there is an unexplained charge on my statement,complaint,en,development,v22_semantic,V22_G0798
+i am dissatisfied with your collection service,complaint,en,development,v22_semantic,V22_G0799
+my account shows a transaction i never authorized,complaint,en,development,v22_semantic,V22_G0800
+your representative made an incorrect promise,complaint,en,development,v22_semantic,V22_G0801
+i was penalized despite paying on time,complaint,en,development,v22_semantic,V22_G0802
+please investigate this incorrect deduction,complaint,en,development,v22_semantic,V22_G0803
+मेरे खाते से बिना अनुमति पैसे कटे,complaint,hi,development,v22_semantic,V22_G0804
+आपके कर्मचारी ने दुर्व्यवहार किया,complaint,hi,development,v22_semantic,V22_G0805
+मुझसे गलत प्रोसेसिंग शुल्क लिया गया,complaint,hi,development,v22_semantic,V22_G0806
+बार बार कहने पर भी रिफंड नहीं आया,complaint,hi,development,v22_semantic,V22_G0807
+अदायगी की राशि गलत दर्ज हुई,complaint,hi,development,v22_semantic,V22_G0808
+आपके कर्मचारी ने भ्रामक जानकारी दी,complaint,hi,development,v22_semantic,V22_G0809
+मेरे विवरण में अज्ञात शुल्क है,complaint,hi,development,v22_semantic,V22_G0810
+आपकी वसूली सेवा से असंतुष्ट हूं,complaint,hi,development,v22_semantic,V22_G0811
+मेरे खाते में अनधिकृत लेनदेन दिख रहा है,complaint,hi,development,v22_semantic,V22_G0812
+आपके प्रतिनिधि ने गलत वादा किया,complaint,hi,development,v22_semantic,V22_G0813
+समय पर भुगतान के बावजूद जुर्माना लगा,complaint,hi,development,v22_semantic,V22_G0814
+इस गलत कटौती की जांच कीजिए,complaint,hi,development,v22_semantic,V22_G0815
+আমার অ্যাকাউন্ট থেকে অনুমতি ছাড়া টাকা কাটা হয়েছে,complaint,bn,development,v22_semantic,V22_G0816
+আপনাদের কর্মী খারাপ ব্যবহার করেছেন,complaint,bn,development,v22_semantic,V22_G0817
+আমার কাছ থেকে ভুল প্রসেসিং ফি নেওয়া হয়েছে,complaint,bn,development,v22_semantic,V22_G0818
+বারবার বলার পরেও টাকা ফেরত আসেনি,complaint,bn,development,v22_semantic,V22_G0819
+পরিশোধের পরিমাণ ভুল নথিভুক্ত হয়েছে,complaint,bn,development,v22_semantic,V22_G0820
+আপনাদের কর্মী বিভ্রান্তিকর তথ্য দিয়েছেন,complaint,bn,development,v22_semantic,V22_G0821
+আমার বিবরণে অজানা চার্জ আছে,complaint,bn,development,v22_semantic,V22_G0822
+আপনাদের আদায় পরিষেবায় অসন্তুষ্ট,complaint,bn,development,v22_semantic,V22_G0823
+অ্যাকাউন্টে অননুমোদিত লেনদেন দেখা যাচ্ছে,complaint,bn,development,v22_semantic,V22_G0824
+আপনাদের প্রতিনিধি ভুল প্রতিশ্রুতি দিয়েছেন,complaint,bn,development,v22_semantic,V22_G0825
+সময়ে পেমেন্ট করেও জরিমানা হয়েছে,complaint,bn,development,v22_semantic,V22_G0826
+এই ভুল টাকা কাটার তদন্ত করুন,complaint,bn,development,v22_semantic,V22_G0827
+connect me with a real representative,human_agent,en,development,v22_semantic,V22_G0828
+i prefer speaking with an employee,human_agent,en,development,v22_semantic,V22_G0829
+transfer this conversation to a supervisor,human_agent,en,development,v22_semantic,V22_G0830
+can a person handle my request,human_agent,en,development,v22_semantic,V22_G0831
+i need assistance from the support desk,human_agent,en,development,v22_semantic,V22_G0832
+arrange a conversation with a loan officer,human_agent,en,development,v22_semantic,V22_G0833
+let me speak with someone from your office,human_agent,en,development,v22_semantic,V22_G0834
+i do not want automated assistance,human_agent,en,development,v22_semantic,V22_G0835
+can you transfer me to customer care staff,human_agent,en,development,v22_semantic,V22_G0836
+i need to discuss this with an executive,human_agent,en,development,v22_semantic,V22_G0837
+please escalate me to a senior representative,human_agent,en,development,v22_semantic,V22_G0838
+get me a human customer service operator,human_agent,en,development,v22_semantic,V22_G0839
+मुझे वास्तविक प्रतिनिधि से जोड़िए,human_agent,hi,development,v22_semantic,V22_G0840
+मैं किसी कर्मचारी से बात करना चाहता हूं,human_agent,hi,development,v22_semantic,V22_G0841
+बातचीत पर्यवेक्षक को भेजिए,human_agent,hi,development,v22_semantic,V22_G0842
+कोई व्यक्ति मेरा अनुरोध संभाल सकता है,human_agent,hi,development,v22_semantic,V22_G0843
+सहायता केंद्र के कर्मचारी की मदद चाहिए,human_agent,hi,development,v22_semantic,V22_G0844
+ऋण अधिकारी से बातचीत कराइए,human_agent,hi,development,v22_semantic,V22_G0845
+आपके कार्यालय के किसी व्यक्ति से बात कराएं,human_agent,hi,development,v22_semantic,V22_G0846
+मुझे स्वचालित सहायता नहीं चाहिए,human_agent,hi,development,v22_semantic,V22_G0847
+ग्राहक सेवा कर्मचारी से जोड़ सकते हैं,human_agent,hi,development,v22_semantic,V22_G0848
+किसी अधिकारी से इस बारे में चर्चा करनी है,human_agent,hi,development,v22_semantic,V22_G0849
+वरिष्ठ प्रतिनिधि से संपर्क कराइए,human_agent,hi,development,v22_semantic,V22_G0850
+मानव ग्राहक सेवा ऑपरेटर से जोड़िए,human_agent,hi,development,v22_semantic,V22_G0851
+আমাকে একজন প্রকৃত প্রতিনিধির সঙ্গে যুক্ত করুন,human_agent,bn,development,v22_semantic,V22_G0852
+আমি একজন কর্মীর সঙ্গে কথা বলতে চাই,human_agent,bn,development,v22_semantic,V22_G0853
+কথোপকথনটি সুপারভাইজারের কাছে পাঠান,human_agent,bn,development,v22_semantic,V22_G0854
+কোনো ব্যক্তি আমার অনুরোধ সামলাতে পারবেন কি,human_agent,bn,development,v22_semantic,V22_G0855
+সহায়তা কেন্দ্রের কর্মীর সাহায্য চাই,human_agent,bn,development,v22_semantic,V22_G0856
+ঋণ কর্মকর্তার সঙ্গে কথা বলার ব্যবস্থা করুন,human_agent,bn,development,v22_semantic,V22_G0857
+আপনাদের অফিসের কারও সঙ্গে কথা বলান,human_agent,bn,development,v22_semantic,V22_G0858
+স্বয়ংক্রিয় সহায়তা চাই না,human_agent,bn,development,v22_semantic,V22_G0859
+গ্রাহক পরিষেবার কর্মীর সঙ্গে যুক্ত করবেন কি,human_agent,bn,development,v22_semantic,V22_G0860
+একজন কর্মকর্তার সঙ্গে আলোচনা করতে চাই,human_agent,bn,development,v22_semantic,V22_G0861
+সিনিয়র প্রতিনিধির সঙ্গে যোগাযোগ করান,human_agent,bn,development,v22_semantic,V22_G0862
+মানব গ্রাহক পরিষেবা অপারেটরের সঙ্গে যুক্ত করুন,human_agent,bn,development,v22_semantic,V22_G0863
+recommend a vegetarian dinner recipe,out_of_scope,en,development,v22_semantic,V22_G0864
+who discovered gravity,out_of_scope,en,development,v22_semantic,V22_G0865
+teach me python programming,out_of_scope,en,development,v22_semantic,V22_G0866
+what is the capital of japan,out_of_scope,en,development,v22_semantic,V22_G0867
+suggest a movie for tonight,out_of_scope,en,development,v22_semantic,V22_G0868
+explain how plants grow,out_of_scope,en,development,v22_semantic,V22_G0869
+find a cricket match result,out_of_scope,en,development,v22_semantic,V22_G0870
+how do i repair a bicycle,out_of_scope,en,development,v22_semantic,V22_G0871
+translate this poem into french,out_of_scope,en,development,v22_semantic,V22_G0872
+suggest exercises for beginners,out_of_scope,en,development,v22_semantic,V22_G0873
+tell me about the solar system,out_of_scope,en,development,v22_semantic,V22_G0874
+how can i grow tomatoes,out_of_scope,en,development,v22_semantic,V22_G0875
+शाकाहारी खाना बनाने की विधि बताइए,out_of_scope,hi,development,v22_semantic,V22_G0876
+गुरुत्वाकर्षण की खोज किसने की,out_of_scope,hi,development,v22_semantic,V22_G0877
+पाइथन प्रोग्रामिंग सिखाइए,out_of_scope,hi,development,v22_semantic,V22_G0878
+जापान की राजधानी क्या है,out_of_scope,hi,development,v22_semantic,V22_G0879
+आज रात देखने के लिए फिल्म सुझाइए,out_of_scope,hi,development,v22_semantic,V22_G0880
+पौधे कैसे बढ़ते हैं समझाइए,out_of_scope,hi,development,v22_semantic,V22_G0881
+क्रिकेट मैच का परिणाम बताइए,out_of_scope,hi,development,v22_semantic,V22_G0882
+साइकिल की मरम्मत कैसे करें,out_of_scope,hi,development,v22_semantic,V22_G0883
+इस कविता का फ्रेंच में अनुवाद करें,out_of_scope,hi,development,v22_semantic,V22_G0884
+शुरुआती लोगों के लिए व्यायाम सुझाइए,out_of_scope,hi,development,v22_semantic,V22_G0885
+सौरमंडल के बारे में बताइए,out_of_scope,hi,development,v22_semantic,V22_G0886
+टमाटर कैसे उगाएं,out_of_scope,hi,development,v22_semantic,V22_G0887
+নিরামিষ রান্নার রেসিপি বলুন,out_of_scope,bn,development,v22_semantic,V22_G0888
+মাধ্যাকর্ষণ কে আবিষ্কার করেছিলেন,out_of_scope,bn,development,v22_semantic,V22_G0889
+পাইথন প্রোগ্রামিং শেখান,out_of_scope,bn,development,v22_semantic,V22_G0890
+জাপানের রাজধানী কী,out_of_scope,bn,development,v22_semantic,V22_G0891
+আজ রাতে দেখার জন্য সিনেমা বলুন,out_of_scope,bn,development,v22_semantic,V22_G0892
+গাছ কীভাবে বেড়ে ওঠে বুঝিয়ে দিন,out_of_scope,bn,development,v22_semantic,V22_G0893
+ক্রিকেট ম্যাচের ফলাফল বলুন,out_of_scope,bn,development,v22_semantic,V22_G0894
+সাইকেল মেরামত কীভাবে করব,out_of_scope,bn,development,v22_semantic,V22_G0895
+এই কবিতাটি ফরাসিতে অনুবাদ করুন,out_of_scope,bn,development,v22_semantic,V22_G0896
+নতুনদের জন্য ব্যায়াম বলুন,out_of_scope,bn,development,v22_semantic,V22_G0897
+সৌরজগৎ সম্পর্কে বলুন,out_of_scope,bn,development,v22_semantic,V22_G0898
+টমেটো কীভাবে চাষ করব,out_of_scope,bn,development,v22_semantic,V22_G0899

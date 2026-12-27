@@ -1,0 +1,2251 @@
+﻿text,intent,language,group_id,is_augmented
+দয়া করে সাপোর্ট এজেন্টের সঙ্গে কথা বলব,human_agent,bn,G0026,True
+একটু সাহায্য করুন গোল্ড লোন কীভাবে কাজ করে,gold_loan,bn,G0080,True
+जरा बताइए गहनों पर कितना लोन मिलेगा,gold_loan,hi,G0259,True
+how much would i repay every month as soon as possible,emi_calculation,en,G0285,True
+আমাকে বলুন আমার ঋণ কবে অনুমোদিত হবে,loan_status,bn,G0156,True
+loanের আবেদন ট্র্যাক করুন,loan_status,bn,G0111,True
+फिल्म की टिकट बुक करो.,out_of_scope,hi,G0146,True
+quick question tell me about loans against gold,gold_loan,en,G0162,True
+excuse me check my loan application status,loan_status,en,G0002,True
+what are the eligibility criteria please,loan_eligibility,en,G0100,True
+কিস্তির পেমেন্ট ইতিহাস দেখান,emi_status,bn,G0208,False
+एक सवाल है लोन के लिए कितना क्रेडिट स्कोर चाहिए,loan_eligibility,hi,G0262,True
+আগাম পরিশোধের চার্জ কত তাড়াতাড়ি বলুন,loan_foreclosure,bn,G0104,True
+listen when is my next payment due,payment_due,en,G0154,True
+excuse me which papers are needed for a loan,loan_documents,en,G0070,True
+can you help me can i close my loan early,loan_foreclosure,en,G0108,True
+hello see you later,goodbye,en,G0188,True
+ব্যক্তিগত খরচের জন্য ঋণ চাই ধন্যবাদ,personal_loan,bn,G0079,True
+एक सवाल है कस्टमर केयर से जोड़िए,human_agent,hi,G0158,True
+i want to close my loan account permanently if possible,loan_foreclosure,en,G0324,True
+মাফ করবেন কিস্তির পেমেন্ট স্ট্যাটাস দেখুন,emi_status,bn,G0018,True
+দয়া করে এখনকার মতো বিদায়,goodbye,bn,G0236,True
+do i need identity proof right now,loan_documents,en,G0103,True
+what documents are required.,loan_documents,en,G0071,True
+what is the deadline for my installment thanks,payment_due,en,G0297,True
+गाना चलाओ जी,out_of_scope,hi,G0118,True
+कॉल बंद कर दीजिए,goodbye,hi,G0241,False
+কিস্তির payment স্ট্যাটাস দেখুন,emi_status,bn,G0018,True
+tell me my emi due date please,payment_due,en,G0220,True
+আমার পেমেন্ট সম্পন্ন হয়েছে কি দেখুন,emi_status,bn,G0296,False
+सुनिए लोन के लिए कौन से दस्तावेज चाहिए,loan_documents,hi,G0073,True
+আমি স্বয়ংক্রিয় পরিষেবা চাই না একটু বলবেন,human_agent,bn,G0350,True
+हेलो कस्टमर सपोर्ट,greeting,hi,G0232,False
+একটা প্রশ্ন আছে সাপোর্ট এজেন্টের সঙ্গে কথা বলব,human_agent,bn,G0026,True
+लोन पर कितना ब्याज लगेगा अगर संभव हो,interest_rate,hi,G0065,True
+अलविदा,goodbye,hi,G0012,False
+ईएमआई की अंतिम तारीख बताइए अभी,payment_due,hi,G0038,True
+क्या मेरा लोन मंजूर हुआ,loan_status,hi,G0096,False
+hi there please help,greeting,en,G0098,True
+হ্যালো আমার ঋণ অনুমোদিত হয়েছে কি,loan_status,bn,G0174,True
+मुझसे गलत शुल्क लिया गया जी,complaint,hi,G0135,True
+প্লিজ আমার কত ইএমআই বকেয়া রয়েছে,payment_due,bn,G0302,True
+ঋণের সুদের শতাংশ বলুন,interest_rate,bn,G0272,False
+मेरा भुगतान गलत दर्ज हुआ,complaint,hi,G0027,False
+माफ कीजिए क्या मेरा कोई भुगतान बाकी है,payment_due,hi,G0069,True
+i need a personal loan as soon as possible,personal_loan,en,G0011,True
+what credit score is needed to qualify thanks,loan_eligibility,en,G0261,True
+আমাকে বলুন আমি কি ঋণের জন্য যোগ্য,loan_eligibility,bn,G0047,True
+हेलो क्या मेरी ईएमआई ट्रांजैक्शन सफल हुई,emi_status,hi,G0289,True
+একটি রেস্তোরাঁর পরামর্শ দিন?,out_of_scope,bn,G0353,True
+क्या मैं लोन के लिए पात्र हूं?,loan_eligibility,hi,G0185,True
+customer support my account was charged twice,complaint,en,G0336,True
+आज मौसम कैसा है.,out_of_scope,hi,G0196,True
+জামানত ছাড়া ব্যক্তিগত ঋণ চাই একটু বলবেন,personal_loan,bn,G0245,True
+फुटबॉल मैच किसने जीता कृपया,out_of_scope,hi,G0355,True
+can i repay everything before maturity if possible,loan_foreclosure,en,G0327,True
+please show my upcoming repayment date,payment_due,en,G0303,True
+please see you later,goodbye,en,G0188,True
+আমার ইএমআই লেনদেন সফল হয়েছে কি প্লিজ,emi_status,bn,G0290,True
+একটু বলুন জামানত ছাড়া ব্যক্তিগত ঋণ চাই,personal_loan,bn,G0245,True
+what is my outstanding installment,payment_due,en,G0064,False
+my account was charged twice,complaint,en,G0336,False
+how do i foreclose my loan.,loan_foreclosure,en,G0207,True
+did you receive my last payment,emi_status,en,G0222,False
+customer support what is my outstanding installment,payment_due,en,G0064,True
+one question is my application still under review,loan_status,en,G0309,True
+जरा बताइए लोन आवेदन ट्रैक करें,loan_status,hi,G0049,True
+सुनिए बातचीत समाप्त करें,goodbye,hi,G0168,True
+আবার দেখা হবে প্লিজ,goodbye,bn,G0003,True
+मासिक भुगतान का अनुमान बताइए,emi_calculation,hi,G0166,False
+सुनिए क्या मैं लोन के लिए पात्र हूं,loan_eligibility,hi,G0185,True
+please has my application been rejected,loan_status,en,G0306,True
+can you help me has my loan been approved,loan_status,en,G0215,True
+গয়না বন্ধক রাখতে চাই তাড়াতাড়ি বলুন,gold_loan,bn,G0150,True
+প্লিজ আয়ের প্রমাণ কি দরকার,loan_documents,bn,G0004,True
+i need to speak with a customer service officer please help,human_agent,en,G0342,True
+customer support can i settle the remaining balance,loan_foreclosure,en,G0125,True
+হ্যালো পুরো ঋণ পরিশোধ করতে চাই,loan_foreclosure,bn,G0045,True
+i want to estimate monthly repayments please,emi_calculation,en,G0091,True
+how are you if possible,greeting,en,G0126,True
+i want to mortgage my gold necklace please,gold_loan,en,G0255,True
+একটি গান চালান,out_of_scope,bn,G0216,False
+who won the football match,out_of_scope,en,G0354,False
+একটি রেস্তোরাঁর পরামর্শ দিন,out_of_scope,bn,G0353,False
+सुनिए क्या आय प्रमाण जरूरी है,loan_documents,hi,G0042,True
+আমার আবেদন কি এখনও পর্যালোচনাধীন প্লিজ,loan_status,bn,G0311,True
+i am unhappy with the service right now,complaint,en,G0189,True
+can i settle the remaining balance,loan_foreclosure,en,G0125,False
+मुझे मदद चाहिए एक लाख की ईएमआई निकालिए,emi_calculation,hi,G0025,True
+one question connect me to a support executive,human_agent,en,G0001,True
+one question i want to borrow money for personal expenses,personal_loan,en,G0021,True
+मेरे लिए पिज्जा ऑर्डर करो,out_of_scope,hi,G0358,False
+जी लोन के लिए न्यूनतम उम्र क्या है,loan_eligibility,hi,G0204,True
+जी मेरे लोन का स्टेटस बताइए,loan_status,hi,G0081,True
+can i settle the remaining balance as soon as possible,loan_foreclosure,en,G0125,True
+নমস্কার দুই বছরের মাসিক ইএমআই হিসাব করুন,emi_calculation,bn,G0284,True
+please was my monthly installment successful,emi_status,en,G0148,True
+मुझे मदद चाहिए ईएमआई की अंतिम तारीख बताइए,payment_due,hi,G0038,True
+how much will my installment be right now,emi_calculation,en,G0087,True
+excuse me what are the eligibility criteria,loan_eligibility,en,G0100,True
+व्यक्तिगत ऋण के बारे में बताइए.,personal_loan,hi,G0113,True
+বিলিংয়ের ভুলের অভিযোগ করতে চাই এখনই,complaint,bn,G0335,True
+माफ कीजिए क्या पहचान पत्र जरूरी है,loan_documents,hi,G0040,True
+হাই তাড়াতাড়ি বলুন,greeting,bn,G0227,True
+আপনি কেমন আছেন.,greeting,bn,G0077,True
+listen how much would i repay every month,emi_calculation,en,G0285,True
+connect me to a human agent.,human_agent,en,G0086,True
+सोने के बदले ऋण चाहिए?,gold_loan,hi,G0145,True
+अभी के लिए बाय प्लीज,goodbye,hi,G0235,True
+क्या कम ब्याज दर उपलब्ध है प्लीज,interest_rate,hi,G0277,True
+one question do i have any overdue payments,payment_due,en,G0184,True
+जरा बताइए मेरे लोन में समस्या है,complaint,hi,G0149,True
+দয়া করে জামানত ছাড়া ব্যক্তিগত loan চাই,personal_loan,bn,G0245,True
+দয়া করে loanের যোগ্যতার শর্ত কী,loan_eligibility,bn,G0068,True
+আমার কোনো বকেয়া আছে কি যদি সম্ভব হয়,payment_due,bn,G0035,True
+मेरी किस्त मिलने की पुष्टि करें?,emi_status,hi,G0292,True
+একটু সাহায্য করুন আমার ইএমআই জমা হয়েছে কি,emi_status,bn,G0101,True
+ঋণের সুদের শতাংশ বলুন যদি সম্ভব হয়,interest_rate,bn,G0272,True
+quick question who won the football match,out_of_scope,en,G0354,True
+can you help me tell me about unsecured loans,personal_loan,en,G0175,True
+আমার বকেয়া কিস্তি কত একটু বলবেন,payment_due,bn,G0030,True
+what is the interest rate if possible,interest_rate,en,G0016,True
+क्या पहचान पत्र जरूरी है,loan_documents,hi,G0040,False
+क्रिकेट का स्कोर क्या है,out_of_scope,hi,G0123,False
+hello customer support,greeting,en,G0231,False
+দয়া করে ঋণের টাকা বিতরণ হয়েছে কি,loan_status,bn,G0314,True
+जी क्या बेरोजगार व्यक्ति लोन ले सकता है,loan_eligibility,hi,G0265,True
+क्या बेरोजगार व्यक्ति लोन ले सकता है,loan_eligibility,hi,G0265,False
+সাপোর্ট এজেন্টের সঙ্গে কথা বলব,human_agent,bn,G0026,False
+show me the emi calculator thanks,emi_calculation,en,G0020,True
+क्या गहने गिरवी रख सकते हैं,gold_loan,hi,G0200,False
+thank you please help,goodbye,en,G0178,True
+फिर मिलेंगे जी,goodbye,hi,G0212,True
+one question tell me my emi due date,payment_due,en,G0220,True
+customer support what documents are required,loan_documents,en,G0071,True
+could you help i have a problem with my loan,complaint,en,G0176,True
+আমি কি ঋণ আগেই বন্ধ করতে পারি যদি সম্ভব হয়,loan_foreclosure,bn,G0195,True
+মাফ করবেন ঋণের জন্য ন্যূনতম বয়স কত,loan_eligibility,bn,G0194,True
+मुझे मदद चाहिए वार्षिक ब्याज दर बताइए,interest_rate,hi,G0046,True
+হ্যালো সুদের হার স্থির না পরিবর্তনশীল,interest_rate,bn,G0066,True
+শুনুন ব্যক্তিগত খরচের জন্য ঋণ চাই,personal_loan,bn,G0079,True
+ঋণের আবেদন ট্র্যাক করুন,loan_status,bn,G0111,False
+पूरा लोन चुकाना चाहता हूं जल्दी बताइए,loan_foreclosure,hi,G0115,True
+एक लाख की ईएमआई निकालिए जी,emi_calculation,hi,G0025,True
+when should i pay my next installment please,payment_due,en,G0102,True
+quick question order a pizza for me,out_of_scope,en,G0357,True
+আপনাকে প্রণাম,greeting,bn,G0230,False
+একটু সাহায্য করুন আজকের আবহাওয়া কেমন,out_of_scope,bn,G0043,True
+transfer this call to your staff right now,human_agent,en,G0345,True
+क्रिकेट का स्कोर क्या है.,out_of_scope,hi,G0123,True
+नमस्ते क्या मेरी ईएमआई जमा हो गई,emi_status,hi,G0089,True
+listen register a grievance about your service,complaint,en,G0339,True
+मुझे शिकायत दर्ज करनी है कृपया,complaint,hi,G0133,True
+सोने पर लोन कैसे मिलेगा,gold_loan,hi,G0110,False
+কথোপকথন শেষ করুন.,goodbye,bn,G0050,True
+please check whether i qualify for borrowing,loan_eligibility,en,G0267,True
+how does a gold loan work?,gold_loan,en,G0128,True
+আমার থেকে ভুল চার্জ নেওয়া হয়েছে এখনই,complaint,bn,G0008,True
+listen tell me my emi due date,payment_due,en,G0220,True
+বিদায়,goodbye,bn,G0094,False
+हेलो एक लाख की ईएमआई निकालिए,emi_calculation,hi,G0025,True
+ঋণে কত সুদ দিতে হবে,interest_rate,bn,G0219,False
+माफ कीजिए मेरी किस्त का स्टेटस बताइए,emi_status,hi,G0024,True
+tell me the annual loan rate kindly,interest_rate,en,G0130,True
+can i apply for emergency personal finance.,personal_loan,en,G0246,True
+ईएमआई भुगतान का इतिहास दिखाइए प्लीज,emi_status,hi,G0109,True
+শুনুন দুই বছরের মাসিক ইএমআই হিসাব করুন,emi_calculation,bn,G0284,True
+thank you please,goodbye,en,G0178,True
+একটা প্রশ্ন আছে গয়নার বিনিময়ে টাকা চাই,gold_loan,bn,G0254,True
+फुटबॉल मैच किसने जीता धन्यवाद,out_of_scope,hi,G0355,True
+আগামী পরিশোধের তারিখ দেখান তাড়াতাড়ি বলুন,payment_due,bn,G0305,True
+আমি কি ঋণ আগেই বন্ধ করতে পারি এখনই,loan_foreclosure,bn,G0195,True
+जी मेरी ऋण पात्रता जांचिए,loan_eligibility,hi,G0268,True
+একটু বলুন আগাম পরিশোধের চার্জ কত,loan_foreclosure,bn,G0104,True
+আপনি কেমন আছেন!,greeting,bn,G0077,True
+क्या पिछला payment मिला,emi_status,hi,G0053,True
+একটা প্রশ্ন আছে আমার ঋণে সমস্যা হয়েছে,complaint,bn,G0017,True
+হ্যালো 50000 টাকার কিস্তি হিসাব করুন,emi_calculation,bn,G0281,True
+ঋণের নথির তালিকা দিন,loan_documents,bn,G0205,False
+একটা প্রশ্ন আছে ইএমআই দেওয়ার শেষ তারিখ বলুন,payment_due,bn,G0210,True
+एक सवाल है क्या ऋण राशि जारी हो गई,loan_status,hi,G0313,True
+একটা প্রশ্ন আছে ঋণের জন্য কোন কাগজ লাগবে,loan_documents,bn,G0114,True
+my payment was incorrectly recorded?,complaint,en,G0022,True
+has my emi been paid right now,emi_status,en,G0105,True
+customer support what is the minimum age for a loan,loan_eligibility,en,G0147,True
+कौन से केवाईसी दस्तावेज जमा करूं प्लीज,loan_documents,hi,G0319,True
+আবেদনের জন্য প্যান কার্ড লাগবে কি একটু বলবেন,loan_documents,bn,G0317,True
+শুনুন আপনারা কি পার্সোনাল লোন দেন,personal_loan,bn,G0062,True
+listen i want to borrow money for personal expenses,personal_loan,en,G0021,True
+নমস্কার ইএমআই ক্যালকুলেটর দেখান,emi_calculation,bn,G0169,True
+tell me the annual loan rate,interest_rate,en,G0130,False
+শুভ সকাল,greeting,bn,G0117,False
+মাফ করবেন কম সুদের হার পাওয়া যাবে কি,interest_rate,bn,G0278,True
+একটা প্রশ্ন আছে মেয়াদের আগে পুরো ঋণ শোধ করতে পারি কি,loan_foreclosure,bn,G0329,True
+i need a personal loan?,personal_loan,en,G0011,True
+customer support tell me the early settlement procedure,loan_foreclosure,en,G0330,True
+मेरी किस्त मिलने की पुष्टि करें.,emi_status,hi,G0292,True
+what percentage of interest applies thanks,interest_rate,en,G0136,True
+what are the eligibility criteria,loan_eligibility,en,G0100,False
+नमस्ते क्या आवेदन के लिए पैन कार्ड चाहिए,loan_documents,hi,G0316,True
+connect me to a human agent right now,human_agent,en,G0086,True
+can you help me i need to speak with a customer service officer,human_agent,en,G0342,True
+thanks for your help as soon as possible,goodbye,en,G0237,True
+एक सवाल है क्या आय प्रमाण जरूरी है,loan_documents,hi,G0042,True
+मुझे मदद चाहिए क्या आवेदन के लिए पैन कार्ड चाहिए,loan_documents,hi,G0316,True
+can a salaried employee get a loan.,loan_eligibility,en,G0191,True
+আমার জন্য পিৎজা অর্ডার করুন,out_of_scope,bn,G0359,False
+please end the conversation,goodbye,en,G0167,True
+see you later as soon as possible,goodbye,en,G0188,True
+कृपया loan के लिए कितना क्रेडिट स्कोर चाहिए,loan_eligibility,hi,G0262,True
+मेरा ऋण खाता पूरी तरह बंद करना है?,loan_foreclosure,hi,G0325,True
+नमस्ते क्या मेरा आवेदन लंबित है,loan_status,hi,G0199,True
+নমস্কার ব্যাংক স্টেটমেন্ট কি প্রয়োজন,loan_documents,bn,G0323,True
+हेलो मेरे लोन में समस्या है,complaint,hi,G0149,True
+দয়া করে আমি অভিযোগ জানাতে চাই,complaint,bn,G0009,True
+সোনার হার বন্ধক রাখতে চাই একটু বলবেন,gold_loan,bn,G0257,True
+listen what is today's weather,out_of_scope,en,G0132,True
+কলটি শেষ করুন?,goodbye,bn,G0242,True
+চিকিৎসার জন্য পার্সোনাল লোন চাই,personal_loan,bn,G0251,False
+প্লিজ আমার গোল্ড লোন দরকার,gold_loan,bn,G0139,True
+ईएमआई कैलकुलेटर दिखाइए,emi_calculation,hi,G0051,False
+আমার ঋণ অ্যাকাউন্ট পুরোপুরি বন্ধ করতে চাই একটু বলবেন,loan_foreclosure,bn,G0326,True
+जरा बताइए मेरी किस्त मिलने की पुष्टि करें,emi_status,hi,G0292,True
+listen is my application still under review,loan_status,en,G0309,True
+ইএমআই ক্যালকুলেটর দেখান?,emi_calculation,bn,G0169,True
+बकाया राशि का भुगतान करना है प्लीज,loan_foreclosure,hi,G0107,True
+लोन के लिए कितनी आय चाहिए,loan_eligibility,hi,G0183,False
+মাফ করবেন আমার গোল্ড লোন দরকার,gold_loan,bn,G0139,True
+আয়ের প্রমাণ কি দরকার এখনই,loan_documents,bn,G0004,True
+বিদায়.,goodbye,bn,G0094,True
+what is the interest rate,interest_rate,en,G0016,False
+জরুরি ব্যক্তিগত ঋণ নিতে চাই,personal_loan,bn,G0248,False
+सुनिए मेरी ऋण पात्रता जांचिए,loan_eligibility,hi,G0268,True
+नमस्ते मैं सेवा से संतुष्ट नहीं हूं,complaint,hi,G0186,True
+सुनिए मुझे ऑटोमेटेड सपोर्ट नहीं चाहिए,human_agent,hi,G0349,True
+ঋণের জন্য কী কী নথি দরকার?,loan_documents,bn,G0151,True
+माफ कीजिए ऋण के लिए कौन से कागज लगेंगे,loan_documents,hi,G0044,True
+পরবর্তী কিস্তি কবে দিতে হবে তাড়াতাড়ি বলুন,payment_due,bn,G0054,True
+calculate my monthly emi?,emi_calculation,en,G0031,True
+नमस्ते ईएमआई कैलकुलेटर दिखाइए,emi_calculation,hi,G0051,True
+लोन फोरक्लोजर कैसे करें.,loan_foreclosure,hi,G0092,True
+my payment was incorrectly recorded,complaint,en,G0022,False
+একটু সাহায্য করুন আমি পরিষেবায় সন্তুষ্ট নই,complaint,bn,G0223,True
+bye for now?,goodbye,en,G0234,True
+বার্ষিক সুদের হার বলুন যদি সম্ভব হয়,interest_rate,bn,G0177,True
+জামানত ছাড়া ব্যক্তিগত ঋণ চাই,personal_loan,bn,G0245,False
+ব্যক্তিগত খরচের জন্য ঋণ চাই.,personal_loan,bn,G0079,True
+প্লিজ আমার জন্য পিৎজা অর্ডার করুন,out_of_scope,bn,G0359,True
+ऋण का ब्याज प्रतिशत बताएं अभी,interest_rate,hi,G0271,True
+customer support how much interest do you charge,interest_rate,en,G0112,True
+ধন্যবাদ দয়া করে,goodbye,bn,G0181,True
+हर महीने कितनी किस्त चुकानी होगी अगर संभव हो,emi_calculation,hi,G0286,True
+नमस्ते आज मौसम कैसा है,out_of_scope,hi,G0196,True
+ঋণের জন্য কত ক্রেডিট স্কোর দরকার এখনই,loan_eligibility,bn,G0263,True
+जी मेरी किस्त मिलने की पुष्टि करें,emi_status,hi,G0292,True
+मेरी किस्त की अंतिम तारीख क्या है?,payment_due,hi,G0298,True
+একটু সাহায্য করুন ইএমআই ক্যালকুলেটর দেখান,emi_calculation,bn,G0169,True
+একটু বলুন গয়নার বিনিময়ে টাকা চাই,gold_loan,bn,G0254,True
+मेरी ऋण पात्रता जांचिए जल्दी बताइए,loan_eligibility,hi,G0268,True
+जरा बताइए मुझे ऑटोमेटेड सपोर्ट नहीं चाहिए,human_agent,hi,G0349,True
+see you later please help,goodbye,en,G0188,True
+कृपया यह कॉल कर्मचारी को ट्रांसफर करें,human_agent,hi,G0346,True
+পরবর্তী পেমেন্ট কবে করতে হবে,payment_due,bn,G0057,False
+गाना चलाओ प्लीज,out_of_scope,hi,G0118,True
+i want to mortgage my gold necklace right now,gold_loan,en,G0255,True
+সোনার হার বন্ধক রাখতে চাই যদি সম্ভব হয়,gold_loan,bn,G0257,True
+which kyc documents should i submit thanks,loan_documents,en,G0318,True
+listen has my emi been paid,emi_status,en,G0105,True
+क्या बैंक स्टेटमेंट जरूरी है कृपया,loan_documents,hi,G0322,True
+जी मुझे निजी खर्च के लिए लोन चाहिए,personal_loan,hi,G0141,True
+আপনাকে প্রণাম তাড়াতাড়ি বলুন,greeting,bn,G0230,True
+जी सोने का हार गिरवी रखना है,gold_loan,hi,G0256,True
+গোল্ড লোন কীভাবে কাজ করে,gold_loan,bn,G0080,False
+show my emi payment history,emi_status,en,G0052,False
+tell me my emi due date right now,payment_due,en,G0220,True
+मुझे मदद चाहिए क्या पिछला भुगतान मिला,emi_status,hi,G0053,True
+is pan card required for application please help,loan_documents,en,G0315,True
+quick question what is the interest rate,interest_rate,en,G0016,True
+কত শতাংশ সুদ লাগবে.,interest_rate,bn,G0213,True
+hey there right now,greeting,en,G0225,True
+excuse me how much overdue emi do i owe,payment_due,en,G0300,True
+जरा बताइए मुझे किसी अधिकारी से बात करनी है,human_agent,hi,G0180,True
+गाना चलाओ जल्दी बताइए,out_of_scope,hi,G0118,True
+আমাকে বলুন মাসিক কিস্তি কত হবে,emi_calculation,bn,G0007,True
+आगामी भुगतान की तारीख दिखाएं,payment_due,hi,G0304,False
+मैं सेवा से संतुष्ट नहीं हूं कृपया,complaint,hi,G0186,True
+আমার কোনো বকেয়া আছে কি একটু বলবেন,payment_due,bn,G0035,True
+প্লিজ গয়না বন্ধক রাখতে চাই,gold_loan,bn,G0150,True
+প্লিজ পরিচয়পত্র কি প্রয়োজন,loan_documents,bn,G0138,True
+নমস্কার তাড়াতাড়ি বলুন,greeting,bn,G0060,True
+আমার ঋণের যোগ্যতা যাচাই করুন,loan_eligibility,bn,G0269,False
+ईएमआई कैलकुलेटर दिखाइए प्लीज,emi_calculation,hi,G0051,True
+বিদায় একটু বলবেন,goodbye,bn,G0094,True
+i want a gold loan thanks,gold_loan,en,G0014,True
+actually how much interest do you charge,interest_rate,en,G0112,True
+is pan card required for application,loan_documents,en,G0315,False
+গয়নার বিনিময়ে টাকা চাই এখনই,gold_loan,bn,G0254,True
+একটি কৌতুক বলুন,out_of_scope,bn,G0187,False
+do i need identity proof thanks,loan_documents,en,G0103,True
+कृपया पर्सनल लोन कैसे मिलेगा,personal_loan,hi,G0193,True
+একটু সাহায্য করুন ঋণের জন্য কোন কাগজ লাগবে,loan_documents,bn,G0114,True
+what is the deadline for my installment,payment_due,en,G0297,False
+मेरी किस्त की अंतिम तारीख क्या है,payment_due,hi,G0298,False
+একটু সাহায্য করুন 50000 টাকার কিস্তি হিসাব করুন,emi_calculation,bn,G0281,True
+hello customer support?,greeting,en,G0231,True
+आगामी भुगतान की तारीख दिखाएं धन्यवाद,payment_due,hi,G0304,True
+one question can i get cash against my ornaments,gold_loan,en,G0252,True
+ক্রিকেটের স্কোর কত,out_of_scope,bn,G0028,False
+नमस्ते एक रेस्तरां सुझाइए,out_of_scope,hi,G0352,True
+দয়া করে ব্যক্তিগত loan সম্পর্কে বলুন,personal_loan,bn,G0121,True
+क्या मेरी ईएमआई जमा हो गई,emi_status,hi,G0089,False
+what income is required to qualify kindly,loan_eligibility,en,G0160,True
+मेरी किस्त मिलने की पुष्टि करें,emi_status,hi,G0292,False
+excuse me estimate monthly emi for two years,emi_calculation,en,G0282,True
+कृपया क्या मेरा आवेदन लंबित है,loan_status,hi,G0199,True
+कृपया क्या मेरी emi जमा हो गई,emi_status,hi,G0089,True
+কথোপকথন শেষ করুন?,goodbye,bn,G0050,True
+क्या मेरी किस्त सफल रही जी,emi_status,hi,G0209,True
+check my installment payment status,emi_status,en,G0165,False
+could you help how does a gold loan work,gold_loan,en,G0128,True
+গয়নার বিনিময়ে টাকা চাই দয়া করে,gold_loan,bn,G0254,True
+एक सवाल है हर महीने कितनी किस्त चुकानी होगी,emi_calculation,hi,G0286,True
+how can i apply for a personal loan,personal_loan,en,G0032,False
+how much would i repay every month?,emi_calculation,en,G0285,True
+my payment was incorrectly recorded thanks,complaint,en,G0022,True
+लोन दस्तावेजों की सूची बताइए अगर संभव हो,loan_documents,hi,G0039,True
+हर महीने कितनी किस्त चुकानी होगी प्लीज,emi_calculation,hi,G0286,True
+नमस्ते समय से पहले पूरा ऋण चुका सकता हूं,loan_foreclosure,hi,G0328,True
+what income is required to qualify,loan_eligibility,en,G0160,False
+এখনকার মতো বিদায় ধন্যবাদ,goodbye,bn,G0236,True
+বাৎসরিক সুদ কত লাগে?,interest_rate,bn,G0275,True
+দয়া করে আমার ঋণ অ্যাকাউন্ট পুরোপুরি বন্ধ করতে চাই,loan_foreclosure,bn,G0326,True
+show my emi payment history?,emi_status,en,G0052,True
+can a salaried employee get a loan,loan_eligibility,en,G0191,False
+सुनिए मेरा भुगतान गलत दर्ज हुआ,complaint,hi,G0027,True
+क्रिकेट का स्कोर क्या है अगर संभव हो,out_of_scope,hi,G0123,True
+মাসিক পরিশোধের হিসাব দিন প্লিজ,emi_calculation,bn,G0192,True
+can you help me do you require bank statements,loan_documents,en,G0321,True
+has the loan amount been disbursed thanks,loan_status,en,G0312,True
+मेरी कितनी ईएमआई बकाया है कृपया,payment_due,hi,G0301,True
+क्या मेरा आवेदन अभी जांच में है धन्यवाद,loan_status,hi,G0310,True
+excuse me register a grievance about your service,complaint,en,G0339,True
+could you help i want a gold loan,gold_loan,en,G0014,True
+what is the cricket score,out_of_scope,en,G0214,False
+hello please,greeting,en,G0097,True
+क्या नौकरी करने वाले को लोन मिलेगा कृपया,loan_eligibility,hi,G0155,True
+could you help i need a personal loan,personal_loan,en,G0011,True
+সুদের হার কত.,interest_rate,bn,G0134,True
+আমি অভিযোগ জানাতে চাই?,complaint,bn,G0009,True
+হাই প্লিজ,greeting,bn,G0227,True
+customer support tell me the loan document checklist,loan_documents,en,G0122,True
+i want to estimate monthly payments,emi_calculation,en,G0091,True
+please connect me to a human agent,human_agent,en,G0086,True
+আমি স্বয়ংক্রিয় পরিষেবা চাই না যদি সম্ভব হয়,human_agent,bn,G0350,True
+দয়া করে আপনাদের পরিষেবার বিরুদ্ধে অভিযোগ documentsভুক্ত করুন,complaint,bn,G0341,True
+আপনাকে প্রণাম প্লিজ,greeting,bn,G0230,True
+calculate emi for one lakh rupees right now,emi_calculation,en,G0099,True
+could you help tell me the loan document checklist,loan_documents,en,G0122,True
+जी आज मौसम कैसा है,out_of_scope,hi,G0196,True
+আমি কি ঋণের জন্য যোগ্য দয়া করে,loan_eligibility,bn,G0047,True
+goodbye,goodbye,en,G0036,False
+i want to borrow money for personal expenses,personal_loan,en,G0021,False
+একটু সাহায্য করুন পরবর্তী পেমেন্ট কবে করতে হবে,payment_due,bn,G0057,True
+has my loan been approved kindly,loan_status,en,G0215,True
+নমস্কার ক্রিকেটের স্কোর কত,out_of_scope,bn,G0028,True
+গয়নার বিপরীতে কত ঋণ পাব,gold_loan,bn,G0260,False
+আগাম পরিশোধের চার্জ কত যদি সম্ভব হয়,loan_foreclosure,bn,G0104,True
+ব্যক্তিগত ঋণ সম্পর্কে বলুন তাড়াতাড়ি বলুন,personal_loan,bn,G0121,True
+one question was my monthly installment successful,emi_status,en,G0148,True
+हेलो.,greeting,hi,G0170,True
+has my emi been paid,emi_status,en,G0105,False
+गोल्ड लोन के बारे में बताइए.,gold_loan,hi,G0055,True
+can you help me what is the cricket score,out_of_scope,en,G0214,True
+how much will my installment be please,emi_calculation,en,G0087,True
+hello have a nice day,goodbye,en,G0033,True
+जी ईएमआई कैलकुलेटर दिखाइए,emi_calculation,hi,G0051,True
+আমার কিস্তি পাওয়ার বিষয়টি নিশ্চিত করুন,emi_status,bn,G0293,False
+একটু সাহায্য করুন পরবর্তী কিস্তি কবে দিতে হবে,payment_due,bn,G0054,True
+quick question what is the minimum age for a loan,loan_eligibility,en,G0147,True
+কত শতাংশ interest লাগবে,interest_rate,bn,G0213,True
+सपोर्ट एजेंट से बात करनी है,human_agent,hi,G0218,False
+actually calculate emi for one lakh rupees,emi_calculation,en,G0099,True
+শুনুন আমার ঋণ অনুমোদিত হয়েছে কি,loan_status,bn,G0174,True
+एक सवाल है मेरी कितनी ईएमआई बकाया है,payment_due,hi,G0301,True
+compute installments for 50000 rupees thanks,emi_calculation,en,G0279,True
+कृपया सुप्रभात,greeting,hi,G0120,True
+नमस्ते लोन के लिए कौन से दस्तावेज चाहिए,loan_documents,hi,G0073,True
+আপনার দিন ভালো কাটুক ধন্যবাদ,goodbye,bn,G0159,True
+আজকের আবহাওয়া কেমন প্লিজ,out_of_scope,bn,G0043,True
+সোনার হার বন্ধক রাখতে চাই.,gold_loan,bn,G0257,True
+नमस्ते जी,greeting,hi,G0067,True
+এখনকার মতো বিদায় যদি সম্ভব হয়,goodbye,bn,G0236,True
+माफ कीजिए समयपूर्व ऋण निपटान की प्रक्रिया बताएं,loan_foreclosure,hi,G0331,True
+একটি কৌতুক বলুন এখনই,out_of_scope,bn,G0187,True
+দয়া করে বিলিংয়ের ভুলের অভিযোগ করতে চাই,complaint,bn,G0335,True
+customer support check my installment payment status,emi_status,en,G0165,True
+হ্যালো এখনই,greeting,bn,G0171,True
+मुझे मदद चाहिए दो साल की मासिक ईएमआई निकालिए,emi_calculation,hi,G0283,True
+is the interest fixed or floating?,interest_rate,en,G0182,True
+আমি কি ঋণের জন্য যোগ্য তাড়াতাড়ি বলুন,loan_eligibility,bn,G0047,True
+जरा बताइए मेरी किस्त का स्टेटस बताइए,emi_status,hi,G0024,True
+how does a gold loan work if possible,gold_loan,en,G0128,True
+tell me a joke please,out_of_scope,en,G0202,True
+जी मेरी किस्त का स्टेटस बताइए,emi_status,hi,G0024,True
+customer support was my emi transaction successful,emi_status,en,G0288,True
+what is the cricket score.,out_of_scope,en,G0214,True
+track my loan application?,loan_status,en,G0127,True
+পরবর্তী কিস্তি কবে দিতে হবে এখনই,payment_due,bn,G0054,True
+show my emi payment history right now,emi_status,en,G0052,True
+মাফ করবেন একজন প্রতিনিধির সঙ্গে কথা বলতে চাই,human_agent,bn,G0074,True
+can you help me do i need identity proof,loan_documents,en,G0103,True
+क्या नौकरी करने वाले को लोन मिलेगा,loan_eligibility,hi,G0155,False
+একটু বলুন ঋণের সুদের শতাংশ বলুন,interest_rate,bn,G0272,True
+আপনার দিন ভালো কাটুক!,goodbye,bn,G0159,True
+what are the prepayment charges?,loan_foreclosure,en,G0023,True
+প্লিজ মাসিক পরিশোধের হিসাব দিন,emi_calculation,bn,G0192,True
+আমার বকেয়া কিস্তি কত দয়া করে,payment_due,bn,G0030,True
+who won the football match please help,out_of_scope,en,G0354,True
+i want to estimate monthly repayments,emi_calculation,en,G0091,False
+একটি গান চালান তাড়াতাড়ি বলুন,out_of_scope,bn,G0216,True
+ग्राहक सेवा अधिकारी से बात करनी है,human_agent,hi,G0343,False
+can i repay everything before maturity please help,loan_foreclosure,en,G0327,True
+कृपया सोने का हार गिरवी रखना है,gold_loan,hi,G0256,True
+আমাকে বলুন ঋণ ফোরক্লোজার কীভাবে করব,loan_foreclosure,bn,G0129,True
+has my loan been approved thanks,loan_status,en,G0215,True
+আমার জন্য পিৎজা অর্ডার করুন ধন্যবাদ,out_of_scope,bn,G0359,True
+how much loan can i get against jewellery,gold_loan,en,G0258,False
+ঋণ ফোরক্লোজার কীভাবে করব,loan_foreclosure,bn,G0129,False
+अगली किस्त कब देनी है जी,payment_due,hi,G0164,True
+কিস্তির পেমেন্ট স্ট্যাটাস দেখুন এখনই,emi_status,bn,G0018,True
+जी क्या नौकरी करने वाले को लोन मिलेगा,loan_eligibility,hi,G0155,True
+play a song right now,out_of_scope,en,G0005,True
+कृपया ईएमआई payment का इतिहास दिखाइए,emi_status,hi,G0109,True
+excuse me show my emi payment history,emi_status,en,G0052,True
+बिलिंग की गलती की शिकायत करनी है,complaint,hi,G0334,False
+लोन पर कितना ब्याज लगेगा जल्दी बताइए,interest_rate,hi,G0065,True
+नमस्ते बिलिंग की गलती की शिकायत करनी है,complaint,hi,G0334,True
+মাফ করবেন প্রতি মাসে কত কিস্তি দিতে হবে,emi_calculation,bn,G0287,True
+ঋণের জন্য কোন কাগজ লাগবে?,loan_documents,bn,G0114,True
+जी आपका दिन शुभ हो,goodbye,hi,G0157,True
+একটু বলুন ঋণের জন্য কত আয় দরকার,loan_eligibility,bn,G0172,True
+একটা প্রশ্ন আছে আমার বকেয়া কিস্তি কত,payment_due,bn,G0030,True
+hello can a salaried employee get a loan,loan_eligibility,en,G0191,True
+आपको प्रणाम अभी,greeting,hi,G0229,True
+please recommend a restaurant,out_of_scope,en,G0351,True
+आपकी सेवा के खिलाफ शिकायत दर्ज करें.,complaint,hi,G0340,True
+please i was charged an incorrect fee,complaint,en,G0142,True
+मेरी किस्त का स्टेटस बताइए जी,emi_status,hi,G0024,True
+ঋণের জন্য কোন কাগজ লাগবে তাড়াতাড়ি বলুন,loan_documents,bn,G0114,True
+পরবর্তী কিস্তি কবে দিতে হবে,payment_due,bn,G0054,False
+মাফ করবেন গয়না বন্ধক রাখতে চাই,gold_loan,bn,G0150,True
+ব্যাংক স্টেটমেন্ট কি প্রয়োজন.,loan_documents,bn,G0323,True
+আমার ব্যক্তিগত ঋণ দরকার,personal_loan,bn,G0013,False
+শুনুন এখনকার মতো বিদায়,goodbye,bn,G0236,True
+प्रतिनिधि से संपर्क कराइए अगर संभव हो,human_agent,hi,G0095,True
+हेलो कस्टमर सपोर्ट जी,greeting,hi,G0232,True
+नमस्ते जांचें मेरा भुगतान पूरा हुआ या नहीं,emi_status,hi,G0295,True
+what percentage of interest applies?,interest_rate,en,G0136,True
+শুনুন আপনাকে প্রণাম,greeting,bn,G0230,True
+एक सवाल है ईएमआई की अंतिम तारीख बताइए,payment_due,hi,G0038,True
+সাহায্যের জন্য ধন্যবাদ তাড়াতাড়ি বলুন,goodbye,bn,G0239,True
+hi there!,greeting,en,G0098,True
+बातचीत समाप्त करें अगर संभव हो,goodbye,hi,G0168,True
+can i repay everything before maturity,loan_foreclosure,en,G0327,False
+আমার ঋণ অনুমোদিত হয়েছে কি,loan_status,bn,G0174,False
+please thanks for your help,goodbye,en,G0237,True
+पर्सनल लोन कैसे मिलेगा,personal_loan,hi,G0193,False
+कृपया फिर मिलेंगे,goodbye,hi,G0212,True
+আমার আবেদন কি অপেক্ষায় আছে যদি সম্ভব হয়,loan_status,bn,G0179,True
+how do i foreclose my loan thanks,loan_foreclosure,en,G0207,True
+जी समय से पहले पूरा ऋण चुका सकता हूं,loan_foreclosure,hi,G0328,True
+i want to report a billing error.,complaint,en,G0333,True
+নমস্কার এক লক্ষ টাকার ইএমআই কত,emi_calculation,bn,G0211,True
+व्यक्तिगत loan के बारे में बताइए,personal_loan,hi,G0113,True
+what is the minimum age for a loan please help,loan_eligibility,en,G0147,True
+i want a personal loan for medical expenses please help,personal_loan,en,G0249,True
+listen which kyc documents should i submit,loan_documents,en,G0318,True
+hi there.,greeting,en,G0098,True
+দয়া করে ধন্যবাদ,goodbye,bn,G0181,True
+চিকিৎসার জন্য পার্সোনাল loan চাই,personal_loan,bn,G0251,True
+সাপোর্ট এজেন্টের সঙ্গে কথা বলব প্লিজ,human_agent,bn,G0026,True
+क्या बैंक स्टेटमेंट जरूरी है,loan_documents,hi,G0322,False
+एक सवाल है मेरा लोन कब स्वीकृत होगा,loan_status,hi,G0131,True
+समय से पहले पूरा ऋण चुका सकता हूं,loan_foreclosure,hi,G0328,False
+अगला भुगतान कब करना है,payment_due,hi,G0037,False
+is income proof necessary?,loan_documents,en,G0090,True
+listen do you provide personal loans,personal_loan,en,G0063,True
+আমার ঋণ অ্যাকাউন্ট পুরোপুরি বন্ধ করতে চাই তাড়াতাড়ি বলুন,loan_foreclosure,bn,G0326,True
+ব্যাংক স্টেটমেন্ট কি প্রয়োজন,loan_documents,bn,G0323,False
+सुनिए कस्टमर केयर से जोड़िए,human_agent,hi,G0158,True
+माफ कीजिए मेरा ऋण खाता पूरी तरह बंद करना है,loan_foreclosure,hi,G0325,True
+greetings to you right now,greeting,en,G0228,True
+कृपया व्यक्तिगत ऋण के बारे में बताइए,personal_loan,hi,G0113,True
+समयपूर्व ऋण निपटान की प्रक्रिया बताएं,loan_foreclosure,hi,G0331,False
+please i want to report a billing error,complaint,en,G0333,True
+क्या मेरा लोन मंजूर हुआ जल्दी बताइए,loan_status,hi,G0096,True
+i want to report a billing error?,complaint,en,G0333,True
+सुनिए कॉल बंद कर दीजिए,goodbye,hi,G0241,True
+इलाज के लिए पर्सनल लोन चाहिए कृपया,personal_loan,hi,G0250,True
+सुनिए लोन आवेदन ट्रैक करें,loan_status,hi,G0049,True
+आप कैसे हैं अगर संभव हो,greeting,hi,G0163,True
+ঋণের যোগ্যতার শর্ত কী,loan_eligibility,bn,G0068,False
+দয়া করে ঋণের application ট্র্যাক করুন,loan_status,bn,G0111,True
+book a movie ticket right now,out_of_scope,en,G0041,True
+can i repay everything before maturity as soon as possible,loan_foreclosure,en,G0327,True
+আজকের আবহাওয়া কেমন,out_of_scope,bn,G0043,False
+আজকের আবহাওয়া কেমন?,out_of_scope,bn,G0043,True
+আমার থেকে ভুল চার্জ নেওয়া হয়েছে তাড়াতাড়ি বলুন,complaint,bn,G0008,True
+i want to borrow money for personal expenses thanks,personal_loan,en,G0021,True
+धन्यवाद अगर संभव हो,goodbye,hi,G0034,True
+ঋণের documentsর তালিকা দিন,loan_documents,bn,G0205,True
+i do not want automated support.,human_agent,en,G0348,True
+একটি রেস্তোরাঁর পরামর্শ দিন একটু বলবেন,out_of_scope,bn,G0353,True
+एक सवाल है गोल्ड लोन के बारे में बताइए,gold_loan,hi,G0055,True
+compute installments for 50000 rupees,emi_calculation,en,G0279,False
+quick question what is the yearly interest charged,interest_rate,en,G0273,True
+মাফ করবেন আমাকে কর্মকর্তার সঙ্গে যুক্ত করুন,human_agent,bn,G0059,True
+বিদায় প্লিজ,goodbye,bn,G0094,True
+आप कैसे हैं कृपया,greeting,hi,G0163,True
+দয়া করে মাসিক কিস্তি কত হবে,emi_calculation,bn,G0007,True
+excuse me what is the yearly interest charged,interest_rate,en,G0273,True
+excuse me how does a gold loan work,gold_loan,en,G0128,True
+দয়া করে কিস্তির পেমেন্ট স্ট্যাটাস দেখুন,emi_status,bn,G0018,True
+गहनों के बदले पैसे चाहिए,gold_loan,hi,G0253,False
+excuse me my payment was incorrectly recorded,complaint,en,G0022,True
+how much would i repay every month,emi_calculation,en,G0285,False
+प्लीज पूरा लोन चुकाना चाहता हूं,loan_foreclosure,hi,G0115,True
+please i want a gold loan,gold_loan,en,G0014,True
+अभी के लिए बाय,goodbye,hi,G0235,False
+এক লক্ষ টাকার ইএমআই কত একটু বলবেন,emi_calculation,bn,G0211,True
+সুদের হার স্থির না পরিবর্তনশীল,interest_rate,bn,G0066,False
+tell me the early settlement procedure,loan_foreclosure,en,G0330,False
+दो साल की मासिक ईएमआई निकालिए,emi_calculation,hi,G0283,False
+বেকার ব্যক্তি কি ঋণ পাওয়ার যোগ্য,loan_eligibility,bn,G0266,False
+one question i want to repay the full loan,loan_foreclosure,en,G0083,True
+ईएमआई की अंतिम तारीख बताइए?,payment_due,hi,G0038,True
+tell me about loans against gold as soon as possible,gold_loan,en,G0162,True
+कृपया लोन के लिए कौन से documents चाहिए,loan_documents,hi,G0073,True
+আমি পরিষেবায় সন্তুষ্ট নই একটু বলবেন,complaint,bn,G0223,True
+क्या आवेदन के लिए पैन कार्ड चाहिए कृपया,loan_documents,hi,G0316,True
+check whether my payment has cleared?,emi_status,en,G0294,True
+i want to mortgage my gold necklace thanks,gold_loan,en,G0255,True
+i want to repay the full loan if possible,loan_foreclosure,en,G0083,True
+क्या मेरा ऋण आवेदन अस्वीकार हुआ धन्यवाद,loan_status,hi,G0307,True
+my payment was incorrectly recorded if possible,complaint,en,G0022,True
+मुझे किसी अधिकारी से बात करनी है जी,human_agent,hi,G0180,True
+प्रीपेमेंट शुल्क कितना है जी,loan_foreclosure,hi,G0201,True
+हेलो कितने प्रतिशत ब्याज देना होगा,interest_rate,hi,G0061,True
+मासिक भुगतान का अनुमान बताइए अगर संभव हो,emi_calculation,hi,G0166,True
+tell me about unsecured loans if possible,personal_loan,en,G0175,True
+मेरा लोन कब स्वीकृत होगा.,loan_status,hi,G0131,True
+कस्टमर केयर से जोड़िए?,human_agent,hi,G0158,True
+পরিচয়পত্র কি প্রয়োজন এখনই,loan_documents,bn,G0138,True
+হ্যালো ঋণ ফোরক্লোজার কীভাবে করব,loan_foreclosure,bn,G0129,True
+excuse me what is the interest rate,interest_rate,en,G0016,True
+सुनिए क्या मेरी ईएमआई ट्रांजैक्शन सफल हुई,emi_status,hi,G0289,True
+একটু সাহায্য করুন গ্রাহক পরিষেবা কর্মকর্তার সঙ্গে কথা বলতে চাই,human_agent,bn,G0344,True
+hi there right now,greeting,en,G0098,True
+দয়া করে গোল্ড loan কীভাবে কাজ করে,gold_loan,bn,G0080,True
+quick question i am unhappy with the service,complaint,en,G0189,True
+আমার থেকে ভুল চার্জ নেওয়া হয়েছে যদি সম্ভব হয়,complaint,bn,G0008,True
+actually can i close my loan early,loan_foreclosure,en,G0108,True
+দয়া করে শুভ সন্ধ্যা,greeting,bn,G0221,True
+do i have any overdue payments,payment_due,en,G0184,False
+हेलो क्या कम ब्याज दर उपलब्ध है,interest_rate,hi,G0277,True
+क्या मेरा ऋण आवेदन अस्वीकार हुआ,loan_status,hi,G0307,False
+कस्टमर केयर से जोड़िए.,human_agent,hi,G0158,True
+একটি গান চালান এখনই,out_of_scope,bn,G0216,True
+আমার ইএমআই লেনদেন সফল হয়েছে কি,emi_status,bn,G0290,False
+listen calculate my monthly emi,emi_calculation,en,G0031,True
+bye for now if possible,goodbye,en,G0234,True
+फुटबॉल मैच किसने जीता?,out_of_scope,hi,G0355,True
+आपातकालीन व्यक्तिगत ऋण चाहिए अगर संभव हो,personal_loan,hi,G0247,True
+लोन के लिए कौन से दस्तावेज चाहिए,loan_documents,hi,G0073,False
+এখনকার মতো বিদায়,goodbye,bn,G0236,False
+i want to speak to customer care as soon as possible,human_agent,en,G0085,True
+দয়া করে আমার loan কবে অনুমোদিত হবে,loan_status,bn,G0156,True
+बिना गारंटी का पर्सनल लोन चाहिए.,personal_loan,hi,G0244,True
+मुझे पर्सनल loan चाहिए,personal_loan,hi,G0217,True
+একটু বলুন সোনা বন্ধক রেখে ঋণ পাব কি,gold_loan,bn,G0088,True
+माफ कीजिए मुझे पर्सनल लोन चाहिए,personal_loan,hi,G0217,True
+hello i do not want automated support,human_agent,en,G0348,True
+have a nice day,goodbye,en,G0033,False
+please compute emis for 50000 rupees,emi_calculation,en,G0279,True
+हेलो सालाना ब्याज कितना लगता है,interest_rate,hi,G0274,True
+हेलो गहनों के बदले पैसे चाहिए,gold_loan,hi,G0253,True
+जरा बताइए ईएमआई भुगतान का इतिहास दिखाइए,emi_status,hi,G0109,True
+can you help me play a song,out_of_scope,en,G0005,True
+नमस्ते मुझे गोल्ड लोन चाहिए,gold_loan,hi,G0078,True
+कृपया सोने के बदले loan चाहिए,gold_loan,hi,G0145,True
+একটু বলুন আমাকে কর্মকর্তার সঙ্গে যুক্ত করুন,human_agent,bn,G0059,True
+हेलो पूरा लोन चुकाना चाहता हूं,loan_foreclosure,hi,G0115,True
+একটি রেস্তোরাঁর পরামর্শ দিন প্লিজ,out_of_scope,bn,G0353,True
+what documents are required,loan_documents,en,G0071,False
+सुनिए नमस्कार,greeting,hi,G0000,True
+जरा बताइए जांचें मेरा भुगतान पूरा हुआ या नहीं,emi_status,hi,G0295,True
+মাফ করবেন আমার কোনো বকেয়া আছে কি,payment_due,bn,G0035,True
+দয়া করে ঋণের জন্য কত ক্রেডিট স্কোর দরকার,loan_eligibility,bn,G0263,True
+मेरा ऋण खाता पूरी तरह बंद करना है.,loan_foreclosure,hi,G0325,True
+which papers are needed for a loan?,loan_documents,en,G0070,True
+ঋণের জন্য ন্যূনতম বয়স কত ধন্যবাদ,loan_eligibility,bn,G0194,True
+বিলিংয়ের ভুলের অভিযোগ করতে চাই.,complaint,bn,G0335,True
+when should i pay my next installment,payment_due,en,G0102,False
+একটা প্রশ্ন আছে চিকিৎসার জন্য পার্সোনাল লোন চাই,personal_loan,bn,G0251,True
+जरा बताइए मासिक भुगतान का अनुमान बताइए,emi_calculation,hi,G0166,True
+listen is income proof necessary,loan_documents,en,G0090,True
+सोने का हार गिरवी रखना है?,gold_loan,hi,G0256,True
+सुनिए क्या मेरा लोन मंजूर हुआ,loan_status,hi,G0096,True
+नमस्ते अगर संभव हो,greeting,hi,G0067,True
+मेरी ऋण पात्रता जांचिए?,loan_eligibility,hi,G0268,True
+मुझे मदद चाहिए क्या मेरा आवेदन अभी जांच में है,loan_status,hi,G0310,True
+कृपया क्या मेरी किस्त सफल रही,emi_status,hi,G0209,True
+नमस्ते अगली किस्त कब देनी है,payment_due,hi,G0164,True
+quick question check my installment payment status,emi_status,en,G0165,True
+मुझे पर्सनल लोन चाहिए प्लीज,personal_loan,hi,G0217,True
+can i pledge my jewellery kindly,gold_loan,en,G0116,True
+একটু সাহায্য করুন আমার অ্যাকাউন্ট থেকে দুবার টাকা কাটা হয়েছে,complaint,bn,G0338,True
+आगामी भुगतान की तारीख दिखाएं अभी,payment_due,hi,G0304,True
+is my loan application pending right now,loan_status,en,G0048,True
+माफ कीजिए किसी इंसान से बात कराइए,human_agent,hi,G0197,True
+सालाना interest कितना लगता है,interest_rate,hi,G0274,True
+कृपया मेरे लिए पिज्जा ऑर्डर करो,out_of_scope,hi,G0358,True
+একটু বলুন সাপোর্ট এজেন্টের সঙ্গে কথা বলব,human_agent,bn,G0026,True
+মেয়াদের আগে পুরো ঋণ শোধ করতে পারি কি এখনই,loan_foreclosure,bn,G0329,True
+আমার শেষ পেমেন্ট পেয়েছেন কি যদি সম্ভব হয়,emi_status,bn,G0224,True
+सोने का हार गिरवी रखना है,gold_loan,hi,G0256,False
+how much overdue emi do i owe if possible,payment_due,en,G0300,True
+हेलो व्यक्तिगत ऋण के बारे में बताइए,personal_loan,hi,G0113,True
+क्या मेरा आवेदन अभी जांच में है.,loan_status,hi,G0310,True
+was my monthly installment successful,emi_status,en,G0148,False
+please my payment was incorrectly recorded,complaint,en,G0022,True
+নমস্কার কলটি কর্মচারীর কাছে ট্রান্সফার করুন,human_agent,bn,G0347,True
+एक रेस्तरां सुझाइए.,out_of_scope,hi,G0352,True
+जी यह कॉल कर्मचारी को ट्रांसफर करें,human_agent,hi,G0346,True
+how much interest do you charge please help,interest_rate,en,G0112,True
+मेरी ईएमआई की गणना करें धन्यवाद,emi_calculation,hi,G0161,True
+i want to close my loan account permanently,loan_foreclosure,en,G0324,False
+कृपया loan के लिए कौन से कागज लगेंगे,loan_documents,hi,G0044,True
+कृपया मुझे निजी खर्च के लिए loan चाहिए,personal_loan,hi,G0141,True
+सुनिए मुझे गोल्ड लोन चाहिए,gold_loan,hi,G0078,True
+আমার কত ইএমআই বকেয়া রয়েছে,payment_due,bn,G0302,False
+one question let me talk to a real person,human_agent,en,G0058,True
+মাফ করবেন পরবর্তী কিস্তি কবে দিতে হবে,payment_due,bn,G0054,True
+মেয়াদের আগে পুরো ঋণ শোধ করতে পারি কি,loan_foreclosure,bn,G0329,False
+i want a personal loan for medical expenses,personal_loan,en,G0249,False
+কিস্তির পেমেন্ট স্ট্যাটাস দেখুন,emi_status,bn,G0018,False
+প্লিজ আমার ঋণ কবে অনুমোদিত হবে,loan_status,bn,G0156,True
+কম সুদের হার পাওয়া যাবে কি,interest_rate,bn,G0278,False
+customer support connect me to a human agent,human_agent,en,G0086,True
+প্লিজ আমার পেমেন্ট সম্পন্ন হয়েছে কি দেখুন,emi_status,bn,G0296,True
+একটা প্রশ্ন আছে ঋণের টাকা বিতরণ হয়েছে কি,loan_status,bn,G0314,True
+আমার গোল্ড লোন দরকার,gold_loan,bn,G0139,False
+কথোপকথন শেষ করুন,goodbye,bn,G0050,False
+আমার ইএমআই হিসাব করুন ধন্যবাদ,emi_calculation,bn,G0106,True
+প্লিজ ঋণের আবেদন ট্র্যাক করুন,loan_status,bn,G0111,True
+পরিচয়পত্র কি প্রয়োজন,loan_documents,bn,G0138,False
+প্লিজ আমার কিস্তির শেষ তারিখ কী,payment_due,bn,G0299,True
+आपकी सेवा के खिलाफ शिकायत दर्ज करें प्लीज,complaint,hi,G0340,True
+बकाया राशि का भुगतान करना है,loan_foreclosure,hi,G0107,False
+listen did you receive my last payment,emi_status,en,G0222,True
+कस्टमर केयर से जोड़िए,human_agent,hi,G0158,False
+बकाया राशि का भुगतान करना है धन्यवाद,loan_foreclosure,hi,G0107,True
+আপনাদের পরিষেবার বিরুদ্ধে অভিযোগ নথিভুক্ত করুন.,complaint,bn,G0341,True
+আমাকে বলুন গয়না বন্ধক রাখতে চাই,gold_loan,bn,G0150,True
+has my application been rejected please help,loan_status,en,G0306,True
+আপনাকে প্রণাম একটু বলবেন,greeting,bn,G0230,True
+একটা প্রশ্ন আছে আমার পেমেন্ট সম্পন্ন হয়েছে কি দেখুন,emi_status,bn,G0296,True
+হ্যালো এক লক্ষ টাকার ইএমআই কত,emi_calculation,bn,G0211,True
+চিকিৎসার জন্য পার্সোনাল লোন চাই?,personal_loan,bn,G0251,True
+আমার ব্যক্তিগত ঋণ দরকার যদি সম্ভব হয়,personal_loan,bn,G0013,True
+দয়া করে বিদায়,goodbye,bn,G0094,True
+আমার কিস্তি পাওয়ার বিষয়টি নিশ্চিত করুন দয়া করে,emi_status,bn,G0293,True
+is my loan application pending please,loan_status,en,G0048,True
+एक लाख की emi निकालिए,emi_calculation,hi,G0025,True
+গ্রাহক পরিষেবা কর্মকর্তার সঙ্গে কথা বলতে চাই.,human_agent,bn,G0344,True
+मेरे लोन का स्टेटस बताइए जल्दी बताइए,loan_status,hi,G0081,True
+कृपया गहनों के बदले पैसे चाहिए,gold_loan,hi,G0253,True
+একটা প্রশ্ন আছে পরিচয়পত্র কি প্রয়োজন,loan_documents,bn,G0138,True
+hello kindly,greeting,en,G0097,True
+মাফ করবেন ফুটবল ম্যাচে কে জিতেছে,out_of_scope,bn,G0356,True
+क्या मेरा आवेदन लंबित है,loan_status,hi,G0199,False
+what is the minimum age for a loan?,loan_eligibility,en,G0147,True
+how are you please,greeting,en,G0126,True
+ब्याज दर फिक्स है या फ्लोटिंग अगर संभव हो,interest_rate,hi,G0010,True
+could you help i want to speak to customer care,human_agent,en,G0085,True
+please i need an unsecured cash loan,personal_loan,en,G0243,True
+শুভ সকাল এখনই,greeting,bn,G0117,True
+सोने का हार गिरवी रखना है अगर संभव हो,gold_loan,hi,G0256,True
+बिना गारंटी का पर्सनल लोन चाहिए?,personal_loan,hi,G0244,True
+পরবর্তী পেমেন্ট কবে করতে হবে একটু বলবেন,payment_due,bn,G0057,True
+please i do not want automated support,human_agent,en,G0348,True
+হাই,greeting,bn,G0227,False
+আবেদনের জন্য প্যান কার্ড লাগবে কি?,loan_documents,bn,G0317,True
+i have a problem with my loan,complaint,en,G0176,False
+कृपया समयपूर्व ऋण निपटान की प्रक्रिया बताएं,loan_foreclosure,hi,G0331,True
+hello what are the prepayment charges,loan_foreclosure,en,G0023,True
+connect me to a support executive please help,human_agent,en,G0001,True
+कृपया गाना चलाओ,out_of_scope,hi,G0118,True
+नमस्ते जल्दी बताइए,greeting,hi,G0067,True
+जी क्या बैंक स्टेटमेंट जरूरी है,loan_documents,hi,G0322,True
+मुझे चुटकुला सुनाओ जी,out_of_scope,hi,G0124,True
+check whether my payment has cleared as soon as possible,emi_status,en,G0294,True
+आगामी भुगतान की तारीख दिखाएं जी,payment_due,hi,G0304,True
+do you require bank statements?,loan_documents,en,G0321,True
+actually how do i foreclose my loan,loan_foreclosure,en,G0207,True
+is there a lower interest rate available,interest_rate,en,G0276,False
+नमस्ते क्या मेरा कोई भुगतान बाकी है,payment_due,hi,G0069,True
+मुझे गोल्ड लोन चाहिए जल्दी बताइए,gold_loan,hi,G0078,True
+please good evening,greeting,en,G0153,True
+ব্যক্তিগত ঋণ সম্পর্কে বলুন,personal_loan,bn,G0121,False
+good morning thanks,greeting,en,G0203,True
+একজন প্রতিনিধির সঙ্গে কথা বলতে চাই?,human_agent,bn,G0074,True
+could you help tell me about unsecured loans,personal_loan,en,G0175,True
+ঋণের টাকা বিতরণ হয়েছে কি?,loan_status,bn,G0314,True
+फिल्म की टिकट बुक करो,out_of_scope,hi,G0146,False
+পরিচয়পত্র কি প্রয়োজন যদি সম্ভব হয়,loan_documents,bn,G0138,True
+loan की पात्रता क्या है,loan_eligibility,hi,G0084,True
+দয়া করে আমার emi জমা হয়েছে কি,emi_status,bn,G0101,True
+मदद के लिए शुक्रिया अगर संभव हो,goodbye,hi,G0238,True
+इलाज के लिए पर्सनल लोन चाहिए,personal_loan,hi,G0250,False
+check my loan application status if possible,loan_status,en,G0002,True
+हेलो जी,greeting,hi,G0170,True
+क्या मैं लोन के लिए पात्र हूं कृपया,loan_eligibility,hi,G0185,True
+দয়া করে ঋণের documentsর তালিকা দিন,loan_documents,bn,G0205,True
+কিস্তির পেমেন্ট ইতিহাস দেখান প্লিজ,emi_status,bn,G0208,True
+could you help show my emi payment history,emi_status,en,G0052,True
+सोने पर लोन कैसे मिलेगा?,gold_loan,hi,G0110,True
+play a song.,out_of_scope,en,G0005,True
+लोन आवेदन ट्रैक करें?,loan_status,hi,G0049,True
+ঋণের নথির তালিকা দিন যদি সম্ভব হয়,loan_documents,bn,G0205,True
+मासिक किस्त कितनी होगी?,emi_calculation,hi,G0144,True
+let me talk to a real person,human_agent,en,G0058,False
+क्या कम ब्याज दर उपलब्ध है,interest_rate,hi,G0277,False
+ঋণের যোগ্যতার শর্ত কী দয়া করে,loan_eligibility,bn,G0068,True
+ঋণের যোগ্যতার শর্ত কী?,loan_eligibility,bn,G0068,True
+जरा बताइए मुझे शिकायत दर्ज करनी है,complaint,hi,G0133,True
+interestের হার কত,interest_rate,bn,G0134,True
+আমার ঋণে সমস্যা হয়েছে,complaint,bn,G0017,False
+what are the prepayment charges kindly,loan_foreclosure,en,G0023,True
+सोने पर लोन कैसे मिलेगा प्लीज,gold_loan,hi,G0110,True
+আমার ব্যক্তিগত ঋণ দরকার.,personal_loan,bn,G0013,True
+আমার পেমেন্ট সম্পন্ন হয়েছে কি দেখুন?,emi_status,bn,G0296,True
+is the interest fixed or floating right now,interest_rate,en,G0182,True
+हर महीने कितनी किस्त चुकानी होगी जी,emi_calculation,hi,G0286,True
+was my monthly installment successful?,emi_status,en,G0148,True
+one question when is my next payment due,payment_due,en,G0154,True
+जांचें मेरा भुगतान पूरा हुआ या नहीं?,emi_status,hi,G0295,True
+50000 रुपये की किस्त की गणना करें अभी,emi_calculation,hi,G0280,True
+क्या ऋण राशि जारी हो गई अगर संभव हो,loan_status,hi,G0313,True
+please which papers are needed for a loan,loan_documents,en,G0070,True
+calculate emi for one lakh rupees if possible,emi_calculation,en,G0099,True
+hello good morning,greeting,en,G0203,True
+নমস্কার যদি সম্ভব হয়,greeting,bn,G0060,True
+কলটি কর্মচারীর কাছে ট্রান্সফার করুন,human_agent,bn,G0347,False
+i want a personal loan for medical expenses.,personal_loan,en,G0249,True
+শুনুন হ্যালো কাস্টমার সাপোর্ট,greeting,bn,G0233,True
+কলটি শেষ করুন,goodbye,bn,G0242,False
+कृपया जांचें मेरा payment पूरा हुआ या नहीं,emi_status,hi,G0295,True
+हर महीने कितनी किस्त चुकानी होगी धन्यवाद,emi_calculation,hi,G0286,True
+what is the yearly interest charged please help,interest_rate,en,G0273,True
+सपोर्ट एजेंट से बात करनी है प्लीज,human_agent,hi,G0218,True
+एक लाख की ईएमआई निकालिए,emi_calculation,hi,G0025,False
+क्या मेरी ईएमआई ट्रांजैक्शन सफल हुई जी,emi_status,hi,G0289,True
+what credit score is needed to qualify,loan_eligibility,en,G0261,False
+कृपया क्या loan जल्दी बंद कर सकता हूं,loan_foreclosure,hi,G0152,True
+हाय जी जी,greeting,hi,G0226,True
+নমস্কার আমার ইএমআই জমা হয়েছে কি,emi_status,bn,G0101,True
+do you provide personal loans,personal_loan,en,G0063,False
+একটা প্রশ্ন আছে সুদের হার কত,interest_rate,bn,G0134,True
+क्या पिछला भुगतान मिला.,emi_status,hi,G0053,True
+quick question i want to borrow money for personal expenses,personal_loan,en,G0021,True
+ग्राहक सेवा अधिकारी से बात करनी है जल्दी बताइए,human_agent,hi,G0343,True
+tell me my emi due date as soon as possible,payment_due,en,G0220,True
+कृपया अभी के लिए बाय,goodbye,hi,G0235,True
+প্লিজ আমার আবেদন কি অপেক্ষায় আছে,loan_status,bn,G0179,True
+প্লিজ কিস্তির পেমেন্ট স্ট্যাটাস দেখুন,emi_status,bn,G0018,True
+एक सवाल है क्या पहचान पत्र जरूरी है,loan_documents,hi,G0040,True
+hello customer support please,greeting,en,G0231,True
+can i pledge my jewellery thanks,gold_loan,en,G0116,True
+can a salaried employee get a loan?,loan_eligibility,en,G0191,True
+please transfer this call to your staff,human_agent,en,G0345,True
+একটু সাহায্য করুন মাসিক কিস্তি কত হবে,emi_calculation,bn,G0007,True
+এক লক্ষ টাকার ইএমআই কত.,emi_calculation,bn,G0211,True
+आपको प्रणाम,greeting,hi,G0229,False
+सुनिए आप कैसे हैं,greeting,hi,G0163,True
+50000 টাকার কিস্তি হিসাব করুন.,emi_calculation,bn,G0281,True
+আপনার দিন ভালো কাটুক.,goodbye,bn,G0159,True
+আমার ইএমআই হিসাব করুন,emi_calculation,bn,G0106,False
+শুনুন মাসিক কিস্তি কত হবে,emi_calculation,bn,G0007,True
+connect me to a support executive kindly,human_agent,en,G0001,True
+हेलो दो साल की मासिक ईएमआई निकालिए,emi_calculation,hi,G0283,True
+সাহায্যের জন্য ধন্যবাদ প্লিজ,goodbye,bn,G0239,True
+একটু সাহায্য করুন পার্সোনাল লোন কীভাবে পাব,personal_loan,bn,G0093,True
+कृपया किसी इंसान से बात कराइए,human_agent,hi,G0197,True
+আয়ের প্রমাণ কি দরকার,loan_documents,bn,G0004,False
+was my emi transaction successful kindly,emi_status,en,G0288,True
+please estimate monthly emi for two years,emi_calculation,en,G0282,True
+सोने के बदले ऋण चाहिए जी,gold_loan,hi,G0145,True
+একটা প্রশ্ন আছে আগামী পরিশোধের তারিখ দেখান,payment_due,bn,G0305,True
+hey there?,greeting,en,G0225,True
+हाय जी,greeting,hi,G0226,False
+tell me my emi due date,payment_due,en,G0220,False
+मैं सेवा से संतुष्ट नहीं हूं अगर संभव हो,complaint,hi,G0186,True
+can i pledge my jewellery please,gold_loan,en,G0116,True
+when will my loan be sanctioned kindly,loan_status,en,G0140,True
+আমার ইএমআই জমা হয়েছে কি দয়া করে,emi_status,bn,G0101,True
+হ্যালো কাস্টমার সাপোর্ট যদি সম্ভব হয়,greeting,bn,G0233,True
+मुझे मदद चाहिए ब्याज दर फिक्स है या फ्लोटिंग,interest_rate,hi,G0010,True
+check my loan application status?,loan_status,en,G0002,True
+আগামী পরিশোধের তারিখ দেখান যদি সম্ভব হয়,payment_due,bn,G0305,True
+আমি স্বয়ংক্রিয় পরিষেবা চাই না,human_agent,bn,G0350,False
+ब्याज दर कितनी है जल्दी बताइए,interest_rate,hi,G0072,True
+आपका दिन शुभ हो अभी,goodbye,hi,G0157,True
+আপনাদের পরিষেবার বিরুদ্ধে অভিযোগ নথিভুক্ত করুন ধন্যবাদ,complaint,bn,G0341,True
+একটু সাহায্য করুন আপনারা কি পার্সোনাল লোন দেন,personal_loan,bn,G0062,True
+मुझे मदद चाहिए 50000 रुपये की किस्त की गणना करें,emi_calculation,hi,G0280,True
+when should i pay my next installment?,payment_due,en,G0102,True
+फिल्म की टिकट बुक करो जल्दी बताइए,out_of_scope,hi,G0146,True
+मुझे मदद चाहिए व्यक्तिगत ऋण के बारे में बताइए,personal_loan,hi,G0113,True
+प्लीज क्या गहने गिरवी रख सकते हैं,gold_loan,hi,G0200,True
+see you later,goodbye,en,G0188,False
+একটা প্রশ্ন আছে আগাম পরিশোধের চার্জ কত,loan_foreclosure,bn,G0104,True
+लोन फोरक्लोजर कैसे करें?,loan_foreclosure,hi,G0092,True
+আমাকে বলুন গয়নার বিপরীতে কত ঋণ পাব,gold_loan,bn,G0260,True
+tell me the borrowing interest percentage,interest_rate,en,G0270,False
+একটু সাহায্য করুন আমার ইএমআই হিসাব করুন,emi_calculation,bn,G0106,True
+ঋণের টাকা বিতরণ হয়েছে কি,loan_status,bn,G0314,False
+क्या बेरोजगार व्यक्ति लोन ले सकता है प्लीज,loan_eligibility,hi,G0265,True
+क्या मेरा आवेदन लंबित है जल्दी बताइए,loan_status,hi,G0199,True
+is my application still under review?,loan_status,en,G0309,True
+চিকিৎসার জন্য পার্সোনাল লোন চাই ধন্যবাদ,personal_loan,bn,G0251,True
+tell me the borrowing interest percentage if possible,interest_rate,en,G0270,True
+check my loan application status please,loan_status,en,G0002,True
+बकाया राशि का भुगतान करना है अभी,loan_foreclosure,hi,G0107,True
+हेलो लोन पर कितना ब्याज लगेगा,interest_rate,hi,G0065,True
+मुझे मदद चाहिए मुझे गोल्ड लोन चाहिए,gold_loan,hi,G0078,True
+দয়া করে applicationের জন্য প্যান কার্ড লাগবে কি,loan_documents,bn,G0317,True
+अगली किस्त कब देनी है अभी,payment_due,hi,G0164,True
+হ্যালো সিনেমার টিকিট বুক করুন,out_of_scope,bn,G0075,True
+क्या मेरा आवेदन अभी जांच में है,loan_status,hi,G0310,False
+ग्राहक सेवा अधिकारी से बात करनी है.,human_agent,hi,G0343,True
+एक सवाल है समय से पहले पूरा ऋण चुका सकता हूं,loan_foreclosure,hi,G0328,True
+हेलो क्या आवेदन के लिए पैन कार्ड चाहिए,loan_documents,hi,G0316,True
+हेलो कस्टमर सपोर्ट अभी,greeting,hi,G0232,True
+hello.,greeting,en,G0097,True
+একটু সাহায্য করুন আমার পেমেন্ট ভুলভাবে নথিভুক্ত হয়েছে,complaint,bn,G0119,True
+is pan card required for application?,loan_documents,en,G0315,True
+नमस्ते एक लाख की ईएमआई निकालिए,emi_calculation,hi,G0025,True
+একটু সাহায্য করুন চাকরি করলে ঋণ পাওয়া যাবে কি,loan_eligibility,bn,G0190,True
+मुझे शिकायत दर्ज करनी है,complaint,hi,G0133,False
+मुझे मदद चाहिए ऋण का ब्याज प्रतिशत बताएं,interest_rate,hi,G0271,True
+কম সুদের হার পাওয়া যাবে কি তাড়াতাড়ি বলুন,interest_rate,bn,G0278,True
+ব্যাংক স্টেটমেন্ট কি প্রয়োজন এখনই,loan_documents,bn,G0323,True
+आपकी सेवा के खिलाफ शिकायत दर्ज करें,complaint,hi,G0340,False
+tell me the loan document checklist please help,loan_documents,en,G0122,True
+গয়নার বিপরীতে কত loan পাব,gold_loan,bn,G0260,True
+आपातकालीन व्यक्तिगत ऋण चाहिए अभी,personal_loan,hi,G0247,True
+how are you,greeting,en,G0126,False
+अगला भुगतान कब करना है जल्दी बताइए,payment_due,hi,G0037,True
+i want to repay the full loan.,loan_foreclosure,en,G0083,True
+আমাকে কর্মকর্তার সঙ্গে যুক্ত করুন?,human_agent,bn,G0059,True
+ब्याज दर फिक्स है या फ्लोटिंग जल्दी बताइए,interest_rate,hi,G0010,True
+check whether i qualify for borrowing as soon as possible,loan_eligibility,en,G0267,True
+पूरा लोन चुकाना चाहता हूं,loan_foreclosure,hi,G0115,False
+सुनिए आगामी भुगतान की तारीख दिखाएं,payment_due,hi,G0304,True
+নমস্কার কাস্টমার কেয়ারে সংযোগ করুন,human_agent,bn,G0198,True
+একজন মানুষের সঙ্গে কথা বলতে চাই,human_agent,bn,G0173,False
+फिर मिलेंगे.,goodbye,hi,G0212,True
+my account was charged twice thanks,complaint,en,G0336,True
+i want a gold loan,gold_loan,en,G0014,False
+मेरा लोन कब स्वीकृत होगा,loan_status,hi,G0131,False
+could you help can a salaried employee get a loan,loan_eligibility,en,G0191,True
+পুরো ঋণ পরিশোধ করতে চাই দয়া করে,loan_foreclosure,bn,G0045,True
+গয়নার বিপরীতে কত ঋণ পাব?,gold_loan,bn,G0260,True
+अगली किस्त कब देनी है,payment_due,hi,G0164,False
+i want to mortgage my gold necklace,gold_loan,en,G0255,False
+जी पर्सनल लोन कैसे मिलेगा,personal_loan,hi,G0193,True
+कृपया सपोर्ट एजेंट से बात करनी है,human_agent,hi,G0218,True
+what is the yearly interest charged,interest_rate,en,G0273,False
+क्या बैंक स्टेटमेंट जरूरी है?,loan_documents,hi,G0322,True
+एक सवाल है पर्सनल लोन कैसे मिलेगा,personal_loan,hi,G0193,True
+বাৎসরিক সুদ কত লাগে তাড়াতাড়ি বলুন,interest_rate,bn,G0275,True
+क्या ऋण राशि जारी हो गई अभी,loan_status,hi,G0313,True
+मुझे किसी अधिकारी से बात करनी है अभी,human_agent,hi,G0180,True
+कृपया ईएमआई की अंतिम तारीख बताइए,payment_due,hi,G0038,True
+ब्याज दर कितनी है प्लीज,interest_rate,hi,G0072,True
+প্লিজ কিস্তির পেমেন্ট ইতিহাস দেখান,emi_status,bn,G0208,True
+প্লিজ একটি গান চালান,out_of_scope,bn,G0216,True
+क्या मेरी ईएमआई ट्रांजैक्शन सफल हुई,emi_status,hi,G0289,False
+সুদের হার কত একটু বলবেন,interest_rate,bn,G0134,True
+নমস্কার ঋণে কত সুদ দিতে হবে,interest_rate,bn,G0219,True
+please track my loan application,loan_status,en,G0127,True
+আমার ঋণের স্ট্যাটাস দেখুন,loan_status,bn,G0206,False
+customer support when is my next payment due,payment_due,en,G0154,True
+নমস্কার আমার মাসিক কিস্তি সফল হয়েছে কি,emi_status,bn,G0029,True
+hello how much will my installment be,emi_calculation,en,G0087,True
+बातचीत समाप्त करें जल्दी बताइए,goodbye,hi,G0168,True
+greetings to you,greeting,en,G0228,False
+अगली किस्त कब देनी है.,payment_due,hi,G0164,True
+আবেদনের জন্য প্যান কার্ড লাগবে কি ধন্যবাদ,loan_documents,bn,G0317,True
+আমাকে বলুন আগাম ঋণ নিষ্পত্তির পদ্ধতি বলুন,loan_foreclosure,bn,G0332,True
+one question who won the football match,out_of_scope,en,G0354,True
+customer support has my application been rejected,loan_status,en,G0306,True
+गाना चलाओ अगर संभव हो,out_of_scope,hi,G0118,True
+अगला भुगतान कब करना है?,payment_due,hi,G0037,True
+जरा बताइए मेरा भुगतान गलत दर्ज हुआ,complaint,hi,G0027,True
+একটা প্রশ্ন আছে জরুরি ব্যক্তিগত ঋণ নিতে চাই,personal_loan,bn,G0248,True
+वार्षिक ब्याज दर बताइए,interest_rate,hi,G0046,False
+सुनिए मुझे चुटकुला सुनाओ,out_of_scope,hi,G0124,True
+सुनिए ईएमआई कैलकुलेटर दिखाइए,emi_calculation,hi,G0051,True
+end the conversation kindly,goodbye,en,G0167,True
+excuse me how are you,greeting,en,G0126,True
+फिर मिलेंगे,goodbye,hi,G0212,False
+एक सवाल है क्या कम ब्याज दर उपलब्ध है,interest_rate,hi,G0277,True
+could you help when should i pay my next installment,payment_due,en,G0102,True
+could you help is my loan application pending,loan_status,en,G0048,True
+जी मुझे गोल्ड लोन चाहिए,gold_loan,hi,G0078,True
+गहनों पर कितना लोन मिलेगा,gold_loan,hi,G0259,False
+ঋণের জন্য ন্যূনতম বয়স কত?,loan_eligibility,bn,G0194,True
+धन्यवाद,goodbye,hi,G0034,False
+ঋণে কত সুদ দিতে হবে যদি সম্ভব হয়,interest_rate,bn,G0219,True
+গ্রাহক পরিষেবা কর্মকর্তার সঙ্গে কথা বলতে চাই একটু বলবেন,human_agent,bn,G0344,True
+সিনেমার টিকিট বুক করুন তাড়াতাড়ি বলুন,out_of_scope,bn,G0075,True
+क्या मैं लोन के लिए पात्र हूं,loan_eligibility,hi,G0185,False
+গ্রাহক পরিষেবা কর্মকর্তার সঙ্গে কথা বলতে চাই,human_agent,bn,G0344,False
+নমস্কার আমার ঋণ কবে অনুমোদিত হবে,loan_status,bn,G0156,True
+कृपया ऋण का ब्याज प्रतिशत बताएं,interest_rate,hi,G0271,True
+अलविदा धन्यवाद,goodbye,hi,G0012,True
+what credit score is needed to qualify kindly,loan_eligibility,en,G0261,True
+tell me the borrowing interest percentage kindly,interest_rate,en,G0270,True
+মাফ করবেন আমার ইএমআই হিসাব করুন,emi_calculation,bn,G0106,True
+मदद के लिए शुक्रिया जल्दी बताइए,goodbye,hi,G0238,True
+আমার ব্যক্তিগত loan দরকার,personal_loan,bn,G0013,True
+मासिक भुगतान का अनुमान बताइए प्लीज,emi_calculation,hi,G0166,True
+একটু সাহায্য করুন কোন কেওয়াইসি নথি জমা দেব,loan_documents,bn,G0320,True
+আমার কত ইএমআই বকেয়া রয়েছে দয়া করে,payment_due,bn,G0302,True
+क्या पहचान पत्र जरूरी है जी,loan_documents,hi,G0040,True
+हेलो कस्टमर सपोर्ट जल्दी बताइए,greeting,hi,G0232,True
+ধন্যবাদ তাড়াতাড়ি বলুন,goodbye,bn,G0181,True
+माफ कीजिए गोल्ड लोन के बारे में बताइए,gold_loan,hi,G0055,True
+মাফ করবেন আয়ের প্রমাণ কি দরকার,loan_documents,bn,G0004,True
+check my installment payment status please help,emi_status,en,G0165,True
+what is my outstanding installment?,payment_due,en,G0064,True
+लोन के लिए न्यूनतम उम्र क्या है धन्यवाद,loan_eligibility,hi,G0204,True
+माफ कीजिए मेरी किस्त की अंतिम तारीख क्या है,payment_due,hi,G0298,True
+is income proof necessary thanks,loan_documents,en,G0090,True
+please transfer me to a representative,human_agent,en,G0006,True
+पर्सनल लोन कैसे मिलेगा अभी,personal_loan,hi,G0193,True
+listen is there a lower interest rate available,interest_rate,en,G0276,True
+প্লিজ আমি অভিযোগ জানাতে চাই,complaint,bn,G0009,True
+am i eligible for a loan please help,loan_eligibility,en,G0015,True
+हेलो एक रेस्तरां सुझाइए,out_of_scope,hi,G0352,True
+लोन के लिए न्यूनतम उम्र क्या है.,loan_eligibility,hi,G0204,True
+একটু বলুন বেকার ব্যক্তি কি ঋণ পাওয়ার যোগ্য,loan_eligibility,bn,G0266,True
+is the interest fixed or floating,interest_rate,en,G0182,False
+प्रतिनिधि से संपर्क कराइए,human_agent,hi,G0095,False
+can you help me i do not want automated support,human_agent,en,G0348,True
+শুনুন কথোপকথন শেষ করুন,goodbye,bn,G0050,True
+नमस्ते क्या पहचान पत्र जरूरी है,loan_documents,hi,G0040,True
+प्रीपेमेंट शुल्क कितना है कृपया,loan_foreclosure,hi,G0201,True
+कृपया लोन आवेदन ट्रैक करें,loan_status,hi,G0049,True
+দয়া করে loanে কত সুদ দিতে হবে,interest_rate,bn,G0219,True
+is pan card required for application thanks,loan_documents,en,G0315,True
+আমাকে বলুন আমার গোল্ড লোন দরকার,gold_loan,bn,G0139,True
+मुझे मदद चाहिए बकाया राशि का भुगतान करना है,loan_foreclosure,hi,G0107,True
+मेरी ईएमआई की गणना करें?,emi_calculation,hi,G0161,True
+হ্যালো কাস্টমার সাপোর্ট,greeting,bn,G0233,False
+hello i want to borrow money for personal expenses,personal_loan,en,G0021,True
+show my emi payment history kindly,emi_status,en,G0052,True
+order a pizza for me as soon as possible,out_of_scope,en,G0357,True
+calculate emi for one lakh rupees thanks,emi_calculation,en,G0099,True
+मुझे चुटकुला सुनाओ.,out_of_scope,hi,G0124,True
+मुझे गोल्ड लोन चाहिए,gold_loan,hi,G0078,False
+tell me about loans against gold if possible,gold_loan,en,G0162,True
+actually check my loan application status,loan_status,en,G0002,True
+show me the emi calculator kindly,emi_calculation,en,G0020,True
+track my loan application kindly,loan_status,en,G0127,True
+हेलो कस्टमर सपोर्ट अगर संभव हो,greeting,hi,G0232,True
+फिर मिलेंगे अभी,goodbye,hi,G0212,True
+मेरी कितनी ईएमआई बकाया है जी,payment_due,hi,G0301,True
+मुझे मदद चाहिए गाना चलाओ,out_of_scope,hi,G0118,True
+when will my loan be sanctioned thanks,loan_status,en,G0140,True
+listen i want to register a complaint,complaint,en,G0019,True
+কলটি শেষ করুন যদি সম্ভব হয়,goodbye,bn,G0242,True
+আমার বকেয়া কিস্তি কত এখনই,payment_due,bn,G0030,True
+क्या आय प्रमाण जरूरी है.,loan_documents,hi,G0042,True
+सुनिए सोने पर लोन कैसे मिलेगा,gold_loan,hi,G0110,True
+আগামী পরিশোধের তারিখ দেখান,payment_due,bn,G0305,False
+listen was my emi transaction successful,emi_status,en,G0288,True
+tell me a joke kindly,out_of_scope,en,G0202,True
+can i get cash against my ornaments,gold_loan,en,G0252,False
+मेरा ऋण खाता पूरी तरह बंद करना है,loan_foreclosure,hi,G0325,False
+আমার ঋণ অনুমোদিত হয়েছে কি এখনই,loan_status,bn,G0174,True
+শুনুন আমি স্বয়ংক্রিয় পরিষেবা চাই না,human_agent,bn,G0350,True
+একটু সাহায্য করুন আমার ঋণের যোগ্যতা যাচাই করুন,loan_eligibility,bn,G0269,True
+আমার কিস্তির শেষ তারিখ কী দয়া করে,payment_due,bn,G0299,True
+কাস্টমার কেয়ারে সংযোগ করুন,human_agent,bn,G0198,False
+सुनिए धन्यवाद,goodbye,hi,G0034,True
+जी फुटबॉल मैच किसने जीता,out_of_scope,hi,G0355,True
+tell me the early settlement procedure as soon as possible,loan_foreclosure,en,G0330,True
+excuse me tell me about unsecured loans,personal_loan,en,G0175,True
+আয়ের প্রমাণ কি দরকার ধন্যবাদ,loan_documents,bn,G0004,True
+मुझे पर्सनल लोन चाहिए जी,personal_loan,hi,G0217,True
+can i repay everything before maturity kindly,loan_foreclosure,en,G0327,True
+मुझसे गलत शुल्क लिया गया अभी,complaint,hi,G0135,True
+মেয়াদের আগে পুরো ঋণ শোধ করতে পারি কি একটু বলবেন,loan_foreclosure,bn,G0329,True
+मदद के लिए शुक्रिया,goodbye,hi,G0238,False
+what percentage of interest applies,interest_rate,en,G0136,False
+अभी के लिए बाय!,goodbye,hi,G0235,True
+quick question i want to mortgage my gold necklace,gold_loan,en,G0255,True
+নমস্কার আমি স্বয়ংক্রিয় পরিষেবা চাই না,human_agent,bn,G0350,True
+क्या नौकरी करने वाले को लोन मिलेगा जी,loan_eligibility,hi,G0155,True
+ঋণের জন্য কত আয় দরকার,loan_eligibility,bn,G0172,False
+হ্যালো একটি গান চালান,out_of_scope,bn,G0216,True
+can you help me can i get cash against my ornaments,gold_loan,en,G0252,True
+quick question register a grievance about your service,complaint,en,G0339,True
+আমার বকেয়া কিস্তি কত,payment_due,bn,G0030,False
+বার্ষিক সুদের হার বলুন একটু বলবেন,interest_rate,bn,G0177,True
+actually do i need identity proof,loan_documents,en,G0103,True
+কলটি কর্মচারীর কাছে ট্রান্সফার করুন দয়া করে,human_agent,bn,G0347,True
+confirm receipt of my installment thanks,emi_status,en,G0291,True
+one question do you require bank statements,loan_documents,en,G0321,True
+सुनिए मेरी किस्त की अंतिम तारीख क्या है,payment_due,hi,G0298,True
+could you help i was charged an incorrect fee,complaint,en,G0142,True
+মাসিক কিস্তি কত হবে,emi_calculation,bn,G0007,False
+একটু বলুন নমস্কার,greeting,bn,G0060,True
+আমার ইএমআই লেনদেন সফল হয়েছে কি এখনই,emi_status,bn,G0290,True
+আমার অ্যাকাউন্ট থেকে দুবার টাকা কাটা হয়েছে,complaint,bn,G0338,False
+একজন মানুষের সঙ্গে কথা বলতে চাই যদি সম্ভব হয়,human_agent,bn,G0173,True
+जी मेरा लोन कब स्वीकृत होगा,loan_status,hi,G0131,True
+মাফ করবেন ঋণের টাকা বিতরণ হয়েছে কি,loan_status,bn,G0314,True
+আমাকে কর্মকর্তার সঙ্গে যুক্ত করুন ধন্যবাদ,human_agent,bn,G0059,True
+সোনার বিপরীতে ঋণ সম্পর্কে বলুন একটু বলবেন,gold_loan,bn,G0137,True
+প্লিজ প্রতি মাসে কত কিস্তি দিতে হবে,emi_calculation,bn,G0287,True
+একটু সাহায্য করুন দুই বছরের মাসিক ইএমআই হিসাব করুন,emi_calculation,bn,G0284,True
+সোনা বন্ধক রেখে ঋণ পাব কি,gold_loan,bn,G0088,False
+প্লিজ গোল্ড লোন কীভাবে কাজ করে,gold_loan,bn,G0080,True
+excuse me tell me the borrowing interest percentage,interest_rate,en,G0270,True
+क्रिकेट का स्कोर क्या है कृपया,out_of_scope,hi,G0123,True
+क्या कम interest दर उपलब्ध है,interest_rate,hi,G0277,True
+क्या मेरा कोई भुगतान बाकी है,payment_due,hi,G0069,False
+quick question can i settle the remaining balance,loan_foreclosure,en,G0125,True
+দয়া করে কিস্তির payment ইতিহাস দেখান,emi_status,bn,G0208,True
+माफ कीजिए क्या मेरी ईएमआई जमा हो गई,emi_status,hi,G0089,True
+what are the prepayment charges as soon as possible,loan_foreclosure,en,G0023,True
+tell me the yearly loan rate,interest_rate,en,G0130,True
+hello please help,greeting,en,G0097,True
+একটু বলুন ঋণ ফোরক্লোজার কীভাবে করব,loan_foreclosure,bn,G0129,True
+কত শতাংশ সুদ লাগবে,interest_rate,bn,G0213,False
+one question i am unhappy with the service,complaint,en,G0189,True
+i want a personal loan for medical expenses?,personal_loan,en,G0249,True
+শুনুন হ্যালো,greeting,bn,G0171,True
+मेरा ऋण खाता पूरी तरह बंद करना है अभी,loan_foreclosure,hi,G0325,True
+i am unhappy with the service,complaint,en,G0189,False
+আমার ঋণ অ্যাকাউন্ট পুরোপুরি বন্ধ করতে চাই,loan_foreclosure,bn,G0326,False
+नमस्ते मुझे चुटकुला सुनाओ,out_of_scope,hi,G0124,True
+which papers are needed for a loan kindly,loan_documents,en,G0070,True
+बिलिंग की गलती की शिकायत करनी है.,complaint,hi,G0334,True
+i need to speak with a customer service officer if possible,human_agent,en,G0342,True
+আমাকে বলুন আমার ঋণ অ্যাকাউন্ট পুরোপুরি বন্ধ করতে চাই,loan_foreclosure,bn,G0326,True
+মেয়াদের আগে পুরো ঋণ শোধ করতে পারি কি দয়া করে,loan_foreclosure,bn,G0329,True
+मुझे मदद चाहिए कस्टमर केयर से जोड़िए,human_agent,hi,G0158,True
+एक सवाल है गहनों पर कितना लोन मिलेगा,gold_loan,hi,G0259,True
+क्या मेरा आवेदन अभी जांच में है जी,loan_status,hi,G0310,True
+what is the deadline for my installment please help,payment_due,en,G0297,True
+একটা প্রশ্ন আছে আমার ঋণ কবে অনুমোদিত হবে,loan_status,bn,G0156,True
+मेरी ईएमआई की गणना करें प्लीज,emi_calculation,hi,G0161,True
+एक सवाल है क्या मेरी किस्त सफल रही,emi_status,hi,G0209,True
+সুদের হার স্থির না পরিবর্তনশীল একটু বলবেন,interest_rate,bn,G0066,True
+please thank you,goodbye,en,G0178,True
+আপনাদের পরিষেবার বিরুদ্ধে অভিযোগ documentsভুক্ত করুন,complaint,bn,G0341,True
+मदद के लिए शुक्रिया अभी,goodbye,hi,G0238,True
+transfer me to a representative,human_agent,en,G0006,False
+can you help me what income is required to qualify,loan_eligibility,en,G0160,True
+estimate monthly emi for two years.,emi_calculation,en,G0282,True
+what are the eligibility criteria as soon as possible,loan_eligibility,en,G0100,True
+আমার ইএমআই জমা হয়েছে কি যদি সম্ভব হয়,emi_status,bn,G0101,True
+सोने पर लोन कैसे मिलेगा जल्दी बताइए,gold_loan,hi,G0110,True
+लोन के लिए कितनी आय चाहिए अगर संभव हो,loan_eligibility,hi,G0183,True
+একটু বলুন আমার মাসিক কিস্তি সফল হয়েছে কি,emi_status,bn,G0029,True
+आपकी सेवा के खिलाफ शिकायत दर्ज करें जी,complaint,hi,G0340,True
+हेलो लोन के लिए कितनी आय चाहिए,loan_eligibility,hi,G0183,True
+listen track my loan application,loan_status,en,G0127,True
+connect me to a support executive.,human_agent,en,G0001,True
+একটু সাহায্য করুন আমার কিস্তির শেষ তারিখ কী,payment_due,bn,G0299,True
+50000 টাকার কিস্তি হিসাব করুন,emi_calculation,bn,G0281,False
+can you help me can a salaried employee get a loan,loan_eligibility,en,G0191,True
+hello what documents are required,loan_documents,en,G0071,True
+what is today's weather please,out_of_scope,en,G0132,True
+क्या बेरोजगार व्यक्ति लोन ले सकता है अगर संभव हो,loan_eligibility,hi,G0265,True
+listen has my loan been approved,loan_status,en,G0215,True
+हेलो क्या नौकरी करने वाले को लोन मिलेगा,loan_eligibility,hi,G0155,True
+দয়া করে ব্যক্তিগত খরচের জন্য loan চাই,personal_loan,bn,G0079,True
+is my application still under review,loan_status,en,G0309,False
+পার্সোনাল লোন কীভাবে পাব যদি সম্ভব হয়,personal_loan,bn,G0093,True
+has the loan amount been disbursed if possible,loan_status,en,G0312,True
+please what is the cricket score,out_of_scope,en,G0214,True
+when is my next payment due,payment_due,en,G0154,False
+কলটি কর্মচারীর কাছে ট্রান্সফার করুন.,human_agent,bn,G0347,True
+how much overdue emi do i owe,payment_due,en,G0300,False
+একটু সাহায্য করুন আমার কিস্তি পাওয়ার বিষয়টি নিশ্চিত করুন,emi_status,bn,G0293,True
+when will my loan be sanctioned if possible,loan_status,en,G0140,True
+कृपया मुझे पर्सनल लोन चाहिए,personal_loan,hi,G0217,True
+listen check my installment payment status,emi_status,en,G0165,True
+customer support which kyc documents should i submit,loan_documents,en,G0318,True
+ऋण के लिए कौन से कागज लगेंगे,loan_documents,hi,G0044,False
+one question i want to estimate monthly repayments,emi_calculation,en,G0091,True
+ब्याज दर कितनी है जी,interest_rate,hi,G0072,True
+শুনুন কাস্টমার কেয়ারে সংযোগ করুন,human_agent,bn,G0198,True
+ফুটবল ম্যাচে কে জিতেছে একটু বলবেন,out_of_scope,bn,G0356,True
+হ্যালো আমার শেষ পেমেন্ট পেয়েছেন কি,emi_status,bn,G0224,True
+one question can i apply for emergency personal finance,personal_loan,en,G0246,True
+please let me talk to a real person,human_agent,en,G0058,True
+end the conversation right now,goodbye,en,G0167,True
+मुझे चुटकुला सुनाओ,out_of_scope,hi,G0124,False
+did you receive my last payment please help,emi_status,en,G0222,True
+जरा बताइए गोल्ड लोन के बारे में बताइए,gold_loan,hi,G0055,True
+can i close my loan early as soon as possible,loan_foreclosure,en,G0108,True
+hello as soon as possible,greeting,en,G0097,True
+quick question connect me to a support executive,human_agent,en,G0001,True
+नमस्ते लोन पर कितना ब्याज लगेगा,interest_rate,hi,G0065,True
+hey there if possible,greeting,en,G0225,True
+শুভ সন্ধ্যা এখনই,greeting,bn,G0221,True
+বার্ষিক সুদের হার বলুন,interest_rate,bn,G0177,False
+लोन के लिए न्यूनतम उम्र क्या है,loan_eligibility,hi,G0204,False
+जी ग्राहक सेवा अधिकारी से बात करनी है,human_agent,hi,G0343,True
+hello i need an unsecured cash loan,personal_loan,en,G0243,True
+দয়া করে আমার ঋণের status দেখুন,loan_status,bn,G0206,True
+नमस्ते मुझसे गलत शुल्क लिया गया,complaint,hi,G0135,True
+हाय जी अभी,greeting,hi,G0226,True
+मुझे ऑटोमेटेड सपोर्ट नहीं चाहिए,human_agent,hi,G0349,False
+was my emi transaction successful,emi_status,en,G0288,False
+one question tell me a joke,out_of_scope,en,G0202,True
+have a nice day right now,goodbye,en,G0033,True
+एक रेस्तरां सुझाइए,out_of_scope,hi,G0352,False
+कितने प्रतिशत ब्याज देना होगा?,interest_rate,hi,G0061,True
+excuse me let me talk to a real person,human_agent,en,G0058,True
+कृपया क्या ऋण राशि जारी हो गई,loan_status,hi,G0313,True
+मेरा भुगतान गलत दर्ज हुआ कृपया,complaint,hi,G0027,True
+क्या मेरा लोन मंजूर हुआ अगर संभव हो,loan_status,hi,G0096,True
+আমার ঋণের আবেদন বাতিল হয়েছে কি,loan_status,bn,G0308,False
+माफ कीजिए क्या आय प्रमाण जरूरी है,loan_documents,hi,G0042,True
+ইএমআই দেওয়ার শেষ তারিখ বলুন,payment_due,bn,G0210,False
+দয়া করে ঋণের জন্য কত আয় দরকার,loan_eligibility,bn,G0172,True
+ऋण का interest प्रतिशत बताएं,interest_rate,hi,G0271,True
+একটি রেস্তোরাঁর পরামর্শ দিন.,out_of_scope,bn,G0353,True
+बातचीत समाप्त करें!,goodbye,hi,G0168,True
+कृपया वार्षिक ब्याज दर बताइए,interest_rate,hi,G0046,True
+सुनिए हाय जी,greeting,hi,G0226,True
+আমার ঋণে সমস্যা হয়েছে এখনই,complaint,bn,G0017,True
+loanের যোগ্যতার শর্ত কী,loan_eligibility,bn,G0068,True
+ঋণের জন্য কত ক্রেডিট স্কোর দরকার,loan_eligibility,bn,G0263,False
+শুভ সন্ধ্যা,greeting,bn,G0221,False
+বিদায়?,goodbye,bn,G0094,True
+প্লিজ আমার ঋণের যোগ্যতা যাচাই করুন,loan_eligibility,bn,G0269,True
+कृपया बिलिंग की गलती की शिकायत करनी है,complaint,hi,G0334,True
+good evening!,greeting,en,G0153,True
+দয়া করে আমার পেমেন্ট সম্পন্ন হয়েছে কি দেখুন,emi_status,bn,G0296,True
+একটু সাহায্য করুন ঋণের জন্য ন্যূনতম বয়স কত,loan_eligibility,bn,G0194,True
+দয়া করে আমার অ্যাকাউন্ট থেকে দুবার টাকা কাটা হয়েছে,complaint,bn,G0338,True
+আমার আবেদন কি অপেক্ষায় আছে,loan_status,bn,G0179,False
+one question how much would i repay every month,emi_calculation,en,G0285,True
+मुझे मदद चाहिए क्या आप पर्सनल लोन देते हैं,personal_loan,hi,G0056,True
+what are the prepayment charges thanks,loan_foreclosure,en,G0023,True
+नमस्ते लोन दस्तावेजों की सूची बताइए,loan_documents,hi,G0039,True
+what are the prepayment charges,loan_foreclosure,en,G0023,False
+आपको प्रणाम प्लीज,greeting,hi,G0229,True
+i want a gold loan please help,gold_loan,en,G0014,True
+गहनों पर कितना लोन मिलेगा.,gold_loan,hi,G0259,True
+50000 টাকার কিস্তি হিসাব করুন তাড়াতাড়ি বলুন,emi_calculation,bn,G0281,True
+दो साल की मासिक ईएमआई निकालिए.,emi_calculation,hi,G0283,True
+connect me to a support executive,human_agent,en,G0001,False
+लोन के लिए कितना क्रेडिट स्कोर चाहिए धन्यवाद,loan_eligibility,hi,G0262,True
+एक रेस्तरां सुझाइए?,out_of_scope,hi,G0352,True
+quick question is the interest fixed or floating,interest_rate,en,G0182,True
+can i borrow money against gold as soon as possible,gold_loan,en,G0076,True
+দুই বছরের মাসিক ইএমআই হিসাব করুন,emi_calculation,bn,G0284,False
+माफ कीजिए ईएमआई भुगतान का इतिहास दिखाइए,emi_status,hi,G0109,True
+হ্যালো কলটি কর্মচারীর কাছে ট্রান্সফার করুন,human_agent,bn,G0347,True
+একটু সাহায্য করুন আমার গোল্ড লোন দরকার,gold_loan,bn,G0139,True
+कौन से केवाईसी दस्तावेज जमा करूं अगर संभव हो,loan_documents,hi,G0319,True
+सोने के बदले ऋण चाहिए,gold_loan,hi,G0145,False
+actually show my emi payment history,emi_status,en,G0052,True
+जरा बताइए क्या गहने गिरवी रख सकते हैं,gold_loan,hi,G0200,True
+हेलो अगला भुगतान कब करना है,payment_due,hi,G0037,True
+क्या पहचान पत्र जरूरी है जल्दी बताइए,loan_documents,hi,G0040,True
+listen what is my outstanding installment,payment_due,en,G0064,True
+good morning!,greeting,en,G0203,True
+i need an unsecured cash loan,personal_loan,en,G0243,False
+यह कॉल कर्मचारी को ट्रांसफर करें,human_agent,hi,G0346,False
+क्या आय प्रमाण जरूरी है,loan_documents,hi,G0042,False
+hello thanks for your help,goodbye,en,G0237,True
+order a pizza for me kindly,out_of_scope,en,G0357,True
+मुझसे गलत शुल्क लिया गया.,complaint,hi,G0135,True
+আপনারা কি পার্সোনাল লোন দেন দয়া করে,personal_loan,bn,G0062,True
+একটু সাহায্য করুন আগাম পরিশোধের চার্জ কত,loan_foreclosure,bn,G0104,True
+क्या मेरी ईएमआई ट्रांजैक्शन सफल हुई अगर संभव हो,emi_status,hi,G0289,True
+আপনি কেমন আছেন?,greeting,bn,G0077,True
+কলটি শেষ করুন এখনই,goodbye,bn,G0242,True
+जी 50000 रुपये की किस्त की गणना करें,emi_calculation,hi,G0280,True
+क्या पिछला भुगतान मिला,emi_status,hi,G0053,False
+one question my account was charged twice,complaint,en,G0336,True
+what is today's weather right now,out_of_scope,en,G0132,True
+एक सवाल है क्या आप पर्सनल लोन देते हैं,personal_loan,hi,G0056,True
+प्लीज आपकी सेवा के खिलाफ शिकायत दर्ज करें,complaint,hi,G0340,True
+জামানত ছাড়া ব্যক্তিগত ঋণ চাই এখনই,personal_loan,bn,G0245,True
+नमस्ते पूरा लोन चुकाना चाहता हूं,loan_foreclosure,hi,G0115,True
+जी क्रिकेट का स्कोर क्या है,out_of_scope,hi,G0123,True
+actually book a movie ticket,out_of_scope,en,G0041,True
+क्या लोन जल्दी बंद कर सकता हूं अगर संभव हो,loan_foreclosure,hi,G0152,True
+अलविदा!,goodbye,hi,G0012,True
+could you help can an unemployed person qualify,loan_eligibility,en,G0264,True
+मुझे मदद चाहिए मेरी ईएमआई की गणना करें,emi_calculation,hi,G0161,True
+শুনুন আমার ঋণ কবে অনুমোদিত হবে,loan_status,bn,G0156,True
+নমস্কার আমাকে কর্মকর্তার সঙ্গে যুক্ত করুন,human_agent,bn,G0059,True
+প্লিজ ফুটবল ম্যাচে কে জিতেছে,out_of_scope,bn,G0356,True
+एक सवाल है अगला भुगतान कब करना है,payment_due,hi,G0037,True
+सुनिए कौन से केवाईसी दस्तावेज जमा करूं,loan_documents,hi,G0319,True
+has my emi been paid please,emi_status,en,G0105,True
+দয়া করে আমার মাসিক কিস্তি সফল হয়েছে কি,emi_status,bn,G0029,True
+one question what income is required to qualify,loan_eligibility,en,G0160,True
+দয়া করে জরুরি ব্যক্তিগত loan নিতে চাই,personal_loan,bn,G0248,True
+hello tell me the annual loan rate,interest_rate,en,G0130,True
+একজন প্রতিনিধির সঙ্গে কথা বলতে চাই একটু বলবেন,human_agent,bn,G0074,True
+একটু বলুন শুভ সকাল,greeting,bn,G0117,True
+চাকরি করলে ঋণ পাওয়া যাবে কি.,loan_eligibility,bn,G0190,True
+আমার শেষ payment পেয়েছেন কি,emi_status,bn,G0224,True
+actually play a song,out_of_scope,en,G0005,True
+मुझे मदद चाहिए प्रीपेमेंट शुल्क कितना है,loan_foreclosure,hi,G0201,True
+একটা প্রশ্ন আছে আমি পরিষেবায় সন্তুষ্ট নই,complaint,bn,G0223,True
+हेलो कस्टमर सपोर्ट?,greeting,hi,G0232,True
+প্লিজ 50000 টাকার কিস্তি হিসাব করুন,emi_calculation,bn,G0281,True
+मासिक किस्त कितनी होगी प्लीज,emi_calculation,hi,G0144,True
+আমার জন্য পিৎজা অর্ডার করুন একটু বলবেন,out_of_scope,bn,G0359,True
+लोन आवेदन ट्रैक करें,loan_status,hi,G0049,False
+আমাকে কর্মকর্তার সঙ্গে যুক্ত করুন,human_agent,bn,G0059,False
+एक सवाल है एक लाख की ईएमआई निकालिए,emi_calculation,hi,G0025,True
+good morning?,greeting,en,G0203,True
+हेलो मेरे खाते से दो बार पैसे काटे गए,complaint,hi,G0337,True
+একটা প্রশ্ন আছে কিস্তির পেমেন্ট ইতিহাস দেখান,emi_status,bn,G0208,True
+what is the cricket score thanks,out_of_scope,en,G0214,True
+quick question i need a personal loan,personal_loan,en,G0011,True
+लोन के लिए कितना क्रेडिट स्कोर चाहिए,loan_eligibility,hi,G0262,False
+हेलो गोल्ड लोन के बारे में बताइए,gold_loan,hi,G0055,True
+जरा बताइए आपकी सेवा के खिलाफ शिकायत दर्ज करें,complaint,hi,G0340,True
+एक सवाल है मैं सेवा से संतुष्ट नहीं हूं,complaint,hi,G0186,True
+how much loan can i get against jewellery please help,gold_loan,en,G0258,True
+listen show me the emi calculator,emi_calculation,en,G0020,True
+कॉल बंद कर दीजिए जी,goodbye,hi,G0241,True
+how can i apply for a personal loan please,personal_loan,en,G0032,True
+আজকের আবহাওয়া কেমন তাড়াতাড়ি বলুন,out_of_scope,bn,G0043,True
+আমার মাসিক কিস্তি সফল হয়েছে কি একটু বলবেন,emi_status,bn,G0029,True
+i want to repay the full loan please help,loan_foreclosure,en,G0083,True
+प्लीज ऋण के लिए कौन से कागज लगेंगे,loan_documents,hi,G0044,True
+मदद के लिए शुक्रिया धन्यवाद,goodbye,hi,G0238,True
+please greetings to you,greeting,en,G0228,True
+মাসিক পরিশোধের হিসাব দিন ধন্যবাদ,emi_calculation,bn,G0192,True
+गहनों पर कितना लोन मिलेगा धन्यवाद,gold_loan,hi,G0259,True
+একটু বলুন কলটি কর্মচারীর কাছে ট্রান্সফার করুন,human_agent,bn,G0347,True
+how does a gold loan work,gold_loan,en,G0128,False
+customer support has my loan been approved,loan_status,en,G0215,True
+one question check my loan application status,loan_status,en,G0002,True
+এখনকার মতো বিদায়!,goodbye,bn,G0236,True
+আমার পেমেন্ট ভুলভাবে নথিভুক্ত হয়েছে,complaint,bn,G0119,False
+can an unemployed person qualify right now,loan_eligibility,en,G0264,True
+দয়া করে সোনা বন্ধক রেখে loan পাব কি,gold_loan,bn,G0088,True
+বিলিংয়ের ভুলের অভিযোগ করতে চাই,complaint,bn,G0335,False
+हेलो समयपूर्व ऋण निपटान की प्रक्रिया बताएं,loan_foreclosure,hi,G0331,True
+check my loan application status,loan_status,en,G0002,False
+quick question how much loan can i get against jewellery,gold_loan,en,G0258,True
+calculate emi for one lakh rupees please,emi_calculation,en,G0099,True
+একটু সাহায্য করুন ঋণের সুদের শতাংশ বলুন,interest_rate,bn,G0272,True
+please can i pledge my jewelry,gold_loan,en,G0116,True
+excuse me how much will my installment be,emi_calculation,en,G0087,True
+कृपया नमस्कार,greeting,hi,G0000,True
+what is the minimum age for a loan,loan_eligibility,en,G0147,False
+माफ कीजिए कितने प्रतिशत ब्याज देना होगा,interest_rate,hi,G0061,True
+একটা প্রশ্ন আছে ক্রিকেটের স্কোর কত,out_of_scope,bn,G0028,True
+क्या मेरा आवेदन लंबित है जी,loan_status,hi,G0199,True
+how are you please help,greeting,en,G0126,True
+कृपया मेरा लोन कब स्वीकृत होगा,loan_status,hi,G0131,True
+can an unemployed person qualify.,loan_eligibility,en,G0264,True
+मासिक किस्त कितनी होगी जल्दी बताइए,emi_calculation,hi,G0144,True
+thank you.,goodbye,en,G0178,True
+আমার ঋণ কবে অনুমোদিত হবে,loan_status,bn,G0156,False
+মাফ করবেন আমার কিস্তি পাওয়ার বিষয়টি নিশ্চিত করুন,emi_status,bn,G0293,True
+goodbye.,goodbye,en,G0036,True
+play a song?,out_of_scope,en,G0005,True
+कृपया मेरी किस्त का स्टेटस बताइए,emi_status,hi,G0024,True
+क्या गहने गिरवी रख सकते हैं जी,gold_loan,hi,G0200,True
+जी बिना गारंटी का पर्सनल लोन चाहिए,personal_loan,hi,G0244,True
+সাহায্যের জন্য ধন্যবাদ এখনই,goodbye,bn,G0239,True
+customer support am i eligible for a loan,loan_eligibility,en,G0015,True
+মাফ করবেন একটি কৌতুক বলুন,out_of_scope,bn,G0187,True
+i want to estimate monthly repayments.,emi_calculation,en,G0091,True
+চাকরি করলে ঋণ পাওয়া যাবে কি একটু বলবেন,loan_eligibility,bn,G0190,True
+मुझे मदद चाहिए लोन पर कितना ब्याज लगेगा,interest_rate,hi,G0065,True
+प्लीज प्रीपेमेंट शुल्क कितना है,loan_foreclosure,hi,G0201,True
+ঋণের জন্য ন্যূনতম বয়স কত এখনই,loan_eligibility,bn,G0194,True
+actually i want to register a complaint,complaint,en,G0019,True
+আমার থেকে ভুল চার্জ নেওয়া হয়েছে.,complaint,bn,G0008,True
+দয়া করে loanের জন্য কী কী নথি দরকার,loan_documents,bn,G0151,True
+जरा बताइए मैं सेवा से संतुष्ट नहीं हूं,complaint,hi,G0186,True
+could you help tell me about loans against gold,gold_loan,en,G0162,True
+hello good evening,greeting,en,G0153,True
+ঋণের জন্য কত ক্রেডিট স্কোর দরকার ধন্যবাদ,loan_eligibility,bn,G0263,True
+i have a problem with my loan if possible,complaint,en,G0176,True
+tell me the loan document checklist,loan_documents,en,G0122,False
+मेरे लोन का स्टेटस बताइए.,loan_status,hi,G0081,True
+प्लीज मेरा ऋण खाता पूरी तरह बंद करना है,loan_foreclosure,hi,G0325,True
+जरा बताइए क्या मैं लोन के लिए पात्र हूं,loan_eligibility,hi,G0185,True
+कौन से केवाईसी दस्तावेज जमा करूं अभी,loan_documents,hi,G0319,True
+একটা প্রশ্ন আছে সোনার বিপরীতে ঋণ সম্পর্কে বলুন,gold_loan,bn,G0137,True
+শুনুন আমার কত ইএমআই বকেয়া রয়েছে,payment_due,bn,G0302,True
+i need a personal loan,personal_loan,en,G0011,False
+is my loan application pending please help,loan_status,en,G0048,True
+track my loan application,loan_status,en,G0127,False
+इलाज के लिए पर्सनल लोन चाहिए.,personal_loan,hi,G0250,True
+hello did you receive my last payment,emi_status,en,G0222,True
+আগামী পরিশোধের তারিখ দেখান?,payment_due,bn,G0305,True
+what income is required to qualify as soon as possible,loan_eligibility,en,G0160,True
+मुझे किसी अधिकारी से बात करनी है धन्यवाद,human_agent,hi,G0180,True
+यह कॉल कर्मचारी को ट्रांसफर करें धन्यवाद,human_agent,hi,G0346,True
+আগাম পরিশোধের চার্জ কত,loan_foreclosure,bn,G0104,False
+একটু সাহায্য করুন আমার ঋণ অনুমোদিত হয়েছে কি,loan_status,bn,G0174,True
+जी लोन दस्तावेजों की सूची बताइए,loan_documents,hi,G0039,True
+please disconnect the call!,goodbye,en,G0240,True
+please confirm receipt of my installment,emi_status,en,G0291,True
+একটু সাহায্য করুন ব্যাংক স্টেটমেন্ট কি প্রয়োজন,loan_documents,bn,G0323,True
+one question i have a problem with my loan,complaint,en,G0176,True
+একটা প্রশ্ন আছে আমার পেমেন্ট ভুলভাবে নথিভুক্ত হয়েছে,complaint,bn,G0119,True
+मेरे लोन का स्टेटस बताइए?,loan_status,hi,G0081,True
+excuse me can i borrow money against gold,gold_loan,en,G0076,True
+जी धन्यवाद,goodbye,hi,G0034,True
+i want to report a billing error,complaint,en,G0333,False
+দয়া করে সাহায্যের জন্য ধন্যবাদ,goodbye,bn,G0239,True
+আমার ইএমআই জমা হয়েছে কি,emi_status,bn,G0101,False
+आपका दिन शुभ हो जी,goodbye,hi,G0157,True
+বাকি টাকা মিটিয়ে দিতে চাই,loan_foreclosure,bn,G0143,False
+আবার দেখা হবে যদি সম্ভব হয়,goodbye,bn,G0003,True
+আপনাদের পরিষেবার বিরুদ্ধে অভিযোগ নথিভুক্ত করুন,complaint,bn,G0341,False
+which kyc documents should i submit as soon as possible,loan_documents,en,G0318,True
+good evening,greeting,en,G0153,False
+नमस्ते कस्टमर केयर से जोड़िए,human_agent,hi,G0158,True
+আমার শেষ পেমেন্ট পেয়েছেন কি ধন্যবাদ,emi_status,bn,G0224,True
+নমস্কার আপনাদের পরিষেবার বিরুদ্ধে অভিযোগ নথিভুক্ত করুন,complaint,bn,G0341,True
+একটু সাহায্য করুন একটি রেস্তোরাঁর পরামর্শ দিন,out_of_scope,bn,G0353,True
+मेरे खाते से दो बार पैसे काटे गए,complaint,hi,G0337,False
+আমার মাসিক কিস্তি সফল হয়েছে কি ধন্যবাদ,emi_status,bn,G0029,True
+ঋণের interestের শতাংশ বলুন,interest_rate,bn,G0272,True
+quick question estimate monthly emi for two years,emi_calculation,en,G0282,True
+compute installments for 50000 rupees as soon as possible,emi_calculation,en,G0279,True
+is the interest fixed or floating.,interest_rate,en,G0182,True
+একটু বলুন আগাম ঋণ নিষ্পত্তির পদ্ধতি বলুন,loan_foreclosure,bn,G0332,True
+আমার ব্যক্তিগত ঋণ দরকার প্লিজ,personal_loan,bn,G0013,True
+হ্যালো তাড়াতাড়ি বলুন,greeting,bn,G0171,True
+একটু বলুন বাৎসরিক সুদ কত লাগে,interest_rate,bn,G0275,True
+मेरी ऋण पात्रता जांचिए,loan_eligibility,hi,G0268,False
+আমার ঋণ অনুমোদিত হয়েছে কি ধন্যবাদ,loan_status,bn,G0174,True
+আমার কত ইএমআই বকেয়া রয়েছে যদি সম্ভব হয়,payment_due,bn,G0302,True
+মাফ করবেন আমার ইএমআই লেনদেন সফল হয়েছে কি,emi_status,bn,G0290,True
+excuse me how much loan can i get against jewellery,gold_loan,en,G0258,True
+could you help show me the emi calculator,emi_calculation,en,G0020,True
+ধন্যবাদ?,goodbye,bn,G0181,True
+recommend a restaurant?,out_of_scope,en,G0351,True
+customer support can i borrow money against gold,gold_loan,en,G0076,True
+could you help who won the football match,out_of_scope,en,G0354,True
+আপনার দিন ভালো কাটুক,goodbye,bn,G0159,False
+क्या नौकरी करने वाले को लोन मिलेगा धन्यवाद,loan_eligibility,hi,G0155,True
+সুদের হার স্থির না পরিবর্তনশীল এখনই,interest_rate,bn,G0066,True
+समयपूर्व ऋण निपटान की प्रक्रिया बताएं प्लीज,loan_foreclosure,hi,G0331,True
+customer support i was charged an incorrect fee,complaint,en,G0142,True
+can i close my loan early please,loan_foreclosure,en,G0108,True
+hello i was charged an incorrect fee,complaint,en,G0142,True
+have a nice day?,goodbye,en,G0033,True
+একটা প্রশ্ন আছে ঋণের জন্য কত আয় দরকার,loan_eligibility,bn,G0172,True
+can you help me what is my outstanding installment,payment_due,en,G0064,True
+दो साल की मासिक ईएमआई निकालिए जल्दी बताइए,emi_calculation,hi,G0283,True
+বেকার ব্যক্তি কি ঋণ পাওয়ার যোগ্য দয়া করে,loan_eligibility,bn,G0266,True
+could you help has my emi been paid,emi_status,en,G0105,True
+আমার ঋণের যোগ্যতা যাচাই করুন প্লিজ,loan_eligibility,bn,G0269,True
+excuse me can an unemployed person qualify,loan_eligibility,en,G0264,True
+hello hello customer support,greeting,en,G0231,True
+কোন কেওয়াইসি নথি জমা দেব,loan_documents,bn,G0320,False
+excuse me what is the deadline for my installment,payment_due,en,G0297,True
+मुझे मदद चाहिए मुझसे गलत शुल्क लिया गया,complaint,hi,G0135,True
+আমার loanে সমস্যা হয়েছে,complaint,bn,G0017,True
+मुझे शिकायत दर्ज करनी है अगर संभव हो,complaint,hi,G0133,True
+calculate emi for one lakh rupees,emi_calculation,en,G0099,False
+i was charged an incorrect fee,complaint,en,G0142,False
+actually can i get cash against my ornaments,gold_loan,en,G0252,True
+i was charged an incorrect fee if possible,complaint,en,G0142,True
+can an unemployed person qualify,loan_eligibility,en,G0264,False
+एक रेस्तरां सुझाइए कृपया,out_of_scope,hi,G0352,True
+ইএমআই দেওয়ার শেষ তারিখ বলুন?,payment_due,bn,G0210,True
+আমার ইএমআই হিসাব করুন যদি সম্ভব হয়,emi_calculation,bn,G0106,True
+बिलिंग की गलती की शिकायत करनी है जल्दी बताइए,complaint,hi,G0334,True
+कृपया नमस्ते,greeting,hi,G0067,True
+আপনাকে প্রণাম!,greeting,bn,G0230,True
+माफ कीजिए मेरा भुगतान गलत दर्ज हुआ,complaint,hi,G0027,True
+my account was charged twice?,complaint,en,G0336,True
+একটু সাহায্য করুন সিনেমার টিকিট বুক করুন,out_of_scope,bn,G0075,True
+आज मौसम कैसा है अगर संभव हो,out_of_scope,hi,G0196,True
+can i borrow money against gold.,gold_loan,en,G0076,True
+আমাকে বলুন ইএমআই দেওয়ার শেষ তারিখ বলুন,payment_due,bn,G0210,True
+could you help what credit score is needed to qualify,loan_eligibility,en,G0261,True
+transfer me to a representative thanks,human_agent,en,G0006,True
+প্রতি মাসে কত কিস্তি দিতে হবে তাড়াতাড়ি বলুন,emi_calculation,bn,G0287,True
+show me the emi calculator please help,emi_calculation,en,G0020,True
+क्या बैंक स्टेटमेंट जरूरी है जल्दी बताइए,loan_documents,hi,G0322,True
+मुझे मदद चाहिए मेरी किस्त मिलने की पुष्टि करें,emi_status,hi,G0292,True
+quick question what credit score is needed to qualify,loan_eligibility,en,G0261,True
+नमस्कार!,greeting,hi,G0000,True
+আমি কি ঋণের জন্য যোগ্য.,loan_eligibility,bn,G0047,True
+একটা প্রশ্ন আছে আমার ব্যক্তিগত ঋণ দরকার,personal_loan,bn,G0013,True
+actually register a grievance about your service,complaint,en,G0339,True
+বাকি টাকা মিটিয়ে দিতে চাই দয়া করে,loan_foreclosure,bn,G0143,True
+hey there,greeting,en,G0225,False
+अभी के लिए बाय जी,goodbye,hi,G0235,True
+can i close my loan early,loan_foreclosure,en,G0108,False
+मुझसे गलत शुल्क लिया गया,complaint,hi,G0135,False
+क्या मेरी emi जमा हो गई,emi_status,hi,G0089,True
+customer support i want to register a complaint,complaint,en,G0019,True
+मुझे मदद चाहिए सोने के बदले ऋण चाहिए,gold_loan,hi,G0145,True
+जी क्या आप पर्सनल लोन देते हैं,personal_loan,hi,G0056,True
+i want to repay the full loan,loan_foreclosure,en,G0083,False
+আমাকে বলুন কোন কেওয়াইসি নথি জমা দেব,loan_documents,bn,G0320,True
+শুনুন একজন প্রতিনিধির সঙ্গে কথা বলতে চাই,human_agent,bn,G0074,True
+नमस्ते क्या आय प्रमाण जरूरी है,loan_documents,hi,G0042,True
+क्या मेरा कोई भुगतान बाकी है?,payment_due,hi,G0069,True
+अगला भुगतान कब करना है अगर संभव हो,payment_due,hi,G0037,True
+show my upcoming repayment date,payment_due,en,G0303,False
+শুভ সন্ধ্যা তাড়াতাড়ি বলুন,greeting,bn,G0221,True
+one question i do not want automated support,human_agent,en,G0348,True
+confirm receipt of my installment please help,emi_status,en,G0291,True
+quick question i want to estimate monthly repayments,emi_calculation,en,G0091,True
+tell me a joke.,out_of_scope,en,G0202,True
+माफ कीजिए ईएमआई कैलकुलेटर दिखाइए,emi_calculation,hi,G0051,True
+क्या आवेदन के लिए पैन कार्ड चाहिए अगर संभव हो,loan_documents,hi,G0316,True
+माफ कीजिए लोन की पात्रता क्या है,loan_eligibility,hi,G0084,True
+मुझे मदद चाहिए मुझे शिकायत दर्ज करनी है,complaint,hi,G0133,True
+do i have any overdue payments please help,payment_due,en,G0184,True
+hello please disconnect the call,goodbye,en,G0240,True
+calculate my monthly emi right now,emi_calculation,en,G0031,True
+कृपया मेरी कितनी emi बकाया है,payment_due,hi,G0301,True
+एक सवाल है आपातकालीन व्यक्तिगत ऋण चाहिए,personal_loan,hi,G0247,True
+i am unhappy with the service if possible,complaint,en,G0189,True
+is my application still under review right now,loan_status,en,G0309,True
+আমি অভিযোগ জানাতে চাই যদি সম্ভব হয়,complaint,bn,G0009,True
+ফুটবল ম্যাচে কে জিতেছে?,out_of_scope,bn,G0356,True
+मेरी कितनी ईएमआई बकाया है,payment_due,hi,G0301,False
+मेरी किस्त का स्टेटस बताइए कृपया,emi_status,hi,G0024,True
+अलविदा अभी,goodbye,hi,G0012,True
+please can i settle the remaining balance,loan_foreclosure,en,G0125,True
+can you help me show my upcoming repayment date,payment_due,en,G0303,True
+আমার থেকে ভুল চার্জ নেওয়া হয়েছে,complaint,bn,G0008,False
+is my loan application pending,loan_status,en,G0048,False
+how much interest do you charge,interest_rate,en,G0112,False
+customer support what is the interest rate,interest_rate,en,G0016,True
+প্লিজ বাকি টাকা মিটিয়ে দিতে চাই,loan_foreclosure,bn,G0143,True
+i want to register a complaint right now,complaint,en,G0019,True
+quick question i want to repay the full loan,loan_foreclosure,en,G0083,True
+end the conversation!,goodbye,en,G0167,True
+order a pizza for me?,out_of_scope,en,G0357,True
+यह कॉल कर्मचारी को ट्रांसफर करें?,human_agent,hi,G0346,True
+माफ कीजिए लोन के लिए कितनी आय चाहिए,loan_eligibility,hi,G0183,True
+শুভ সন্ধ্যা প্লিজ,greeting,bn,G0221,True
+क्या नौकरी करने वाले को लोन मिलेगा?,loan_eligibility,hi,G0155,True
+tell me the early settlement procedure please,loan_foreclosure,en,G0330,True
+শুনুন ইএমআই দেওয়ার শেষ তারিখ বলুন,payment_due,bn,G0210,True
+একটা প্রশ্ন আছে আজকের আবহাওয়া কেমন,out_of_scope,bn,G0043,True
+क्या मेरी किस्त सफल रही,emi_status,hi,G0209,False
+could you help was my monthly installment successful,emi_status,en,G0148,True
+प्रीपेमेंट शुल्क कितना है,loan_foreclosure,hi,G0201,False
+আমার আবেদন কি এখনও পর্যালোচনাধীন,loan_status,bn,G0311,False
+मैं सेवा से संतुष्ट नहीं हूं,complaint,hi,G0186,False
+thanks for your help.,goodbye,en,G0237,True
+लोन फोरक्लोजर कैसे करें धन्यवाद,loan_foreclosure,hi,G0092,True
+how are you right now,greeting,en,G0126,True
+আয়ের প্রমাণ কি দরকার যদি সম্ভব হয়,loan_documents,bn,G0004,True
+i am unhappy with the service.,complaint,en,G0189,True
+क्या आवेदन के लिए पैन कार्ड चाहिए,loan_documents,hi,G0316,False
+सुप्रभात,greeting,hi,G0120,False
+দয়া করে loanের আবেদন ট্র্যাক করুন,loan_status,bn,G0111,True
+tell me the loan document checklist if possible,loan_documents,en,G0122,True
+how much would i repay every month kindly,emi_calculation,en,G0285,True
+प्लीज बिलिंग की गलती की शिकायत करनी है,complaint,hi,G0334,True
+হ্যালো বাৎসরিক সুদ কত লাগে,interest_rate,bn,G0275,True
+check whether my payment has cleared.,emi_status,en,G0294,True
+क्या मेरा ऋण आवेदन अस्वीकार हुआ.,loan_status,hi,G0307,True
+tell me the annual loan rate if possible,interest_rate,en,G0130,True
+can i apply for emergency personal finance,personal_loan,en,G0246,False
+recommend a restaurant,out_of_scope,en,G0351,False
+hello which papers are needed for a loan,loan_documents,en,G0070,True
+do you require bank statements.,loan_documents,en,G0321,True
+পরবর্তী পেমেন্ট কবে করতে হবে ধন্যবাদ,payment_due,bn,G0057,True
+actually i want to repay the full loan,loan_foreclosure,en,G0083,True
+শুনুন আমি অভিযোগ জানাতে চাই,complaint,bn,G0009,True
+नमस्ते क्या पिछला भुगतान मिला,emi_status,hi,G0053,True
+कृपया अलविदा,goodbye,hi,G0012,True
+50000 रुपये की किस्त की गणना करें,emi_calculation,hi,G0280,False
+नमस्कार अभी,greeting,hi,G0000,True
+excuse me check whether my payment has cleared,emi_status,en,G0294,True
+एक सवाल है मेरे लिए पिज्जा ऑर्डर करो,out_of_scope,hi,G0358,True
+মাফ করবেন সাপোর্ট এজেন্টের সঙ্গে কথা বলব,human_agent,bn,G0026,True
+একটু সাহায্য করুন সাপোর্ট এজেন্টের সঙ্গে কথা বলব,human_agent,bn,G0026,True
+আপনি কেমন আছেন,greeting,bn,G0077,False
+প্লিজ আগাম পরিশোধের চার্জ কত,loan_foreclosure,bn,G0104,True
+সোনার বিপরীতে ঋণ সম্পর্কে বলুন তাড়াতাড়ি বলুন,gold_loan,bn,G0137,True
+what are the prepayment charges please,loan_foreclosure,en,G0023,True
+আমাকে বলুন আয়ের প্রমাণ কি দরকার,loan_documents,bn,G0004,True
+कितने प्रतिशत ब्याज देना होगा प्लीज,interest_rate,hi,G0061,True
+connect me to a support executive right now,human_agent,en,G0001,True
+can i borrow money against gold,gold_loan,en,G0076,False
+कॉल बंद कर दीजिए?,goodbye,hi,G0241,True
+হ্যালো আমার থেকে ভুল চার্জ নেওয়া হয়েছে,complaint,bn,G0008,True
+सुप्रभात अभी,greeting,hi,G0120,True
+कॉल बंद कर दीजिए!,goodbye,hi,G0241,True
+could you help how much loan can i get against jewellery,gold_loan,en,G0258,True
+ঋণের জন্য কোন কাগজ লাগবে,loan_documents,bn,G0114,False
+नमस्ते क्या बैंक स्टेटमेंट जरूरी है,loan_documents,hi,G0322,True
+please disconnect the call please help,goodbye,en,G0240,True
+listen is my loan application pending,loan_status,en,G0048,True
+when will my loan be sanctioned,loan_status,en,G0140,False
+শুনুন ঋণের জন্য কত ক্রেডিট স্কোর দরকার,loan_eligibility,bn,G0263,True
+listen tell me the borrowing interest percentage,interest_rate,en,G0270,True
+मुझे ऑटोमेटेड सपोर्ट नहीं चाहिए धन्यवाद,human_agent,hi,G0349,True
+hello confirm receipt of my installment,emi_status,en,G0291,True
+goodbye kindly,goodbye,en,G0036,True
+could you help check whether i qualify for borrowing,loan_eligibility,en,G0267,True
+customer support tell me a joke,out_of_scope,en,G0202,True
+check whether my payment has cleared,emi_status,en,G0294,False
+quick question transfer me to a representative,human_agent,en,G0006,True
+একটু বলুন আপনি কেমন আছেন,greeting,bn,G0077,True
+बातचीत समाप्त करें.,goodbye,hi,G0168,True
+চাকরি করলে ঋণ পাওয়া যাবে কি,loan_eligibility,bn,G0190,False
+किसी इंसान से बात कराइए अगर संभव हो,human_agent,hi,G0197,True
+connect me to a human agent?,human_agent,en,G0086,True
+what is today's weather if possible,out_of_scope,en,G0132,True
+ফুটবল ম্যাচে কে জিতেছে যদি সম্ভব হয়,out_of_scope,bn,G0356,True
+পার্সোনাল লোন কীভাবে পাব একটু বলবেন,personal_loan,bn,G0093,True
+আমাকে বলুন আমার কিস্তির শেষ তারিখ কী,payment_due,bn,G0299,True
+মাফ করবেন আমি কি ঋণ আগেই বন্ধ করতে পারি,loan_foreclosure,bn,G0195,True
+जी इलाज के लिए पर्सनल लोन चाहिए,personal_loan,hi,G0250,True
+book a movie ticket please help,out_of_scope,en,G0041,True
+जरा बताइए लोन के लिए कौन से दस्तावेज चाहिए,loan_documents,hi,G0073,True
+আমার loanের স্ট্যাটাস দেখুন,loan_status,bn,G0206,True
+book a movie ticket,out_of_scope,en,G0041,False
+what are the eligibility criteria.,loan_eligibility,en,G0100,True
+मुझे मदद चाहिए क्या बेरोजगार व्यक्ति लोन ले सकता है,loan_eligibility,hi,G0265,True
+actually what is the deadline for my installment,payment_due,en,G0297,True
+is income proof necessary,loan_documents,en,G0090,False
+hello do you provide personal loans,personal_loan,en,G0063,True
+मेरी किस्त की अंतिम तारीख क्या है अगर संभव हो,payment_due,hi,G0298,True
+শুনুন ঋণের নথির তালিকা দিন,loan_documents,bn,G0205,True
+आप कैसे हैं!,greeting,hi,G0163,True
+excuse me i want to report a billing error,complaint,en,G0333,True
+नमस्ते सालाना ब्याज कितना लगता है,interest_rate,hi,G0274,True
+greetings to you.,greeting,en,G0228,True
+could you help how do i foreclose my loan,loan_foreclosure,en,G0207,True
+bye for now right now,goodbye,en,G0234,True
+गाना चलाओ,out_of_scope,hi,G0118,False
+register a grievance about your service,complaint,en,G0339,False
+मुझे शिकायत दर्ज करनी है जी,complaint,hi,G0133,True
+hello what is the interest rate,interest_rate,en,G0016,True
+দয়া করে আমাকে কর্মকর্তার সঙ্গে যুক্ত করুন,human_agent,bn,G0059,True
+একটা প্রশ্ন আছে কাস্টমার কেয়ারে সংযোগ করুন,human_agent,bn,G0198,True
+hello customer support thanks,greeting,en,G0231,True
+one question am i eligible for a loan,loan_eligibility,en,G0015,True
+book a movie ticket kindly,out_of_scope,en,G0041,True
+আগাম ঋণ নিষ্পত্তির পদ্ধতি বলুন ধন্যবাদ,loan_foreclosure,bn,G0332,True
+কোন কেওয়াইসি নথি জমা দেব দয়া করে,loan_documents,bn,G0320,True
+tell me about loans against gold,gold_loan,en,G0162,False
+माफ कीजिए इलाज के लिए पर्सनल लोन चाहिए,personal_loan,hi,G0250,True
+একটু বলুন আমার পেমেন্ট সম্পন্ন হয়েছে কি দেখুন,emi_status,bn,G0296,True
+quick question did you receive my last payment,emi_status,en,G0222,True
+मुझे मदद चाहिए प्रतिनिधि से संपर्क कराइए,human_agent,hi,G0095,True
+প্লিজ ঋণের জন্য কত আয় দরকার,loan_eligibility,bn,G0172,True
+हेलो?,greeting,hi,G0170,True
+good morning please help,greeting,en,G0203,True
+quick question how can i apply for a personal loan,personal_loan,en,G0032,True
+সোনা বন্ধক রেখে ঋণ পাব কি ধন্যবাদ,gold_loan,bn,G0088,True
+প্লিজ ক্রিকেটের স্কোর কত,out_of_scope,bn,G0028,True
+हेलो क्या मेरा ऋण आवेदन अस्वीकार हुआ,loan_status,hi,G0307,True
+when is my next payment due kindly,payment_due,en,G0154,True
+end the conversation,goodbye,en,G0167,False
+দুই বছরের মাসিক ইএমআই হিসাব করুন.,emi_calculation,bn,G0284,True
+लोन की पात्रता क्या है जल्दी बताइए,loan_eligibility,hi,G0084,True
+quick question how much interest do you charge,interest_rate,en,G0112,True
+মাফ করবেন আমার অ্যাকাউন্ট থেকে দুবার টাকা কাটা হয়েছে,complaint,bn,G0338,True
+how do i foreclose my loan,loan_foreclosure,en,G0207,False
+सुनिए अभी के लिए बाय,goodbye,hi,G0235,True
+i want to register a complaint?,complaint,en,G0019,True
+মাসিক কিস্তি কত হবে তাড়াতাড়ি বলুন,emi_calculation,bn,G0007,True
+আবেদনের জন্য প্যান কার্ড লাগবে কি,loan_documents,bn,G0317,False
+नमस्ते धन्यवाद,greeting,hi,G0067,True
+আমার ঋণের আবেদন বাতিল হয়েছে কি যদি সম্ভব হয়,loan_status,bn,G0308,True
+i want a personal loan for medical expenses kindly,personal_loan,en,G0249,True
+actually i want to borrow money for personal expenses,personal_loan,en,G0021,True
+কত শতাংশ সুদ লাগবে প্লিজ,interest_rate,bn,G0213,True
+ऋण का ब्याज प्रतिशत बताएं,interest_rate,hi,G0271,False
+कृपया लोन दस्तावेजों की सूची बताइए,loan_documents,hi,G0039,True
+प्लीज बिना गारंटी का पर्सनल लोन चाहिए,personal_loan,hi,G0244,True
+আমি কি ঋণের জন্য যোগ্য,loan_eligibility,bn,G0047,False
+quick question can i pledge my jewellery,gold_loan,en,G0116,True
+সোনা বন্ধক রেখে ঋণ পাব কি প্লিজ,gold_loan,bn,G0088,True
+মাফ করবেন আপনারা কি পার্সোনাল লোন দেন,personal_loan,bn,G0062,True
+পরবর্তী payment কবে করতে হবে,payment_due,bn,G0057,True
+আমাকে বলুন বাকি টাকা মিটিয়ে দিতে চাই,loan_foreclosure,bn,G0143,True
+আমার কিস্তি পাওয়ার বিষয়টি নিশ্চিত করুন.,emi_status,bn,G0293,True
+पर्सनल लोन कैसे मिलेगा जी,personal_loan,hi,G0193,True
+सालाना ब्याज कितना लगता है कृपया,interest_rate,hi,G0274,True
+আমি পরিষেবায় সন্তুষ্ট নই যদি সম্ভব হয়,complaint,bn,G0223,True
+পুরো ঋণ পরিশোধ করতে চাই এখনই,loan_foreclosure,bn,G0045,True
+একটু বলুন ঋণের জন্য কোন কাগজ লাগবে,loan_documents,bn,G0114,True
+बिना गारंटी का पर्सनल लोन चाहिए कृपया,personal_loan,hi,G0244,True
+শুভ সন্ধ্যা দয়া করে,greeting,bn,G0221,True
+একটু বলুন গ্রাহক পরিষেবা কর্মকর্তার সঙ্গে কথা বলতে চাই,human_agent,bn,G0344,True
+একটি কৌতুক বলুন?,out_of_scope,bn,G0187,True
+হ্যালো মাসিক পরিশোধের হিসাব দিন,emi_calculation,bn,G0192,True
+has the loan amount been disbursed kindly,loan_status,en,G0312,True
+जरा बताइए क्या कम ब्याज दर उपलब्ध है,interest_rate,hi,G0277,True
+শুনুন ঋণ ফোরক্লোজার কীভাবে করব,loan_foreclosure,bn,G0129,True
+do i need identity proof,loan_documents,en,G0103,False
+customer support has the loan amount been disbursed,loan_status,en,G0312,True
+কাস্টমার কেয়ারে সংযোগ করুন.,human_agent,bn,G0198,True
+সোনা বন্ধক রেখে ঋণ পাব কি যদি সম্ভব হয়,gold_loan,bn,G0088,True
+i want to speak to customer care,human_agent,en,G0085,False
+শুনুন কম সুদের হার পাওয়া যাবে কি,interest_rate,bn,G0278,True
+प्लीज प्रतिनिधि से संपर्क कराइए,human_agent,hi,G0095,True
+गहनों के बदले पैसे चाहिए.,gold_loan,hi,G0253,True
+নমস্কার,greeting,bn,G0060,False
+please disconnect the call,goodbye,en,G0240,False
+how much will my installment be.,emi_calculation,en,G0087,True
+सुनिए अलविदा,goodbye,hi,G0012,True
+मुझे मदद चाहिए मुझे निजी खर्च के लिए लोन चाहिए,personal_loan,hi,G0141,True
+hello what is my outstanding installment,payment_due,en,G0064,True
+सालाना ब्याज कितना लगता है,interest_rate,hi,G0274,False
+recommend a restaurant if possible,out_of_scope,en,G0351,True
+मेरा लोन कब स्वीकृत होगा धन्यवाद,loan_status,hi,G0131,True
+excuse me what is my outstanding installment,payment_due,en,G0064,True
+একজন প্রতিনিধির সঙ্গে কথা বলতে চাই প্লিজ,human_agent,bn,G0074,True
+মাফ করবেন ঋণের জন্য কোন কাগজ লাগবে,loan_documents,bn,G0114,True
+কম সুদের হার পাওয়া যাবে কি দয়া করে,interest_rate,bn,G0278,True
+नमस्ते मेरा भुगतान गलत दर्ज हुआ,complaint,hi,G0027,True
+শুনুন পরবর্তী কিস্তি কবে দিতে হবে,payment_due,bn,G0054,True
+माफ कीजिए सोने पर लोन कैसे मिलेगा,gold_loan,hi,G0110,True
+वार्षिक ब्याज दर बताइए अभी,interest_rate,hi,G0046,True
+कृपया ब्याज दर फिक्स है या फ्लोटिंग,interest_rate,hi,G0010,True
+listen can i repay everything before maturity,loan_foreclosure,en,G0327,True
+আগাম ঋণ নিষ্পত্তির পদ্ধতি বলুন,loan_foreclosure,bn,G0332,False
+मुझे मदद चाहिए लोन के लिए कितनी आय चाहिए,loan_eligibility,hi,G0183,True
+नमस्कार.,greeting,hi,G0000,True
+আমি স্বয়ংক্রিয় পরিষেবা চাই না প্লিজ,human_agent,bn,G0350,True
+हेलो प्रतिनिधि से संपर्क कराइए,human_agent,hi,G0095,True
+হ্যালো আমার আবেদন কি এখনও পর্যালোচনাধীন,loan_status,bn,G0311,True
+ঋণের টাকা বিতরণ হয়েছে কি তাড়াতাড়ি বলুন,loan_status,bn,G0314,True
+एक सवाल है मेरी बकाया किस्त कितनी है,payment_due,hi,G0082,True
+सुप्रभात.,greeting,hi,G0120,True
+मेरे लोन में समस्या है.,complaint,hi,G0149,True
+क्या आप पर्सनल लोन देते हैं कृपया,personal_loan,hi,G0056,True
+आज मौसम कैसा है,out_of_scope,hi,G0196,False
+नमस्कार,greeting,hi,G0000,False
+listen i want to close my loan account permanently,loan_foreclosure,en,G0324,True
+check whether i qualify for borrowing,loan_eligibility,en,G0267,False
+आपका दिन शुभ हो.,goodbye,hi,G0157,True
+कृपया धन्यवाद,goodbye,hi,G0034,True
+গয়না বন্ধক রাখতে চাই,gold_loan,bn,G0150,False
+दो साल की मासिक ईएमआई निकालिए?,emi_calculation,hi,G0283,True
+hello my payment was incorrectly recorded,complaint,en,G0022,True
+which kyc documents should i submit,loan_documents,en,G0318,False
+जी क्या मेरी किस्त सफल रही,emi_status,hi,G0209,True
+was my emi transaction successful thanks,emi_status,en,G0288,True
+कृपया क्या मेरा ऋण आवेदन अस्वीकार हुआ,loan_status,hi,G0307,True
+হ্যালো ইএমআই ক্যালকুলেটর দেখান,emi_calculation,bn,G0169,True
+प्लीज मुझे किसी अधिकारी से बात करनी है,human_agent,hi,G0180,True
+আপনারা কি পার্সোনাল লোন দেন,personal_loan,bn,G0062,False
+actually when will my loan be sanctioned,loan_status,en,G0140,True
+show my upcoming repayment date as soon as possible,payment_due,en,G0303,True
+सुनिए क्या मेरा कोई भुगतान बाकी है,payment_due,hi,G0069,True
+प्लीज गहनों के बदले पैसे चाहिए,gold_loan,hi,G0253,True
+i have a problem with my loan please help,complaint,en,G0176,True
+which kyc documents should i submit please,loan_documents,en,G0318,True
+आपको प्रणाम.,greeting,hi,G0229,True
+play a song,out_of_scope,en,G0005,False
+excuse me show me the emi calculator,emi_calculation,en,G0020,True
+जी मासिक भुगतान का अनुमान बताइए,emi_calculation,hi,G0166,True
+দয়া করে পুরো loan পরিশোধ করতে চাই,loan_foreclosure,bn,G0045,True
+শুনুন ঋণের জন্য কত আয় দরকার,loan_eligibility,bn,G0172,True
+শুনুন আমি পরিষেবায় সন্তুষ্ট নই,complaint,bn,G0223,True
+who won the football match kindly,out_of_scope,en,G0354,True
+see you later.,goodbye,en,G0188,True
+i need an unsecured cash loan please,personal_loan,en,G0243,True
+দয়া করে ব্যক্তিগত ঋণ সম্পর্কে বলুন,personal_loan,bn,G0121,True
+क्या मेरा loan मंजूर हुआ,loan_status,hi,G0096,True
+can you help me i want to speak to customer care,human_agent,en,G0085,True
+i want to close my loan account permanently?,loan_foreclosure,en,G0324,True
+আমার কোনো বকেয়া আছে কি,payment_due,bn,G0035,False
+मदद के लिए शुक्रिया!,goodbye,hi,G0238,True
+আমার emi হিসাব করুন,emi_calculation,bn,G0106,True
+নমস্কার একজন মানুষের সঙ্গে কথা বলতে চাই,human_agent,bn,G0173,True
+সোনার হার বন্ধক রাখতে চাই,gold_loan,bn,G0257,False
+what are the eligibility criteria kindly,loan_eligibility,en,G0100,True
+goodbye?,goodbye,en,G0036,True
+শুভ সকাল যদি সম্ভব হয়,greeting,bn,G0117,True
+দয়া করে জামানত ছাড়া ব্যক্তিগত ঋণ চাই,personal_loan,bn,G0245,True
+माफ कीजिए आगामी भुगतान की तारीख दिखाएं,payment_due,hi,G0304,True
+फिर मिलेंगे!,goodbye,hi,G0212,True
+when is my next payment due?,payment_due,en,G0154,True
+ঋণের যোগ্যতার শর্ত কী যদি সম্ভব হয়,loan_eligibility,bn,G0068,True
+क्या मेरी किस्त सफल रही अगर संभव हो,emi_status,hi,G0209,True
+একটু বলুন সুদের হার স্থির না পরিবর্তনশীল,interest_rate,bn,G0066,True
+পুরো loan পরিশোধ করতে চাই,loan_foreclosure,bn,G0045,True
+हेलो बकाया राशि का भुगतान करना है,loan_foreclosure,hi,G0107,True
+শুনুন পুরো ঋণ পরিশোধ করতে চাই,loan_foreclosure,bn,G0045,True
+hi there as soon as possible,greeting,en,G0098,True
+order a pizza for me,out_of_scope,en,G0357,False
+একটু বলুন আবার দেখা হবে,goodbye,bn,G0003,True
+प्लीज मेरे खाते से दो बार पैसे काटे गए,complaint,hi,G0337,True
+क्या पिछला भुगतान मिला?,emi_status,hi,G0053,True
+मुझे निजी खर्च के लिए लोन चाहिए,personal_loan,hi,G0141,False
+जी बकाया राशि का भुगतान करना है,loan_foreclosure,hi,G0107,True
+quick question i want to speak to customer care,human_agent,en,G0085,True
+ধন্যবাদ,goodbye,bn,G0181,False
+आपातकालीन व्यक्तिगत ऋण चाहिए,personal_loan,hi,G0247,False
+register a grievance about your service.,complaint,en,G0339,True
+excuse me hello,greeting,en,G0097,True
+what is the cricket score kindly,out_of_scope,en,G0214,True
+बिना गारंटी का पर्सनल लोन चाहिए,personal_loan,hi,G0244,False
+হ্যালো,greeting,bn,G0171,False
+গোল্ড লোন কীভাবে কাজ করে এখনই,gold_loan,bn,G0080,True
+is income proof necessary right now,loan_documents,en,G0090,True
+जी क्या पहचान पत्र जरूरी है,loan_documents,hi,G0040,True
+समय से पहले पूरा ऋण चुका सकता हूं?,loan_foreclosure,hi,G0328,True
+আমার পেমেন্ট ভুলভাবে নথিভুক্ত হয়েছে ধন্যবাদ,complaint,bn,G0119,True
+confirm receipt of my installment?,emi_status,en,G0291,True
+मासिक किस्त कितनी होगी जी,emi_calculation,hi,G0144,True
+hello i need a personal loan,personal_loan,en,G0011,True
+একটু সাহায্য করুন সুদের হার স্থির না পরিবর্তনশীল,interest_rate,bn,G0066,True
+जरा बताइए वार्षिक ब्याज दर बताइए,interest_rate,hi,G0046,True
+quick question am i eligible for a loan,loan_eligibility,en,G0015,True
+लोन फोरक्लोजर कैसे करें,loan_foreclosure,hi,G0092,False
+পার্সোনাল লোন কীভাবে পাব,personal_loan,bn,G0093,False
+ব্যক্তিগত খরচের জন্য ঋণ চাই,personal_loan,bn,G0079,False
+लोन की पात्रता क्या है,loan_eligibility,hi,G0084,False
+have a nice day please help,goodbye,en,G0033,True
+how much overdue emi do i owe right now,payment_due,en,G0300,True
+please can i close my loan early,loan_foreclosure,en,G0108,True
+customer support how can i apply for a personal loan,personal_loan,en,G0032,True
+can i apply for emergency personal finance kindly,personal_loan,en,G0246,True
+please disconnect the call kindly,goodbye,en,G0240,True
+আমার ঋণের আবেদন বাতিল হয়েছে কি এখনই,loan_status,bn,G0308,True
+नमस्ते,greeting,hi,G0067,False
+लोन की पात्रता क्या है.,loan_eligibility,hi,G0084,True
+একটু বলুন আমার ইএমআই হিসাব করুন,emi_calculation,bn,G0106,True
+हाय जी.,greeting,hi,G0226,True
+ईएमआई की अंतिम तारीख बताइए जल्दी बताइए,payment_due,hi,G0038,True
+हर महीने कितनी किस्त चुकानी होगी,emi_calculation,hi,G0286,False
+একটু বলুন কিস্তির পেমেন্ট ইতিহাস দেখান,emi_status,bn,G0208,True
+tell me about unsecured loans.,personal_loan,en,G0175,True
+मुझे ऑटोमेटेड सपोर्ट नहीं चाहिए प्लीज,human_agent,hi,G0349,True
+please how much loan can i get against jewelry,gold_loan,en,G0258,True
+लोन documentsों की सूची बताइए,loan_documents,hi,G0039,True
+मुझे ऑटोमेटेड सपोर्ट नहीं चाहिए जी,human_agent,hi,G0349,True
+শুভ সকাল তাড়াতাড়ি বলুন,greeting,bn,G0117,True
+নমস্কার আপনারা কি পার্সোনাল লোন দেন,personal_loan,bn,G0062,True
+क्या पिछला भुगतान मिला जल्दी बताइए,emi_status,hi,G0053,True
+আমাকে বলুন ক্রিকেটের স্কোর কত,out_of_scope,bn,G0028,True
+দয়া করে হ্যালো,greeting,bn,G0171,True
+কোন কেওয়াইসি নথি জমা দেব?,loan_documents,bn,G0320,True
+ঋণের জন্য কী কী নথি দরকার,loan_documents,bn,G0151,False
+আমাকে বলুন একটি গান চালান,out_of_scope,bn,G0216,True
+is there a lower interest rate available?,interest_rate,en,G0276,True
+listen can i get cash against my ornaments,gold_loan,en,G0252,True
+আমার অ্যাকাউন্ট থেকে দুবার টাকা কাটা হয়েছে এখনই,complaint,bn,G0338,True
+confirm receipt of my installment,emi_status,en,G0291,False
+দয়া করে ব্যক্তিগত খরচের জন্য ঋণ চাই,personal_loan,bn,G0079,True
+do i need identity proof?,loan_documents,en,G0103,True
+लोन के लिए कौन से दस्तावेज चाहिए प्लीज,loan_documents,hi,G0073,True
+क्या लोन जल्दी बंद कर सकता हूं कृपया,loan_foreclosure,hi,G0152,True
+गोल्ड लोन के बारे में बताइए,gold_loan,hi,G0055,False
+কিস্তির পেমেন্ট স্ট্যাটাস দেখুন তাড়াতাড়ি বলুন,emi_status,bn,G0018,True
+जांचें मेरा भुगतान पूरा हुआ या नहीं.,emi_status,hi,G0295,True
+দয়া করে গয়নার বিপরীতে কত ঋণ পাব,gold_loan,bn,G0260,True
+actually calculate my monthly emi,emi_calculation,en,G0031,True
+একজন মানুষের সঙ্গে কথা বলতে চাই একটু বলবেন,human_agent,bn,G0173,True
+ঋণের জন্য কী কী নথি দরকার তাড়াতাড়ি বলুন,loan_documents,bn,G0151,True
+একটু বলুন আমার কিস্তির শেষ তারিখ কী,payment_due,bn,G0299,True
+जी किसी इंसान से बात कराइए,human_agent,hi,G0197,True
+i do not want automated support,human_agent,en,G0348,False
+क्या ऋण राशि जारी हो गई?,loan_status,hi,G0313,True
+excuse me i have a problem with my loan,complaint,en,G0176,True
+एक सवाल है प्रतिनिधि से संपर्क कराइए,human_agent,hi,G0095,True
+ঋণে কত সুদ দিতে হবে.,interest_rate,bn,G0219,True
+দয়া করে বার্ষিক interestের হার বলুন,interest_rate,bn,G0177,True
+নমস্কার আমার কোনো বকেয়া আছে কি,payment_due,bn,G0035,True
+एक सवाल है लोन दस्तावेजों की सूची बताइए,loan_documents,hi,G0039,True
+thanks for your help please help,goodbye,en,G0237,True
+can you help me how much interest do you charge,interest_rate,en,G0112,True
+transfer this call to your staff kindly,human_agent,en,G0345,True
+नमस्ते लोन की पात्रता क्या है,loan_eligibility,hi,G0084,True
+মাফ করবেন আমার ঋণের আবেদন বাতিল হয়েছে কি,loan_status,bn,G0308,True
+মাসিক পরিশোধের হিসাব দিন,emi_calculation,bn,G0192,False
+শুনুন সুদের হার কত,interest_rate,bn,G0134,True
+can you help me estimate monthly emi for two years,emi_calculation,en,G0282,True
+व्यक्तिगत ऋण के बारे में बताइए अगर संभव हो,personal_loan,hi,G0113,True
+হ্যালো কাস্টমার সাপোর্ট এখনই,greeting,bn,G0233,True
+मुझे मदद चाहिए सोने का हार गिरवी रखना है,gold_loan,hi,G0256,True
+जरा बताइए लोन के लिए न्यूनतम उम्र क्या है,loan_eligibility,hi,G0204,True
+बातचीत समाप्त करें,goodbye,hi,G0168,False
+ঋণের নথির তালিকা দিন প্লিজ,loan_documents,bn,G0205,True
+excuse me is pan card required for application,loan_documents,en,G0315,True
+सुनिए आपको प्रणाम,greeting,hi,G0229,True
+is income proof necessary if possible,loan_documents,en,G0090,True
+গয়নার বিনিময়ে টাকা চাই ধন্যবাদ,gold_loan,bn,G0254,True
+लोन फोरक्लोजर कैसे करें प्लीज,loan_foreclosure,hi,G0092,True
+मुझे गोल्ड लोन चाहिए अभी,gold_loan,hi,G0078,True
+listen how much interest do you charge,interest_rate,en,G0112,True
+मेरी किस्त की अंतिम तारीख क्या है.,payment_due,hi,G0298,True
+customer support what percentage of interest applies,interest_rate,en,G0136,True
+hi there,greeting,en,G0098,False
+लोन आवेदन ट्रैक करें प्लीज,loan_status,hi,G0049,True
+can you help me tell me about loans against gold,gold_loan,en,G0162,True
+কথোপকথন শেষ করুন এখনই,goodbye,bn,G0050,True
+मुझे चुटकुला सुनाओ अभी,out_of_scope,hi,G0124,True
+আমার আবেদন কি এখনও পর্যালোচনাধীন দয়া করে,loan_status,bn,G0311,True
+हेलो सपोर्ट एजेंट से बात करनी है,human_agent,hi,G0218,True
+excuse me do i have any overdue payments,payment_due,en,G0184,True
+ब्याज दर फिक्स है या फ्लोटिंग,interest_rate,hi,G0010,False
+নমস্কার ধন্যবাদ,greeting,bn,G0060,True
+कृपया मेरा भुगतान गलत दर्ज हुआ,complaint,hi,G0027,True
+मेरी ऋण पात्रता जांचिए कृपया,loan_eligibility,hi,G0268,True
+अलविदा.,goodbye,hi,G0012,True
+प्लीज अगला भुगतान कब करना है,payment_due,hi,G0037,True
+নমস্কার কম সুদের হার পাওয়া যাবে কি,interest_rate,bn,G0278,True
+सुनिए क्या लोन जल्दी बंद कर सकता हूं,loan_foreclosure,hi,G0152,True
+সিনেমার টিকিট বুক করুন?,out_of_scope,bn,G0075,True
+greetings to you!,greeting,en,G0228,True
+जी मेरे लोन में समस्या है,complaint,hi,G0149,True
+thanks for your help,goodbye,en,G0237,False
+ईएमआई की अंतिम तारीख बताइए,payment_due,hi,G0038,False
+আমার কত ইএমআই বকেয়া রয়েছে একটু বলবেন,payment_due,bn,G0302,True
+व्यक्तिगत ऋण के बारे में बताइए,personal_loan,hi,G0113,False
+দয়া করে আপনার দিন ভালো কাটুক,goodbye,bn,G0159,True
+check my installment payment status if possible,emi_status,en,G0165,True
+सुनिए मासिक किस्त कितनी होगी,emi_calculation,hi,G0144,True
+bye for now,goodbye,en,G0234,False
+मेरी बकाया किस्त कितनी है जल्दी बताइए,payment_due,hi,G0082,True
+দয়া করে একজন মানুষের সঙ্গে কথা বলতে চাই,human_agent,bn,G0173,True
+greetings to you?,greeting,en,G0228,True
+नमस्कार?,greeting,hi,G0000,True
+আমার অ্যাকাউন্ট থেকে দুবার টাকা কাটা হয়েছে?,complaint,bn,G0338,True
+একটা প্রশ্ন আছে আমার ঋণের যোগ্যতা যাচাই করুন,loan_eligibility,bn,G0269,True
+जी नमस्ते,greeting,hi,G0067,True
+excuse me transfer me to a representative,human_agent,en,G0006,True
+सुप्रभात कृपया,greeting,hi,G0120,True
+হ্যালো কাস্টমার সাপোর্ট দয়া করে,greeting,bn,G0233,True
+দয়া করে ঋণের জন্য কী কী নথি দরকার,loan_documents,bn,G0151,True
+tell me the annual loan rate?,interest_rate,en,G0130,True
+আমি পরিষেবায় সন্তুষ্ট নই,complaint,bn,G0223,False
+নমস্কার আমার ব্যক্তিগত ঋণ দরকার,personal_loan,bn,G0013,True
+किसी इंसान से बात कराइए,human_agent,hi,G0197,False
+i want to close my loan account permanently right now,loan_foreclosure,en,G0324,True
+जरा बताइए मेरी बकाया किस्त कितनी है,payment_due,hi,G0082,True
+50000 रुपये की किस्त की गणना करें कृपया,emi_calculation,hi,G0280,True
+प्लीज क्रिकेट का स्कोर क्या है,out_of_scope,hi,G0123,True
+ধন্যবাদ.,goodbye,bn,G0181,True
+ईएमआई payment का इतिहास दिखाइए,emi_status,hi,G0109,True
+मुझे किसी अधिकारी से बात करनी है,human_agent,hi,G0180,False
+আমাকে বলুন কত শতাংশ সুদ লাগবে,interest_rate,bn,G0213,True
+क्या आप पर्सनल loan देते हैं,personal_loan,hi,G0056,True
+please hey there,greeting,en,G0225,True
+please disconnect the call?,goodbye,en,G0240,True
+has the loan amount been disbursed as soon as possible,loan_status,en,G0312,True
+আমার শেষ পেমেন্ট পেয়েছেন কি,emi_status,bn,G0224,False
+আমার ঋণের যোগ্যতা যাচাই করুন একটু বলবেন,loan_eligibility,bn,G0269,True
+फिल्म की टिकट बुक करो कृपया,out_of_scope,hi,G0146,True
+আমার ইএমআই লেনদেন সফল হয়েছে কি একটু বলবেন,emi_status,bn,G0290,True
+हेलो मुझे शिकायत दर्ज करनी है,complaint,hi,G0133,True
+one question what is the interest rate,interest_rate,en,G0016,True
+আবেদনের জন্য প্যান কার্ড লাগবে কি তাড়াতাড়ি বলুন,loan_documents,bn,G0317,True
+प्लीज गोल्ड लोन के बारे में बताइए,gold_loan,hi,G0055,True
+one question has my application been rejected,loan_status,en,G0306,True
+আমার আবেদন কি এখনও পর্যালোচনাধীন যদি সম্ভব হয়,loan_status,bn,G0311,True
+i want to register a complaint,complaint,en,G0019,False
+एक सवाल है आज मौसम कैसा है,out_of_scope,hi,G0196,True
+आपका दिन शुभ हो जल्दी बताइए,goodbye,hi,G0157,True
+শুনুন আমার জন্য পিৎজা অর্ডার করুন,out_of_scope,bn,G0359,True
+hi there thanks,greeting,en,G0098,True
+চাকরি করলে ঋণ পাওয়া যাবে কি প্লিজ,loan_eligibility,bn,G0190,True
+is there a lower interest rate available.,interest_rate,en,G0276,True
+ब्याज दर फिक्स है या फ्लोटिंग?,interest_rate,hi,G0010,True
+একটু বলুন গয়না বন্ধক রাখতে চাই,gold_loan,bn,G0150,True
+i need to speak with a customer service officer.,human_agent,en,G0342,True
+thank you,goodbye,en,G0178,False
+has my emi been paid thanks,emi_status,en,G0105,True
+how does a gold loan work please help,gold_loan,en,G0128,True
+মাফ করবেন আমার বকেয়া কিস্তি কত,payment_due,bn,G0030,True
+দয়া করে আমার শেষ payment পেয়েছেন কি,emi_status,bn,G0224,True
+আমার পেমেন্ট ভুলভাবে নথিভুক্ত হয়েছে একটু বলবেন,complaint,bn,G0119,True
+end the conversation if possible,goodbye,en,G0167,True
+আমার পেমেন্ট ভুলভাবে নথিভুক্ত হয়েছে প্লিজ,complaint,bn,G0119,True
+একটু সাহায্য করুন ক্রিকেটের স্কোর কত,out_of_scope,bn,G0028,True
+একজন প্রতিনিধির সঙ্গে কথা বলতে চাই,human_agent,bn,G0074,False
+দয়া করে পার্সোনাল loan কীভাবে পাব,personal_loan,bn,G0093,True
+excuse me good evening,greeting,en,G0153,True
+i want a gold loan.,gold_loan,en,G0014,True
+जांचें मेरा भुगतान पूरा हुआ या नहीं,emi_status,hi,G0295,False
+একটু বলুন কাস্টমার কেয়ারে সংযোগ করুন,human_agent,bn,G0198,True
+হ্যালো আজকের আবহাওয়া কেমন,out_of_scope,bn,G0043,True
+play a song as soon as possible,out_of_scope,en,G0005,True
+can i get cash against my ornaments please,gold_loan,en,G0252,True
+নমস্কার একটু বলবেন,greeting,bn,G0060,True
+has my application been rejected,loan_status,en,G0306,False
+क्या आप पर्सनल लोन देते हैं,personal_loan,hi,G0056,False
+একটা প্রশ্ন আছে ঋণে কত সুদ দিতে হবে,interest_rate,bn,G0219,True
+माफ कीजिए वार्षिक ब्याज दर बताइए,interest_rate,hi,G0046,True
+could you help compute installments for 50000 rupees,emi_calculation,en,G0279,True
+শুনুন সিনেমার টিকিট বুক করুন,out_of_scope,bn,G0075,True
+hello am i eligible for a loan,loan_eligibility,en,G0015,True
+hello what percentage of interest applies,interest_rate,en,G0136,True
+শুভ সকাল!,greeting,bn,G0117,True
+could you help what are the eligibility criteria,loan_eligibility,en,G0100,True
+গয়নার বিপরীতে কত ঋণ পাব একটু বলবেন,gold_loan,bn,G0260,True
+এক লক্ষ টাকার ইএমআই কত,emi_calculation,bn,G0211,False
+নমস্কার আমার ঋণের স্ট্যাটাস দেখুন,loan_status,bn,G0206,True
+please i want to speak to customer support,human_agent,en,G0085,True
+আমার ঋণের স্ট্যাটাস দেখুন?,loan_status,bn,G0206,True
+आप कैसे हैं,greeting,hi,G0163,False
+नमस्ते ऋण के लिए कौन से कागज लगेंगे,loan_documents,hi,G0044,True
+কথোপকথন শেষ করুন ধন্যবাদ,goodbye,bn,G0050,True
+আমাকে বলুন আমার জন্য পিৎজা অর্ডার করুন,out_of_scope,bn,G0359,True
+thank you right now,goodbye,en,G0178,True
+how can i apply for a personal loan?,personal_loan,en,G0032,True
+क्रिकेट का स्कोर क्या है अभी,out_of_scope,hi,G0123,True
+जी सोने के बदले ऋण चाहिए,gold_loan,hi,G0145,True
+गहनों पर कितना लोन मिलेगा अगर संभव हो,gold_loan,hi,G0259,True
+एक सवाल है लोन आवेदन ट्रैक करें,loan_status,hi,G0049,True
+ক্রিকেটের স্কোর কত এখনই,out_of_scope,bn,G0028,True
+আমি অভিযোগ জানাতে চাই প্লিজ,complaint,bn,G0009,True
+मुझे मदद चाहिए मेरे लोन में समस्या है,complaint,hi,G0149,True
+कृपया कौन से केवाईसी documents जमा करूं,loan_documents,hi,G0319,True
+please is pan card required for application,loan_documents,en,G0315,True
+सुनिए क्या आप पर्सनल लोन देते हैं,personal_loan,hi,G0056,True
+একজন মানুষের সঙ্গে কথা বলতে চাই দয়া করে,human_agent,bn,G0173,True
+transfer this call to your staff as soon as possible,human_agent,en,G0345,True
+मासिक किस्त कितनी होगी,emi_calculation,hi,G0144,False
+মাসিক কিস্তি কত হবে যদি সম্ভব হয়,emi_calculation,bn,G0007,True
+hello is there a lower interest rate available,interest_rate,en,G0276,True
+let me talk to a real person as soon as possible,human_agent,en,G0058,True
+goodbye right now,goodbye,en,G0036,True
+hello what is the yearly interest charged,interest_rate,en,G0273,True
+সাহায্যের জন্য ধন্যবাদ,goodbye,bn,G0239,False
+দয়া করে দুই বছরের মাসিক emi হিসাব করুন,emi_calculation,bn,G0284,True
+আমার মাসিক কিস্তি সফল হয়েছে কি,emi_status,bn,G0029,False
+আমাকে বলুন সোনার হার বন্ধক রাখতে চাই,gold_loan,bn,G0257,True
+বেকার ব্যক্তি কি ঋণ পাওয়ার যোগ্য?,loan_eligibility,bn,G0266,True
+50000 रुपये की किस्त की गणना करें जी,emi_calculation,hi,G0280,True
+বার্ষিক interestের হার বলুন,interest_rate,bn,G0177,True
+ব্যক্তিগত ঋণ সম্পর্কে বলুন.,personal_loan,bn,G0121,True
+नमस्ते मेरे लिए पिज्जा ऑर्डर करो,out_of_scope,hi,G0358,True
+when should i pay my next installment kindly,payment_due,en,G0102,True
+can i borrow money against gold thanks,gold_loan,en,G0076,True
+বেকার ব্যক্তি কি ঋণ পাওয়ার যোগ্য তাড়াতাড়ি বলুন,loan_eligibility,bn,G0266,True
+কত শতাংশ সুদ লাগবে ধন্যবাদ,interest_rate,bn,G0213,True
+হ্যালো সোনার বিপরীতে ঋণ সম্পর্কে বলুন,gold_loan,bn,G0137,True
+প্রতি মাসে কত কিস্তি দিতে হবে,emi_calculation,bn,G0287,False
+ঋণের জন্য কী কী documents দরকার,loan_documents,bn,G0151,True
+loan का ब्याज प्रतिशत बताएं,interest_rate,hi,G0271,True
+আমাকে বলুন আমার থেকে ভুল চার্জ নেওয়া হয়েছে,complaint,bn,G0008,True
+বাকি টাকা মিটিয়ে দিতে চাই যদি সম্ভব হয়,loan_foreclosure,bn,G0143,True
+একটা প্রশ্ন আছে বাৎসরিক সুদ কত লাগে,interest_rate,bn,G0275,True
+हेलो मुझे निजी खर्च के लिए लोन चाहिए,personal_loan,hi,G0141,True
+i want to mortgage my gold necklace as soon as possible,gold_loan,en,G0255,True
+আগাম ঋণ নিষ্পত্তির পদ্ধতি বলুন তাড়াতাড়ি বলুন,loan_foreclosure,bn,G0332,True
+have a nice day as soon as possible,goodbye,en,G0033,True
+how much overdue emi do i owe kindly,payment_due,en,G0300,True
+what is today's weather,out_of_scope,en,G0132,False
+सुनिए किसी इंसान से बात कराइए,human_agent,hi,G0197,True
+मेरी बकाया किस्त कितनी है,payment_due,hi,G0082,False
+আমি কি ঋণ আগেই বন্ধ করতে পারি,loan_foreclosure,bn,G0195,False
+transfer me to a representative please help,human_agent,en,G0006,True
+can you help me can i apply for emergency personal finance,personal_loan,en,G0246,True
+हेलो ईएमआई कैलकुलेटर दिखाइए,emi_calculation,hi,G0051,True
+जी लोन फोरक्लोजर कैसे करें,loan_foreclosure,hi,G0092,True
+হ্যালো কাস্টমার সাপোর্ট তাড়াতাড়ি বলুন,greeting,bn,G0233,True
+show my upcoming repayment date.,payment_due,en,G0303,True
+could you help calculate my monthly emi,emi_calculation,en,G0031,True
+শুনুন আমার ঋণে সমস্যা হয়েছে,complaint,bn,G0017,True
+হ্যালো জরুরি ব্যক্তিগত ঋণ নিতে চাই,personal_loan,bn,G0248,True
+प्लीज मेरे लोन का स्टेटस बताइए,loan_status,hi,G0081,True
+माफ कीजिए क्या मेरी ईएमआई ट्रांजैक्शन सफल हुई,emi_status,hi,G0289,True
+आपातकालीन व्यक्तिगत ऋण चाहिए?,personal_loan,hi,G0247,True
+দয়া করে বেকার ব্যক্তি কি ঋণ পাওয়ার যোগ্য,loan_eligibility,bn,G0266,True
+actually compute installments for 50000 rupees,emi_calculation,en,G0279,True
+বিলিংয়ের ভুলের অভিযোগ করতে চাই যদি সম্ভব হয়,complaint,bn,G0335,True
+আমার আবেদন কি অপেক্ষায় আছে প্লিজ,loan_status,bn,G0179,True
+धन्यवाद कृपया,goodbye,hi,G0034,True
+मुझे मदद चाहिए ग्राहक सेवा अधिकारी से बात करनी है,human_agent,hi,G0343,True
+আমি কি loanের জন্য যোগ্য,loan_eligibility,bn,G0047,True
+আমার গোল্ড লোন দরকার প্লিজ,gold_loan,bn,G0139,True
+फुटबॉल मैच किसने जीता,out_of_scope,hi,G0355,False
+connect me to a human agent,human_agent,en,G0086,False
+एक सवाल है इलाज के लिए पर्सनल लोन चाहिए,personal_loan,hi,G0250,True
+bye for now.,goodbye,en,G0234,True
+বাৎসরিক সুদ কত লাগে,interest_rate,bn,G0275,False
+কলটি শেষ করুন ধন্যবাদ,goodbye,bn,G0242,True
+मेरी बकाया किस्त कितनी है अभी,payment_due,hi,G0082,True
+পরিচয়পত্র কি প্রয়োজন দয়া করে,loan_documents,bn,G0138,True
+माफ कीजिए ब्याज दर फिक्स है या फ्लोटिंग,interest_rate,hi,G0010,True
+quick question check whether i qualify for borrowing,loan_eligibility,en,G0267,True
+please what is the deadline for my installment,payment_due,en,G0297,True
+বাকি টাকা মিটিয়ে দিতে চাই তাড়াতাড়ি বলুন,loan_foreclosure,bn,G0143,True
+मुझे मदद चाहिए मेरे लिए पिज्जा ऑर्डर करो,out_of_scope,hi,G0358,True
+please do you provide personal loans,personal_loan,en,G0063,True
+लोन दस्तावेजों की सूची बताइए,loan_documents,hi,G0039,False
+tell me about unsecured loans,personal_loan,en,G0175,False
+hello,greeting,en,G0097,False
+क्या लोन जल्दी बंद कर सकता हूं,loan_foreclosure,hi,G0152,False
+ইএমআই ক্যালকুলেটর দেখান.,emi_calculation,bn,G0169,True
+customer support do i have any overdue payments,payment_due,en,G0184,True
+has my loan been approved,loan_status,en,G0215,False
+transfer this call to your staff,human_agent,en,G0345,False
+when will my loan be sanctioned as soon as possible,loan_status,en,G0140,True
+हेलो ब्याज दर कितनी है,interest_rate,hi,G0072,True
+hey there kindly,greeting,en,G0225,True
+has my application been rejected please,loan_status,en,G0306,True
+i want a personal loan for medical expenses right now,personal_loan,en,G0249,True
+आप कैसे हैं प्लीज,greeting,hi,G0163,True
+फिल्म की टिकट बुक करो धन्यवाद,out_of_scope,hi,G0146,True
+শুনুন গ্রাহক পরিষেবা কর্মকর্তার সঙ্গে কথা বলতে চাই,human_agent,bn,G0344,True
+what is today's weather.,out_of_scope,en,G0132,True
+ইএমআই ক্যালকুলেটর দেখান,emi_calculation,bn,G0169,False
+i want to register a complaint.,complaint,en,G0019,True
+আপনারা কি পার্সোনাল লোন দেন যদি সম্ভব হয়,personal_loan,bn,G0062,True
+can i borrow money against gold kindly,gold_loan,en,G0076,True
+what percentage of interest applies if possible,interest_rate,en,G0136,True
+which papers are needed for a loan,loan_documents,en,G0070,False
+मेरी ईएमआई की गणना करें,emi_calculation,hi,G0161,False
+customer support book a movie ticket,out_of_scope,en,G0041,True
+मेरे लोन में समस्या है,complaint,hi,G0149,False
+what credit score is needed to qualify?,loan_eligibility,en,G0261,True
+actually what income is required to qualify,loan_eligibility,en,G0160,True
+আমার কোনো বকেয়া আছে কি তাড়াতাড়ি বলুন,payment_due,bn,G0035,True
+जरा बताइए लोन फोरक्लोजर कैसे करें,loan_foreclosure,hi,G0092,True
+एक सवाल है क्या गहने गिरवी रख सकते हैं,gold_loan,hi,G0200,True
+আপনার দিন ভালো কাটুক যদি সম্ভব হয়,goodbye,bn,G0159,True
+जरा बताइए फिल्म की टिकट बुक करो,out_of_scope,hi,G0146,True
+আমার আবেদন কি এখনও পর্যালোচনাধীন ধন্যবাদ,loan_status,bn,G0311,True
+ईएमआई भुगतान का इतिहास दिखाइए,emi_status,hi,G0109,False
+ब्याज दर कितनी है,interest_rate,hi,G0072,False
+দয়া করে ঋণের আবেদন ট্র্যাক করুন,loan_status,bn,G0111,True
+জরুরি ব্যক্তিগত ঋণ নিতে চাই তাড়াতাড়ি বলুন,personal_loan,bn,G0248,True
+সোনার বিপরীতে ঋণ সম্পর্কে বলুন,gold_loan,bn,G0137,False
+हेलो ऋण के लिए कौन से कागज लगेंगे,loan_documents,hi,G0044,True
+when should i pay my next emi,payment_due,en,G0102,True
+आपको प्रणाम धन्यवाद,greeting,hi,G0229,True
+excuse me i need a personal loan,personal_loan,en,G0011,True
+দয়া করে কলটি শেষ করুন,goodbye,bn,G0242,True
+क्या मेरा loan आवेदन अस्वीकार हुआ,loan_status,hi,G0307,True
+मासिक भुगतान का अनुमान बताइए?,emi_calculation,hi,G0166,True
+माफ कीजिए पूरा लोन चुकाना चाहता हूं,loan_foreclosure,hi,G0115,True
+quick question can an unemployed person qualify,loan_eligibility,en,G0264,True
+মাফ করবেন পরবর্তী পেমেন্ট কবে করতে হবে,payment_due,bn,G0057,True
+সিনেমার টিকিট বুক করুন,out_of_scope,bn,G0075,False
+আবার দেখা হবে ধন্যবাদ,goodbye,bn,G0003,True
+ব্যক্তিগত ঋণ সম্পর্কে বলুন যদি সম্ভব হয়,personal_loan,bn,G0121,True
+একটু সাহায্য করুন আমার কোনো বকেয়া আছে কি,payment_due,bn,G0035,True
+হ্যালো সোনার হার বন্ধক রাখতে চাই,gold_loan,bn,G0257,True
+একটু সাহায্য করুন একটি কৌতুক বলুন,out_of_scope,bn,G0187,True
+can you help me track my loan application,loan_status,en,G0127,True
+मेरे खाते से दो बार पैसे काटे गए जल्दी बताइए,complaint,hi,G0337,True
+ঋণ ফোরক্লোজার কীভাবে করব যদি সম্ভব হয়,loan_foreclosure,bn,G0129,True
+মাফ করবেন ইএমআই দেওয়ার শেষ তারিখ বলুন,payment_due,bn,G0210,True
+একটু বলুন চাকরি করলে ঋণ পাওয়া যাবে কি,loan_eligibility,bn,G0190,True
+मुझे पर्सनल लोन चाहिए,personal_loan,hi,G0217,False
+goodbye as soon as possible,goodbye,en,G0036,True
+क्या मेरा आवेदन लंबित है धन्यवाद,loan_status,hi,G0199,True
+এক লক্ষ টাকার ইএমআই কত?,emi_calculation,bn,G0211,True
+can you help me is there a lower interest rate available,interest_rate,en,G0276,True
+আবার দেখা হবে একটু বলবেন,goodbye,bn,G0003,True
+सुनिए फुटबॉल मैच किसने जीता,out_of_scope,hi,G0355,True
+দয়া করে প্রতি মাসে কত কিস্তি দিতে হবে,emi_calculation,bn,G0287,True
+मेरी emi की गणना करें,emi_calculation,hi,G0161,True
+দয়া করে নমস্কার,greeting,bn,G0060,True
+मेरी किस्त का स्टेटस बताइए,emi_status,hi,G0024,False
+मेरे खाते से दो बार पैसे काटे गए धन्यवाद,complaint,hi,G0337,True
+how much will my installment be,emi_calculation,en,G0087,False
+good evening if possible,greeting,en,G0153,True
+one question check whether i qualify for borrowing,loan_eligibility,en,G0267,True
+customer support is my loan application pending,loan_status,en,G0048,True
+শুনুন আমার ঋণের আবেদন বাতিল হয়েছে কি,loan_status,bn,G0308,True
+has the loan amount been disbursed,loan_status,en,G0312,False
+i need an unsecured cash loan?,personal_loan,en,G0243,True
+लोन पर कितना ब्याज लगेगा,interest_rate,hi,G0065,False
+আমার আবেদন কি অপেক্ষায় আছে দয়া করে,loan_status,bn,G0179,True
+मेरे लोन का स्टेटस बताइए कृपया,loan_status,hi,G0081,True
+हेलो,greeting,hi,G0170,False
+can you help me tell me the early settlement procedure,loan_foreclosure,en,G0330,True
+একটু বলুন কথোপকথন শেষ করুন,goodbye,bn,G0050,True
+আমি অভিযোগ জানাতে চাই,complaint,bn,G0009,False
+have a nice day if possible,goodbye,en,G0033,True
+कृपया प्रीपेमेंट शुल्क कितना है,loan_foreclosure,hi,G0201,True
+one question what documents are required,loan_documents,en,G0071,True
+do you provide personal loans please,personal_loan,en,G0063,True
+দয়া করে আমি কি ঋণ আগেই বন্ধ করতে পারি,loan_foreclosure,bn,G0195,True
+tell me a joke,out_of_scope,en,G0202,False
+hello is the interest fixed or floating,interest_rate,en,G0182,True
+hello how can i apply for a personal loan,personal_loan,en,G0032,True
+नमस्ते समयपूर्व ऋण निपटान की प्रक्रिया बताएं,loan_foreclosure,hi,G0331,True
+একটু সাহায্য করুন আমার বকেয়া কিস্তি কত,payment_due,bn,G0030,True
+excuse me bye for now,goodbye,en,G0234,True
+goodbye please help,goodbye,en,G0036,True
+do you require bank statements,loan_documents,en,G0321,False
+আমার মাসিক কিস্তি সফল হয়েছে কি এখনই,emi_status,bn,G0029,True
+শুনুন আবার দেখা হবে,goodbye,bn,G0003,True
+what is the minimum age for a loan if possible,loan_eligibility,en,G0147,True
+लोन के लिए कितना क्रेडिट स्कोर चाहिए?,loan_eligibility,hi,G0262,True
+धन्यवाद प्लीज,goodbye,hi,G0034,True
+can you help me which papers are needed for a loan,loan_documents,en,G0070,True
+क्या मेरा लोन मंजूर हुआ?,loan_status,hi,G0096,True
+transfer this call to your staff.,human_agent,en,G0345,True
+कौन से केवाईसी दस्तावेज जमा करूं,loan_documents,hi,G0319,False
+am i eligible for a loan,loan_eligibility,en,G0015,False
+am i eligible for a loan kindly,loan_eligibility,en,G0015,True
+क्या बेरोजगार व्यक्ति लोन ले सकता है अभी,loan_eligibility,hi,G0265,True
+one question how much overdue emi do i owe,payment_due,en,G0300,True
+আমার ঋণ অ্যাকাউন্ট পুরোপুরি বন্ধ করতে চাই এখনই,loan_foreclosure,bn,G0326,True
+দয়া করে আমার ঋণের আবেদন বাতিল হয়েছে কি,loan_status,bn,G0308,True
+ঋণের জন্য ন্যূনতম বয়স কত,loan_eligibility,bn,G0194,False
+i need an unsecured cash loan right now,personal_loan,en,G0243,True
+मुझे निजी खर्च के लिए लोन चाहिए प्लीज,personal_loan,hi,G0141,True
+क्या लोन जल्दी बंद कर सकता हूं जी,loan_foreclosure,hi,G0152,True
+সুদের হার কত,interest_rate,bn,G0134,False
+হাই!,greeting,bn,G0227,True
+tell me the early settlement procedure please help,loan_foreclosure,en,G0330,True
+একটি কৌতুক বলুন.,out_of_scope,bn,G0187,True
+quick question is my application still under review,loan_status,en,G0309,True
+वार्षिक ब्याज दर बताइए जी,interest_rate,hi,G0046,True
+একটু বলুন সুদের হার কত,interest_rate,bn,G0134,True
+i want a gold loan right now,gold_loan,en,G0014,True
+আমার ঋণের status দেখুন,loan_status,bn,G0206,True
+क्या ऋण राशि जारी हो गई,loan_status,hi,G0313,False
+मेरे लिए पिज्जा ऑर्डर करो प्लीज,out_of_scope,hi,G0358,True
+could you help i want to report a billing error,complaint,en,G0333,True
+सपोर्ट एजेंट से बात करनी है.,human_agent,hi,G0218,True
+गहनों के बदले पैसे चाहिए कृपया,gold_loan,hi,G0253,True
+हाय जी कृपया,greeting,hi,G0226,True
+लोन के लिए कितनी आय चाहिए?,loan_eligibility,hi,G0183,True
+order a pizza for me if possible,out_of_scope,en,G0357,True
+मुझे मदद चाहिए यह कॉल कर्मचारी को ट्रांसफर करें,human_agent,hi,G0346,True
+estimate monthly emi for two years,emi_calculation,en,G0282,False
+was my monthly installment successful if possible,emi_status,en,G0148,True
+हेलो!,greeting,hi,G0170,True
+quick question check whether my payment has cleared,emi_status,en,G0294,True
+can i apply for emergency personal finance please,personal_loan,en,G0246,True
+सपोर्ट एजेंट से बात करनी है अगर संभव हो,human_agent,hi,G0218,True
+कृपया क्या मैं loan के लिए पात्र हूं,loan_eligibility,hi,G0185,True
+let me talk to a real person.,human_agent,en,G0058,True
+can you help me how do i foreclose my loan,loan_foreclosure,en,G0207,True
+actually recommend a restaurant,out_of_scope,en,G0351,True
+নমস্কার জরুরি ব্যক্তিগত ঋণ নিতে চাই,personal_loan,bn,G0248,True
+good morning,greeting,en,G0203,False
+मेरे लोन का स्टेटस बताइए,loan_status,hi,G0081,False
+can i pledge my jewellery,gold_loan,en,G0116,False
+হাই.,greeting,bn,G0227,True
+recommend a restaurant.,out_of_scope,en,G0351,True
+show me the emi calculator,emi_calculation,en,G0020,False
+कृपया मेरी कितनी ईएमआई बकाया है,payment_due,hi,G0301,True
+क्या मेरा आवेदन अभी जांच में है?,loan_status,hi,G0310,True
+actually did you receive my last payment,emi_status,en,G0222,True
+क्या मेरी ईएमआई जमा हो गई धन्यवाद,emi_status,hi,G0089,True
+ঋণের আবেদন ট্র্যাক করুন একটু বলবেন,loan_status,bn,G0111,True
+has my emi been paid please help,emi_status,en,G0105,True
+মেয়াদের আগে পুরো loan শোধ করতে পারি কি,loan_foreclosure,bn,G0329,True
+कृपया interest दर कितनी है,interest_rate,hi,G0072,True
+हेलो लोन के लिए कितना क्रेडिट स्कोर चाहिए,loan_eligibility,hi,G0262,True
+do i have any overdue payments if possible,payment_due,en,G0184,True
+कितने प्रतिशत ब्याज देना होगा,interest_rate,hi,G0061,False
+ঋণের যোগ্যতার শর্ত কী একটু বলবেন,loan_eligibility,bn,G0068,True
+hello my account was charged twice,complaint,en,G0336,True
+अगली किस्त कब देनी है जल्दी बताइए,payment_due,hi,G0164,True
+कृपया सालाना interest कितना लगता है,interest_rate,hi,G0274,True
+শুনুন সোনার বিপরীতে ঋণ সম্পর্কে বলুন,gold_loan,bn,G0137,True
+was my emi transaction successful right now,emi_status,en,G0288,True
+হাই দয়া করে,greeting,bn,G0227,True
+আপনি কেমন আছেন ধন্যবাদ,greeting,bn,G0077,True
+হ্যালো বার্ষিক সুদের হার বলুন,interest_rate,bn,G0177,True
+हेलो धन्यवाद,greeting,hi,G0170,True
+দয়া করে আমার emi লেনদেন সফল হয়েছে কি,emi_status,bn,G0290,True
+प्रतिनिधि से संपर्क कराइए अभी,human_agent,hi,G0095,True
+can you help me what documents are required,loan_documents,en,G0071,True
+গয়নার বিনিময়ে টাকা চাই,gold_loan,bn,G0254,False
+hello customer support please help,greeting,en,G0231,True
+i need to speak with a customer service officer right now,human_agent,en,G0342,True
+একটু সাহায্য করুন আগামী পরিশোধের তারিখ দেখান,payment_due,bn,G0305,True
+calculate my monthly emi,emi_calculation,en,G0031,False
+মাসিক পরিশোধের হিসাব দিন এখনই,emi_calculation,bn,G0192,True
+i want to close my loan account permanently please help,loan_foreclosure,en,G0324,True
+आपका दिन शुभ हो,goodbye,hi,G0157,False
+পুরো ঋণ পরিশোধ করতে চাই,loan_foreclosure,bn,G0045,False
+tell me the borrowing interest percentage thanks,interest_rate,en,G0270,True
+ग्राहक सेवा अधिकारी से बात करनी है अगर संभव हो,human_agent,hi,G0343,True
+can i settle the remaining balance thanks,loan_foreclosure,en,G0125,True
+আমার কিস্তির শেষ তারিখ কী,payment_due,bn,G0299,False
+আমার ঋণে সমস্যা হয়েছে যদি সম্ভব হয়,complaint,bn,G0017,True
+শুনুন আপনি কেমন আছেন,greeting,bn,G0077,True
+माफ कीजिए लोन के लिए न्यूनतम उम्र क्या है,loan_eligibility,hi,G0204,True
+একটু বলুন আমি কি ঋণের জন্য যোগ্য,loan_eligibility,bn,G0047,True
+নমস্কার চিকিৎসার জন্য পার্সোনাল লোন চাই,personal_loan,bn,G0251,True
+ঋণের জন্য কত ক্রেডিট স্কোর দরকার.,loan_eligibility,bn,G0263,True
+can you help me when should i pay my next installment,payment_due,en,G0102,True
+customer support calculate my monthly emi,emi_calculation,en,G0031,True
+मेरी बकाया किस्त कितनी है कृपया,payment_due,hi,G0082,True
+আবার দেখা হবে,goodbye,bn,G0003,False
+do you require bank statements thanks,loan_documents,en,G0321,True
+आपातकालीन व्यक्तिगत loan चाहिए,personal_loan,hi,G0247,True
+क्या मेरा कोई भुगतान बाकी है कृपया,payment_due,hi,G0069,True
+সাহায্যের জন্য ধন্যবাদ যদি সম্ভব হয়,goodbye,bn,G0239,True
+আমি কি ঋণ আগেই বন্ধ করতে পারি ধন্যবাদ,loan_foreclosure,bn,G0195,True
+what documents are required right now,loan_documents,en,G0071,True
+hello book a movie ticket,out_of_scope,en,G0041,True
+क्या गहने गिरवी रख सकते हैं धन्यवाद,gold_loan,hi,G0200,True
+প্রতি মাসে কত কিস্তি দিতে হবে এখনই,emi_calculation,bn,G0287,True
+ফুটবল ম্যাচে কে জিতেছে,out_of_scope,bn,G0356,False
+transfer me to a representative if possible,human_agent,en,G0006,True
+could you help show my upcoming repayment date,payment_due,en,G0303,True
+শুনুন সুদের হার স্থির না পরিবর্তনশীল,interest_rate,bn,G0066,True
+গোল্ড লোন কীভাবে কাজ করে?,gold_loan,bn,G0080,True
+कॉल बंद कर दीजिए अगर संभव हो,goodbye,hi,G0241,True
+বিলিংয়ের ভুলের অভিযোগ করতে চাই একটু বলবেন,complaint,bn,G0335,True
+সোনা বন্ধক রেখে ঋণ পাব কি একটু বলবেন,gold_loan,bn,G0088,True
+कितने प्रतिशत ब्याज देना होगा जल्दी बताइए,interest_rate,hi,G0061,True
+i need to speak with a customer service officer,human_agent,en,G0342,False
+ব্যাংক স্টেটমেন্ট কি প্রয়োজন ধন্যবাদ,loan_documents,bn,G0323,True
+একটা প্রশ্ন আছে আগাম ঋণ নিষ্পত্তির পদ্ধতি বলুন,loan_foreclosure,bn,G0332,True
+হ্যালো দয়া করে,greeting,bn,G0171,True
+আমার আবেদন কি অপেক্ষায় আছে একটু বলবেন,loan_status,bn,G0179,True
+एक सवाल है मेरे खाते से दो बार पैसे काटे गए,complaint,hi,G0337,True
+নমস্কার পার্সোনাল লোন কীভাবে পাব,personal_loan,bn,G0093,True
+लोन की पात्रता क्या है प्लीज,loan_eligibility,hi,G0084,True
+আমার কিস্তি পাওয়ার বিষয়টি নিশ্চিত করুন এখনই,emi_status,bn,G0293,True
+কোন কেওয়াইসি নথি জমা দেব প্লিজ,loan_documents,bn,G0320,True
+নমস্কার গোল্ড লোন কীভাবে কাজ করে,gold_loan,bn,G0080,True
+do you provide personal loans kindly,personal_loan,en,G0063,True
+मुझे मदद चाहिए समय से पहले पूरा ऋण चुका सकता हूं,loan_foreclosure,hi,G0328,True
+দয়া করে loanের সুদের শতাংশ বলুন,interest_rate,bn,G0272,True
+what is the yearly interest charged as soon as possible,interest_rate,en,G0273,True
+please tell me the loan document checklist,loan_documents,en,G0122,True
+सुप्रभात?,greeting,hi,G0120,True
