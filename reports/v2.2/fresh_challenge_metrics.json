@@ -1,0 +1,63 @@
+[
+    {
+        "model": "V1.0",
+        "accuracy": 0.5111111111111111,
+        "precision_macro": 0.5440313390313389,
+        "recall_macro": 0.5111111111111111,
+        "macro_f1": 0.4896214019898231,
+        "accuracy_en": 0.36666666666666664,
+        "accuracy_hi": 0.5666666666666667,
+        "accuracy_bn": 0.6
+    },
+    {
+        "model": "V2.0 Raw",
+        "accuracy": 0.5777777777777777,
+        "precision_macro": 0.5789610389610389,
+        "recall_macro": 0.5777777777777777,
+        "macro_f1": 0.5413132401367695,
+        "accuracy_en": 0.36666666666666664,
+        "accuracy_hi": 0.7,
+        "accuracy_bn": 0.6666666666666666
+    },
+    {
+        "model": "V2.0 Calibrated",
+        "accuracy": 0.4888888888888889,
+        "precision_macro": 0.5307503607503608,
+        "recall_macro": 0.4888888888888889,
+        "macro_f1": 0.4821671248141837,
+        "accuracy_en": 0.3333333333333333,
+        "accuracy_hi": 0.6666666666666666,
+        "accuracy_bn": 0.4666666666666667
+    },
+    {
+        "model": "V2.1",
+        "accuracy": 0.5777777777777777,
+        "precision_macro": 0.5789610389610389,
+        "recall_macro": 0.5777777777777777,
+        "macro_f1": 0.5413132401367695,
+        "accuracy_en": 0.36666666666666664,
+        "accuracy_hi": 0.7,
+        "accuracy_bn": 0.6666666666666666,
+        "coverage": 0.6555555555555556,
+        "accepted_accuracy": 0.6949152542372882,
+        "fallback_count": 31,
+        "correct_and_accepted_rate": 0.45555555555555555,
+        "accepted_out_of_scope_misroutes": 1
+    },
+    {
+        "model": "V2.2",
+        "accuracy": 0.7555555555555555,
+        "precision_macro": 0.770093795093795,
+        "recall_macro": 0.7555555555555554,
+        "macro_f1": 0.7255847420553303,
+        "accuracy_en": 0.6666666666666666,
+        "accuracy_hi": 0.8,
+        "accuracy_bn": 0.8,
+        "coverage": 0.6777777777777778,
+        "accepted_accuracy": 0.9180327868852459,
+        "fallback_count": 29,
+        "correct_and_accepted_rate": 0.6222222222222222,
+        "accepted_out_of_scope_misroutes": 0,
+        "out_of_scope_f1": 0.2857142857142857
+    }
+]
