@@ -1,0 +1,174 @@
+﻿{
+    "project": "FinVoice AI",
+    "application_version": "1.1.0",
+    "intent_model_version": "2.2",
+    "deployment": "synthetic_demo_prototype",
+    "languages": [
+        "English",
+        "Hindi",
+        "Bengali"
+    ],
+    "machine_learning": {
+        "base_dataset_samples": 900,
+        "development_samples": 810,
+        "independent_challenge_samples": 90,
+        "intent_classes": 15,
+        "independent_accuracy_percentage": 75.56,
+        "independent_macro_f1_percentage": 72.56,
+        "accepted_accuracy_percentage": 91.8,
+        "prediction_coverage_percentage": 67.78
+    },
+    "regression": {
+        "total_suites": 7,
+        "approved_suites": 7,
+        "total_test_executions": 1206,
+        "passed": 1206,
+        "failed": 0,
+        "skipped": 0,
+        "success_rate": 100.0,
+        "execution_time_seconds": 292.199127,
+        "live_evaluation_enabled": true,
+        "evidence_source": "User-provided post-upgrade final_unified_regression_report.json output"
+    },
+    "database_validation": {
+        "original_database_unchanged": true,
+        "isolated_database_unchanged": true
+    },
+    "approval": {
+        "prototype_approved": true,
+        "production_approved": false,
+        "real_financial_transactions_enabled": false
+    },
+    "suites": [
+        {
+            "suite": "legacy_backend_regression",
+            "total": 949,
+            "passed": 949,
+            "failed": 0,
+            "skipped": 0,
+            "approved": true,
+            "execution_time_seconds": 79.528493
+        },
+        {
+            "suite": "application_unit_tests",
+            "total": 103,
+            "passed": 103,
+            "failed": 0,
+            "skipped": 0,
+            "approved": true,
+            "execution_time_seconds": 6.330157
+        },
+        {
+            "suite": "multilingual_conversation_management",
+            "total": 6,
+            "passed": 6,
+            "failed": 0,
+            "skipped": 0,
+            "approved": true,
+            "execution_time_seconds": 7.054998
+        },
+        {
+            "suite": "interactive_assistant",
+            "total": 12,
+            "passed": 12,
+            "failed": 0,
+            "skipped": 0,
+            "approved": true,
+            "execution_time_seconds": 7.427255
+        },
+        {
+            "suite": "muted_performance_optimization",
+            "total": 12,
+            "passed": 12,
+            "failed": 0,
+            "skipped": 0,
+            "approved": true,
+            "execution_time_seconds": 13.710792
+        },
+        {
+            "suite": "end_to_end_evaluation",
+            "total": 106,
+            "passed": 106,
+            "failed": 0,
+            "skipped": 0,
+            "approved": true,
+            "execution_time_seconds": 46.296039
+        },
+        {
+            "suite": "live_performance_optimization",
+            "total": 18,
+            "passed": 18,
+            "failed": 0,
+            "skipped": 0,
+            "approved": true,
+            "execution_time_seconds": 131.1348
+        }
+    ],
+    "release_version": "v1.1.0",
+    "evaluation_date": "2026-12-10",
+    "neural_tts": {
+        "engine": "edge-neural",
+        "edge_tts_package_version": "7.4.2",
+        "speech_policy": "approved_public_neural_only",
+        "private_text_only": true,
+        "offline_speech_enabled": false,
+        "fallback_mode": "text_only",
+        "public_audio_cache_enabled": true,
+        "voices": {
+            "en": "en-IN-NeerjaNeural",
+            "hi": "hi-IN-SwaraNeural",
+            "bn": "bn-IN-TanishaaNeural"
+        },
+        "evaluation": {
+            "full_pytest": {
+                "total": 440,
+                "passed": 440,
+                "failed": 0,
+                "execution_time_seconds": 5.73
+            },
+            "environment": {
+                "total": 3,
+                "passed": 3,
+                "failed": 0
+            },
+            "service": {
+                "total": 18,
+                "passed": 18,
+                "failed": 0,
+                "execution_time_seconds": 31.024518
+            },
+            "integrated": {
+                "total": 100,
+                "passed": 100,
+                "failed": 0,
+                "automated_checks": 82,
+                "live_and_policy_checks": 18,
+                "wall_clock_seconds_including_manual_confirmation": 357.8914
+            },
+            "developer_listening_confirmed_languages": [
+                "en",
+                "hi",
+                "bn"
+            ],
+            "private_text_only_checks_passed": true,
+            "timeout_text_only_check_passed": true,
+            "offline_text_only_check_passed": true,
+            "counts_may_overlap": true
+        },
+        "environment_measurements": {
+            "en": {
+                "synthesis_seconds": 1.49,
+                "audio_duration_seconds": 5.64
+            },
+            "hi": {
+                "synthesis_seconds": 3.256,
+                "audio_duration_seconds": 7.488
+            },
+            "bn": {
+                "synthesis_seconds": 2.096,
+                "audio_duration_seconds": 6.768
+            }
+        },
+        "model_retraining": false
+    }
+}
