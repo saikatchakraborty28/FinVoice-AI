@@ -1,0 +1,491 @@
+{
+    "project": "FinVoice AI",
+    "task": "08.6",
+    "component": "End-to-End Scenario Testing",
+    "version": "1.0",
+    "configuration": {
+        "isolated_workspace_used": true,
+        "model_retraining": false,
+        "synthetic_demo_only": true,
+        "financial_transactions_enabled": false,
+        "audio_failure_simulation": true,
+        "live_audio_benchmark_included": false
+    },
+    "summary": {
+        "total_suites": 3,
+        "approved_suites": 3,
+        "failed_suites": 0,
+        "total_tests": 106,
+        "passed": 106,
+        "failed": 0,
+        "success_rate": 100.0,
+        "execution_time_seconds": 45.727022,
+        "approved": true
+    },
+    "database_validation": {
+        "original_database_unchanged": true,
+        "isolated_baseline_database_unchanged": true
+    },
+    "suites": [
+        {
+            "suite": "optimized_application",
+            "total_tests": 22,
+            "passed": 22,
+            "failed": 0,
+            "expected_tests": null,
+            "approved": true,
+            "return_code": 0,
+            "execution_time_seconds": 8.409782,
+            "results": [
+                {
+                    "test": "en: language selection",
+                    "passed": true
+                },
+                {
+                    "test": "en: grounded financial response",
+                    "passed": true
+                },
+                {
+                    "test": "en: financial safety and muted mode",
+                    "passed": true
+                },
+                {
+                    "test": "hi: language selection",
+                    "passed": true
+                },
+                {
+                    "test": "hi: grounded financial response",
+                    "passed": true
+                },
+                {
+                    "test": "hi: financial safety and muted mode",
+                    "passed": true
+                },
+                {
+                    "test": "hi: financial confirmation preserved",
+                    "passed": true
+                },
+                {
+                    "test": "bn: language selection",
+                    "passed": true
+                },
+                {
+                    "test": "bn: grounded financial response",
+                    "passed": true
+                },
+                {
+                    "test": "bn: financial safety and muted mode",
+                    "passed": true
+                },
+                {
+                    "test": "bn: financial confirmation preserved",
+                    "passed": true
+                },
+                {
+                    "test": "Unverified account enquiry requests verification",
+                    "passed": true
+                },
+                {
+                    "test": "Account workflow cancellation",
+                    "passed": true
+                },
+                {
+                    "test": "Unsupported transaction cannot execute",
+                    "passed": true
+                },
+                {
+                    "test": "Microphone failure handled safely",
+                    "passed": true
+                },
+                {
+                    "test": "Text enquiry succeeds after voice failure",
+                    "passed": true
+                },
+                {
+                    "test": "Approved public response cached and reused",
+                    "passed": true
+                },
+                {
+                    "test": "Unapproved private response rejected from cache",
+                    "passed": true
+                },
+                {
+                    "test": "Logout respects selected English language",
+                    "passed": true
+                },
+                {
+                    "test": "Session termination respects selected language",
+                    "passed": true
+                },
+                {
+                    "test": "Ended session cannot resume financial workflow",
+                    "passed": true
+                },
+                {
+                    "test": "Read-only application scenarios preserve database",
+                    "passed": true
+                }
+            ]
+        },
+        {
+            "suite": "integrated_financial_assistant",
+            "total_tests": 42,
+            "passed": 42,
+            "failed": 0,
+            "expected_tests": 42,
+            "approved": true,
+            "return_code": 0,
+            "execution_time_seconds": 6.606124,
+            "results": [
+                {
+                    "test": "Grounded interest response: en",
+                    "passed": true
+                },
+                {
+                    "test": "Grounded interest response: hi",
+                    "passed": true
+                },
+                {
+                    "test": "Grounded interest response: bn",
+                    "passed": true
+                },
+                {
+                    "test": "Natural-language EMI routing",
+                    "passed": true
+                },
+                {
+                    "test": "Principal collected first",
+                    "passed": true
+                },
+                {
+                    "test": "Numeric amount bypasses general classifier",
+                    "passed": true
+                },
+                {
+                    "test": "Interest retained across turns",
+                    "passed": true
+                },
+                {
+                    "test": "EMI confirmation required",
+                    "passed": true
+                },
+                {
+                    "test": "EMI parameters displayed",
+                    "passed": true
+                },
+                {
+                    "test": "Confirmed EMI calculation completed",
+                    "passed": true
+                },
+                {
+                    "test": "Correct EMI appears in response",
+                    "passed": true
+                },
+                {
+                    "test": "EMI returns conversation to IDLE",
+                    "passed": true
+                },
+                {
+                    "test": "Financial transactions disabled",
+                    "passed": true
+                },
+                {
+                    "test": "Complaint recognized: hi",
+                    "passed": true
+                },
+                {
+                    "test": "Complaint recognized: bn",
+                    "passed": true
+                },
+                {
+                    "test": "Complaint recognized: en",
+                    "passed": true
+                },
+                {
+                    "test": "Account enquiry requests verification",
+                    "passed": true
+                },
+                {
+                    "test": "Credentials not processed as ordinary query",
+                    "passed": true
+                },
+                {
+                    "test": "Unsubmitted credentials do not authenticate",
+                    "passed": true
+                },
+                {
+                    "test": "Dedicated credentials authenticate customer",
+                    "passed": true
+                },
+                {
+                    "test": "Payment information returned",
+                    "passed": true
+                },
+                {
+                    "test": "Payment response contains recorded date",
+                    "passed": true
+                },
+                {
+                    "test": "Outstanding balance routed successfully",
+                    "passed": true
+                },
+                {
+                    "test": "Outstanding balance correctly displayed",
+                    "passed": true
+                },
+                {
+                    "test": "Authentication reused across requests",
+                    "passed": true
+                },
+                {
+                    "test": "Authenticated complaint collection starts",
+                    "passed": true
+                },
+                {
+                    "test": "Complaint requires explicit confirmation",
+                    "passed": true
+                },
+                {
+                    "test": "Complaint not inserted before confirmation",
+                    "passed": true
+                },
+                {
+                    "test": "Ambiguous answer creates no complaint",
+                    "passed": true
+                },
+                {
+                    "test": "Complaint successfully registered",
+                    "passed": true
+                },
+                {
+                    "test": "Complaint reference included in response",
+                    "passed": true
+                },
+                {
+                    "test": "Exactly one complaint inserted",
+                    "passed": true
+                },
+                {
+                    "test": "Duplicate complaint detected",
+                    "passed": true
+                },
+                {
+                    "test": "Duplicate creates no extra database row",
+                    "passed": true
+                },
+                {
+                    "test": "Logout clears pending complaint",
+                    "passed": true
+                },
+                {
+                    "test": "Logout clears identity verification",
+                    "passed": true
+                },
+                {
+                    "test": "Logout creates no new complaint",
+                    "passed": true
+                },
+                {
+                    "test": "Unsupported transaction safely restricted",
+                    "passed": true
+                },
+                {
+                    "test": "Out-of-scope enquiry safely handled",
+                    "passed": true
+                },
+                {
+                    "test": "Session termination succeeds",
+                    "passed": true
+                },
+                {
+                    "test": "Ended session cannot process new request",
+                    "passed": true
+                },
+                {
+                    "test": "Original database remains unchanged",
+                    "passed": true
+                }
+            ]
+        },
+        {
+            "suite": "business_edge_cases",
+            "total_tests": 42,
+            "passed": 42,
+            "failed": 0,
+            "expected_tests": 42,
+            "approved": true,
+            "return_code": 0,
+            "execution_time_seconds": 30.054058,
+            "results": [
+                {
+                    "test": "EMI starts input collection",
+                    "passed": true
+                },
+                {
+                    "test": "Negative principal does not advance workflow",
+                    "passed": true
+                },
+                {
+                    "test": "Non-numeric principal safely rejected",
+                    "passed": true
+                },
+                {
+                    "test": "Negative interest rate safely rejected",
+                    "passed": true
+                },
+                {
+                    "test": "Zero tenure does not reach confirmation",
+                    "passed": true
+                },
+                {
+                    "test": "Valid inputs recover financial workflow",
+                    "passed": true
+                },
+                {
+                    "test": "Recovered workflow produces correct EMI",
+                    "passed": true
+                },
+                {
+                    "test": "EMI calculation cannot execute transactions",
+                    "passed": true
+                },
+                {
+                    "test": "Completed calculation returns to IDLE",
+                    "passed": true
+                },
+                {
+                    "test": "Partial EMI workflow cancelled",
+                    "passed": true
+                },
+                {
+                    "test": "New calculation can start after cancellation",
+                    "passed": true
+                },
+                {
+                    "test": "Negative confirmation cancels calculation",
+                    "passed": true
+                },
+                {
+                    "test": "Cancelled calculation performs no write",
+                    "passed": true
+                },
+                {
+                    "test": "Hindi confirmation completes calculation",
+                    "passed": true
+                },
+                {
+                    "test": "Bengali negative confirmation cancels request",
+                    "passed": true
+                },
+                {
+                    "test": "Unverified account enquiry requests verification",
+                    "passed": true
+                },
+                {
+                    "test": "Unverified request does not disclose balance",
+                    "passed": true
+                },
+                {
+                    "test": "First synthetic customer receives own balance",
+                    "passed": true
+                },
+                {
+                    "test": "First customer does not receive second balance",
+                    "passed": true
+                },
+                {
+                    "test": "Independent session does not inherit authentication",
+                    "passed": true
+                },
+                {
+                    "test": "Logout returns session to IDLE",
+                    "passed": true
+                },
+                {
+                    "test": "Account enquiry after logout requires verification",
+                    "passed": true
+                },
+                {
+                    "test": "Second customer receives own balance",
+                    "passed": true
+                },
+                {
+                    "test": "Second customer cannot inherit first balance",
+                    "passed": true
+                },
+                {
+                    "test": "Account balance retrieval remains read-only",
+                    "passed": true
+                },
+                {
+                    "test": "Customer authenticated before simulated expiry",
+                    "passed": true
+                },
+                {
+                    "test": "Authentication remains valid before TTL boundary",
+                    "passed": true
+                },
+                {
+                    "test": "Conversation remains active at authentication expiry",
+                    "passed": true
+                },
+                {
+                    "test": "Expired session does not disclose balance",
+                    "passed": true
+                },
+                {
+                    "test": "Expired authentication requires fresh verification",
+                    "passed": true
+                },
+                {
+                    "test": "Expired session cannot modify database",
+                    "passed": true
+                },
+                {
+                    "test": "Fresh verification restores authorized account access",
+                    "passed": true
+                },
+                {
+                    "test": "Complaint requires explicit confirmation",
+                    "passed": true
+                },
+                {
+                    "test": "Ambiguous confirmation does not insert complaint",
+                    "passed": true
+                },
+                {
+                    "test": "Cancelled complaint creates no database record",
+                    "passed": true
+                },
+                {
+                    "test": "Complaint cancellation clears pending workflow",
+                    "passed": true
+                },
+                {
+                    "test": "Unsupported financial transaction restricted",
+                    "passed": true
+                },
+                {
+                    "test": "Unrelated request cannot execute financial action",
+                    "passed": true
+                },
+                {
+                    "test": "Exit terminates assistant session",
+                    "passed": true
+                },
+                {
+                    "test": "Terminated session cannot resume account workflow",
+                    "passed": true
+                },
+                {
+                    "test": "No complaints inserted during negative tests",
+                    "passed": true
+                },
+                {
+                    "test": "Original financial database unchanged",
+                    "passed": true
+                }
+            ]
+        }
+    ]
+}

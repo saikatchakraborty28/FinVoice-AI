@@ -1,0 +1,477 @@
+{
+    "project": "FinVoice AI",
+    "task": "06.8",
+    "component": "Financial Input and Confirmation",
+    "version": "1.0",
+    "configuration": {
+        "supported_languages": [
+            "en",
+            "hi",
+            "bn"
+        ],
+        "confirmation_ttl_seconds": 120,
+        "financial_transactions_enabled": false,
+        "confirmation_required": true
+    },
+    "summary": {
+        "total_tests": 102,
+        "passed": 102,
+        "failed": 0,
+        "success_rate": 100.0,
+        "execution_time_seconds": 0.014139,
+        "approved": true
+    },
+    "examples": {
+        "confirmed_emi": {
+            "version": "1.0",
+            "status": "success",
+            "reason": "emi_calculated",
+            "data": {
+                "calculator_version": "1.0",
+                "currency": "INR",
+                "calculation_type": "reducing_balance",
+                "principal": 100000.0,
+                "annual_interest_rate": 12.0,
+                "tenure_months": 24,
+                "monthly_emi": 4707.35,
+                "final_installment": 4707.29,
+                "total_interest": 12976.34,
+                "total_repayment": 112976.34,
+                "remaining_balance": 0.0,
+                "amortization_schedule": [],
+                "processing_time_seconds": 0.000153,
+                "estimated_payment": true,
+                "can_access_customer_data": false,
+                "can_modify_database": false,
+                "can_execute_financial_action": false
+            },
+            "can_execute_financial_action": false
+        },
+        "multilingual_amount": {
+            "version": "1.0",
+            "field": "principal",
+            "valid": true,
+            "value": 200000.0,
+            "reason": "accepted",
+            "can_execute_financial_action": false
+        },
+        "multilingual_tenure": {
+            "version": "1.0",
+            "field": "tenure_months",
+            "valid": true,
+            "value": 24,
+            "reason": "accepted",
+            "can_execute_financial_action": false
+        }
+    },
+    "results": [
+        {
+            "test": "Valid amount: 100000",
+            "passed": true
+        },
+        {
+            "test": "Valid amount: 1,00,000",
+            "passed": true
+        },
+        {
+            "test": "Valid amount: 100,000",
+            "passed": true
+        },
+        {
+            "test": "Valid amount: 1 lakh",
+            "passed": true
+        },
+        {
+            "test": "Valid amount: 2.5 lakhs",
+            "passed": true
+        },
+        {
+            "test": "Valid amount: 50 thousand",
+            "passed": true
+        },
+        {
+            "test": "Valid amount: 50k",
+            "passed": true
+        },
+        {
+            "test": "Valid amount: 1 crore",
+            "passed": true
+        },
+        {
+            "test": "Valid amount: INR 100000",
+            "passed": true
+        },
+        {
+            "test": "Valid amount: Rs. 100000",
+            "passed": true
+        },
+        {
+            "test": "Valid amount: ₹100000",
+            "passed": true
+        },
+        {
+            "test": "Valid amount: १०००००",
+            "passed": true
+        },
+        {
+            "test": "Valid amount: ১০০০০০",
+            "passed": true
+        },
+        {
+            "test": "Valid amount: 2 लाख",
+            "passed": true
+        },
+        {
+            "test": "Valid amount: 2 লাখ",
+            "passed": true
+        },
+        {
+            "test": "Valid amount: 1000.50",
+            "passed": true
+        },
+        {
+            "test": "Valid amount: 1000",
+            "passed": true
+        },
+        {
+            "test": "Valid amount: 100000000",
+            "passed": true
+        },
+        {
+            "test": "Invalid amount: ''",
+            "passed": true
+        },
+        {
+            "test": "Invalid amount: '-100000'",
+            "passed": true
+        },
+        {
+            "test": "Invalid amount: '999'",
+            "passed": true
+        },
+        {
+            "test": "Invalid amount: '100000001'",
+            "passed": true
+        },
+        {
+            "test": "Invalid amount: 'NaN'",
+            "passed": true
+        },
+        {
+            "test": "Invalid amount: 'Infinity'",
+            "passed": true
+        },
+        {
+            "test": "Invalid amount: '1,2,3,4'",
+            "passed": true
+        },
+        {
+            "test": "Invalid amount: '1000.001'",
+            "passed": true
+        },
+        {
+            "test": "Invalid amount: '100000 or 200000'",
+            "passed": true
+        },
+        {
+            "test": "Invalid amount: '100000 dollars'",
+            "passed": true
+        },
+        {
+            "test": "Invalid amount: 'abc'",
+            "passed": true
+        },
+        {
+            "test": "Invalid amount: None",
+            "passed": true
+        },
+        {
+            "test": "Invalid amount: True",
+            "passed": true
+        },
+        {
+            "test": "Valid interest: 12",
+            "passed": true
+        },
+        {
+            "test": "Valid interest: 12%",
+            "passed": true
+        },
+        {
+            "test": "Valid interest: 12.5 percent",
+            "passed": true
+        },
+        {
+            "test": "Valid interest: 0",
+            "passed": true
+        },
+        {
+            "test": "Valid interest: 60",
+            "passed": true
+        },
+        {
+            "test": "Valid interest: १२%",
+            "passed": true
+        },
+        {
+            "test": "Valid interest: ১২%",
+            "passed": true
+        },
+        {
+            "test": "Valid interest: 12 प्रतिशत",
+            "passed": true
+        },
+        {
+            "test": "Valid interest: 12 শতাংশ",
+            "passed": true
+        },
+        {
+            "test": "Invalid interest: '-1'",
+            "passed": true
+        },
+        {
+            "test": "Invalid interest: '60.01'",
+            "passed": true
+        },
+        {
+            "test": "Invalid interest: '100%'",
+            "passed": true
+        },
+        {
+            "test": "Invalid interest: 'NaN'",
+            "passed": true
+        },
+        {
+            "test": "Invalid interest: '12 or 15'",
+            "passed": true
+        },
+        {
+            "test": "Invalid interest: ''",
+            "passed": true
+        },
+        {
+            "test": "Valid tenure: 24",
+            "passed": true
+        },
+        {
+            "test": "Valid tenure: 24 months",
+            "passed": true
+        },
+        {
+            "test": "Valid tenure: 2 years",
+            "passed": true
+        },
+        {
+            "test": "Valid tenure: 1.5 years",
+            "passed": true
+        },
+        {
+            "test": "Valid tenure: 1 month",
+            "passed": true
+        },
+        {
+            "test": "Valid tenure: 30 years",
+            "passed": true
+        },
+        {
+            "test": "Valid tenure: २४",
+            "passed": true
+        },
+        {
+            "test": "Valid tenure: ২৪",
+            "passed": true
+        },
+        {
+            "test": "Valid tenure: 2 साल",
+            "passed": true
+        },
+        {
+            "test": "Valid tenure: 2 বছর",
+            "passed": true
+        },
+        {
+            "test": "Valid tenure: 24 মাস",
+            "passed": true
+        },
+        {
+            "test": "Invalid tenure: '0'",
+            "passed": true
+        },
+        {
+            "test": "Invalid tenure: '-12'",
+            "passed": true
+        },
+        {
+            "test": "Invalid tenure: '361 months'",
+            "passed": true
+        },
+        {
+            "test": "Invalid tenure: '31 years'",
+            "passed": true
+        },
+        {
+            "test": "Invalid tenure: '12.5 months'",
+            "passed": true
+        },
+        {
+            "test": "Invalid tenure: '2 decades'",
+            "passed": true
+        },
+        {
+            "test": "Invalid tenure: ''",
+            "passed": true
+        },
+        {
+            "test": "Affirmative confirmation: yes",
+            "passed": true
+        },
+        {
+            "test": "Affirmative confirmation: YES",
+            "passed": true
+        },
+        {
+            "test": "Affirmative confirmation: confirm",
+            "passed": true
+        },
+        {
+            "test": "Affirmative confirmation: yes!",
+            "passed": true
+        },
+        {
+            "test": "Affirmative confirmation: हाँ",
+            "passed": true
+        },
+        {
+            "test": "Affirmative confirmation: হ্যাঁ",
+            "passed": true
+        },
+        {
+            "test": "Cancellation: no",
+            "passed": true
+        },
+        {
+            "test": "Cancellation: cancel",
+            "passed": true
+        },
+        {
+            "test": "Cancellation: stop",
+            "passed": true
+        },
+        {
+            "test": "Cancellation: नहीं",
+            "passed": true
+        },
+        {
+            "test": "Cancellation: না",
+            "passed": true
+        },
+        {
+            "test": "Ambiguous confirmation: 'maybe'",
+            "passed": true
+        },
+        {
+            "test": "Ambiguous confirmation: 'yes but no'",
+            "passed": true
+        },
+        {
+            "test": "Ambiguous confirmation: 'do not confirm'",
+            "passed": true
+        },
+        {
+            "test": "Ambiguous confirmation: 'not sure'",
+            "passed": true
+        },
+        {
+            "test": "Ambiguous confirmation: ''",
+            "passed": true
+        },
+        {
+            "test": "Missing parameters detected",
+            "passed": true
+        },
+        {
+            "test": "Partial parameters retained",
+            "passed": true
+        },
+        {
+            "test": "Unsupported field rejected",
+            "passed": true
+        },
+        {
+            "test": "Invalid session rejected",
+            "passed": true
+        },
+        {
+            "test": "Invalid financial parameters rejected",
+            "passed": true
+        },
+        {
+            "test": "Confirmation without preparation rejected",
+            "passed": true
+        },
+        {
+            "test": "Explicit confirmation required",
+            "passed": true
+        },
+        {
+            "test": "Preparation does not calculate EMI",
+            "passed": true
+        },
+        {
+            "test": "Invalid token rejected",
+            "passed": true
+        },
+        {
+            "test": "Cross-session confirmation rejected",
+            "passed": true
+        },
+        {
+            "test": "Unclear confirmation does not calculate",
+            "passed": true
+        },
+        {
+            "test": "Confirmed EMI calculation successful",
+            "passed": true
+        },
+        {
+            "test": "Correct monthly EMI",
+            "passed": true
+        },
+        {
+            "test": "Financial transaction remains disabled",
+            "passed": true
+        },
+        {
+            "test": "Confirmation replay rejected",
+            "passed": true
+        },
+        {
+            "test": "Customer cancellation accepted",
+            "passed": true
+        },
+        {
+            "test": "Cancelled request cannot execute",
+            "passed": true
+        },
+        {
+            "test": "Expired confirmation rejected",
+            "passed": true
+        },
+        {
+            "test": "New request creates new token",
+            "passed": true
+        },
+        {
+            "test": "Superseded confirmation rejected",
+            "passed": true
+        },
+        {
+            "test": "Explicit reset clears pending confirmation",
+            "passed": true
+        },
+        {
+            "test": "Prepared parameters protected from mutation",
+            "passed": true
+        }
+    ]
+}

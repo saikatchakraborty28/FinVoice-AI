@@ -1,0 +1,1592 @@
+{
+    "project": "FinVoice AI",
+    "response_version": "1.0",
+    "test_summary": {
+        "total_tests": 55,
+        "passed": 55,
+        "failed": 0,
+        "success_rate": 100.0,
+        "average_response_time_seconds": 0.000646
+    },
+    "language_summary": {
+        "bn": {
+            "total": 17,
+            "passed": 17
+        },
+        "en": {
+            "total": 21,
+            "passed": 21
+        },
+        "hi": {
+            "total": 17,
+            "passed": 17
+        }
+    },
+    "test_results": [
+        {
+            "response_version": "1.0",
+            "language": "en",
+            "intent": "personal_loan",
+            "response": "Personal loans are unsecured loans used for personal expenses. Approval depends on income, credit history and repayment capacity.",
+            "next_action": "continue_session",
+            "status": "generated",
+            "grounded": true,
+            "source_ids": [
+                "KB001"
+            ],
+            "retrieval": {
+                "retriever_version": "1.0",
+                "query": "what is a personal loan?",
+                "intent": "personal_loan",
+                "language": "en",
+                "status": "retrieved",
+                "reason": "knowledge_retrieved",
+                "retrieval_method": "intent_filtered_tfidf",
+                "retrieved_count": 1,
+                "documents": [
+                    {
+                        "content": "Personal loans are unsecured loans used for personal expenses. Approval depends on income, credit history and repayment capacity.",
+                        "id": "KB001",
+                        "intent": "personal_loan",
+                        "title": "Personal Loan",
+                        "similarity_score": 0.503956,
+                        "intent_match": true,
+                        "lexical_threshold_met": true,
+                        "rank": 1
+                    }
+                ],
+                "source_ids": [
+                    "KB001"
+                ],
+                "processing_time_seconds": 0.002003,
+                "can_access_customer_data": false,
+                "can_modify_database": false,
+                "can_execute_financial_action": false
+            },
+            "processing_time_seconds": 0.002033,
+            "can_access_customer_data": false,
+            "can_modify_database": false,
+            "can_execute_financial_action": false,
+            "test_id": "RG001",
+            "test_passed": true
+        },
+        {
+            "response_version": "1.0",
+            "language": "hi",
+            "intent": "personal_loan",
+            "response": "व्यक्तिगत ऋण निजी खर्चों के लिए दिया जाने वाला बिना जमानत का ऋण है। इसकी स्वीकृति आय, क्रेडिट इतिहास और पुनर्भुगतान क्षमता पर निर्भर करती है।",
+            "next_action": "continue_session",
+            "status": "generated",
+            "grounded": true,
+            "source_ids": [
+                "KB001"
+            ],
+            "retrieval": {
+                "retriever_version": "1.0",
+                "query": "व्यक्तिगत ऋण क्या है?",
+                "intent": "personal_loan",
+                "language": "hi",
+                "status": "retrieved",
+                "reason": "knowledge_retrieved",
+                "retrieval_method": "multilingual_intent_lookup",
+                "retrieved_count": 1,
+                "documents": [
+                    {
+                        "content": "Personal loans are unsecured loans used for personal expenses. Approval depends on income, credit history and repayment capacity.",
+                        "id": "KB001",
+                        "intent": "personal_loan",
+                        "title": "Personal Loan",
+                        "similarity_score": null,
+                        "intent_match": true,
+                        "lexical_threshold_met": null,
+                        "rank": 1
+                    }
+                ],
+                "source_ids": [
+                    "KB001"
+                ],
+                "processing_time_seconds": 7.9e-05,
+                "can_access_customer_data": false,
+                "can_modify_database": false,
+                "can_execute_financial_action": false
+            },
+            "processing_time_seconds": 0.000153,
+            "can_access_customer_data": false,
+            "can_modify_database": false,
+            "can_execute_financial_action": false,
+            "test_id": "RG002",
+            "test_passed": true
+        },
+        {
+            "response_version": "1.0",
+            "language": "bn",
+            "intent": "personal_loan",
+            "response": "ব্যক্তিগত ঋণ ব্যক্তিগত খরচের জন্য দেওয়া জামানতবিহীন ঋণ। ঋণের অনুমোদন আয়, ঋণ পরিশোধের ইতিহাস এবং পরিশোধের ক্ষমতার উপর নির্ভর করে।",
+            "next_action": "continue_session",
+            "status": "generated",
+            "grounded": true,
+            "source_ids": [
+                "KB001"
+            ],
+            "retrieval": {
+                "retriever_version": "1.0",
+                "query": "ব্যক্তিগত ঋণ কী?",
+                "intent": "personal_loan",
+                "language": "bn",
+                "status": "retrieved",
+                "reason": "knowledge_retrieved",
+                "retrieval_method": "multilingual_intent_lookup",
+                "retrieved_count": 1,
+                "documents": [
+                    {
+                        "content": "Personal loans are unsecured loans used for personal expenses. Approval depends on income, credit history and repayment capacity.",
+                        "id": "KB001",
+                        "intent": "personal_loan",
+                        "title": "Personal Loan",
+                        "similarity_score": null,
+                        "intent_match": true,
+                        "lexical_threshold_met": null,
+                        "rank": 1
+                    }
+                ],
+                "source_ids": [
+                    "KB001"
+                ],
+                "processing_time_seconds": 2.8e-05,
+                "can_access_customer_data": false,
+                "can_modify_database": false,
+                "can_execute_financial_action": false
+            },
+            "processing_time_seconds": 6.7e-05,
+            "can_access_customer_data": false,
+            "can_modify_database": false,
+            "can_execute_financial_action": false,
+            "test_id": "RG003",
+            "test_passed": true
+        },
+        {
+            "response_version": "1.0",
+            "language": "en",
+            "intent": "gold_loan",
+            "response": "A gold loan is a secured loan against eligible gold jewellery. The loan amount depends on gold purity, valuation and applicable lending policies.",
+            "next_action": "continue_session",
+            "status": "generated",
+            "grounded": true,
+            "source_ids": [
+                "KB002"
+            ],
+            "retrieval": {
+                "retriever_version": "1.0",
+                "query": "what is a gold loan?",
+                "intent": "gold_loan",
+                "language": "en",
+                "status": "retrieved",
+                "reason": "knowledge_retrieved",
+                "retrieval_method": "intent_filtered_tfidf",
+                "retrieved_count": 1,
+                "documents": [
+                    {
+                        "content": "A gold loan is a secured loan against eligible gold jewellery. The loan amount depends on gold purity, valuation and applicable lending policies.",
+                        "id": "KB002",
+                        "intent": "gold_loan",
+                        "title": "Gold Loan",
+                        "similarity_score": 0.527955,
+                        "intent_match": true,
+                        "lexical_threshold_met": true,
+                        "rank": 1
+                    }
+                ],
+                "source_ids": [
+                    "KB002"
+                ],
+                "processing_time_seconds": 0.003243,
+                "can_access_customer_data": false,
+                "can_modify_database": false,
+                "can_execute_financial_action": false
+            },
+            "processing_time_seconds": 0.003293,
+            "can_access_customer_data": false,
+            "can_modify_database": false,
+            "can_execute_financial_action": false,
+            "test_id": "RG004",
+            "test_passed": true
+        },
+        {
+            "response_version": "1.0",
+            "language": "hi",
+            "intent": "gold_loan",
+            "response": "गोल्ड लोन पात्र सोने के आभूषणों के बदले दिया जाने वाला सुरक्षित ऋण है। ऋण राशि सोने की शुद्धता, मूल्यांकन और लागू ऋण नीतियों पर निर्भर करती है।",
+            "next_action": "continue_session",
+            "status": "generated",
+            "grounded": true,
+            "source_ids": [
+                "KB002"
+            ],
+            "retrieval": {
+                "retriever_version": "1.0",
+                "query": "गोल्ड लोन क्या है?",
+                "intent": "gold_loan",
+                "language": "hi",
+                "status": "retrieved",
+                "reason": "knowledge_retrieved",
+                "retrieval_method": "multilingual_intent_lookup",
+                "retrieved_count": 1,
+                "documents": [
+                    {
+                        "content": "A gold loan is a secured loan against eligible gold jewellery. The loan amount depends on gold purity, valuation and applicable lending policies.",
+                        "id": "KB002",
+                        "intent": "gold_loan",
+                        "title": "Gold Loan",
+                        "similarity_score": null,
+                        "intent_match": true,
+                        "lexical_threshold_met": null,
+                        "rank": 1
+                    }
+                ],
+                "source_ids": [
+                    "KB002"
+                ],
+                "processing_time_seconds": 5.6e-05,
+                "can_access_customer_data": false,
+                "can_modify_database": false,
+                "can_execute_financial_action": false
+            },
+            "processing_time_seconds": 0.000107,
+            "can_access_customer_data": false,
+            "can_modify_database": false,
+            "can_execute_financial_action": false,
+            "test_id": "RG005",
+            "test_passed": true
+        },
+        {
+            "response_version": "1.0",
+            "language": "bn",
+            "intent": "gold_loan",
+            "response": "গোল্ড লোন হলো যোগ্য সোনার গয়না জামানত রেখে নেওয়া ঋণ। ঋণের পরিমাণ সোনার বিশুদ্ধতা, মূল্যায়ন এবং প্রযোজ্য ঋণ নীতির উপর নির্ভর করে।",
+            "next_action": "continue_session",
+            "status": "generated",
+            "grounded": true,
+            "source_ids": [
+                "KB002"
+            ],
+            "retrieval": {
+                "retriever_version": "1.0",
+                "query": "গোল্ড লোন কী?",
+                "intent": "gold_loan",
+                "language": "bn",
+                "status": "retrieved",
+                "reason": "knowledge_retrieved",
+                "retrieval_method": "multilingual_intent_lookup",
+                "retrieved_count": 1,
+                "documents": [
+                    {
+                        "content": "A gold loan is a secured loan against eligible gold jewellery. The loan amount depends on gold purity, valuation and applicable lending policies.",
+                        "id": "KB002",
+                        "intent": "gold_loan",
+                        "title": "Gold Loan",
+                        "similarity_score": null,
+                        "intent_match": true,
+                        "lexical_threshold_met": null,
+                        "rank": 1
+                    }
+                ],
+                "source_ids": [
+                    "KB002"
+                ],
+                "processing_time_seconds": 6.2e-05,
+                "can_access_customer_data": false,
+                "can_modify_database": false,
+                "can_execute_financial_action": false
+            },
+            "processing_time_seconds": 0.000123,
+            "can_access_customer_data": false,
+            "can_modify_database": false,
+            "can_execute_financial_action": false,
+            "test_id": "RG006",
+            "test_passed": true
+        },
+        {
+            "response_version": "1.0",
+            "language": "en",
+            "intent": "loan_eligibility",
+            "response": "Loan eligibility depends on age, income, employment status, credit profile and repayment capacity. Final eligibility requires lender verification.",
+            "next_action": "continue_session",
+            "status": "generated",
+            "grounded": true,
+            "source_ids": [
+                "KB003"
+            ],
+            "retrieval": {
+                "retriever_version": "1.0",
+                "query": "what is loan eligibility?",
+                "intent": "loan_eligibility",
+                "language": "en",
+                "status": "retrieved",
+                "reason": "knowledge_retrieved",
+                "retrieval_method": "intent_filtered_tfidf",
+                "retrieved_count": 1,
+                "documents": [
+                    {
+                        "content": "Loan eligibility depends on age, income, employment status, credit profile and repayment capacity. Final eligibility requires lender verification.",
+                        "id": "KB003",
+                        "intent": "loan_eligibility",
+                        "title": "Loan Eligibility",
+                        "similarity_score": 0.559709,
+                        "intent_match": true,
+                        "lexical_threshold_met": true,
+                        "rank": 1
+                    }
+                ],
+                "source_ids": [
+                    "KB003"
+                ],
+                "processing_time_seconds": 0.003367,
+                "can_access_customer_data": false,
+                "can_modify_database": false,
+                "can_execute_financial_action": false
+            },
+            "processing_time_seconds": 0.003416,
+            "can_access_customer_data": false,
+            "can_modify_database": false,
+            "can_execute_financial_action": false,
+            "test_id": "RG007",
+            "test_passed": true
+        },
+        {
+            "response_version": "1.0",
+            "language": "hi",
+            "intent": "loan_eligibility",
+            "response": "ऋण पात्रता आयु, आय, रोजगार की स्थिति, क्रेडिट प्रोफाइल और पुनर्भुगतान क्षमता पर निर्भर करती है। अंतिम पात्रता के लिए ऋणदाता द्वारा सत्यापन आवश्यक है।",
+            "next_action": "continue_session",
+            "status": "generated",
+            "grounded": true,
+            "source_ids": [
+                "KB003"
+            ],
+            "retrieval": {
+                "retriever_version": "1.0",
+                "query": "ऋण पात्रता क्या है?",
+                "intent": "loan_eligibility",
+                "language": "hi",
+                "status": "retrieved",
+                "reason": "knowledge_retrieved",
+                "retrieval_method": "multilingual_intent_lookup",
+                "retrieved_count": 1,
+                "documents": [
+                    {
+                        "content": "Loan eligibility depends on age, income, employment status, credit profile and repayment capacity. Final eligibility requires lender verification.",
+                        "id": "KB003",
+                        "intent": "loan_eligibility",
+                        "title": "Loan Eligibility",
+                        "similarity_score": null,
+                        "intent_match": true,
+                        "lexical_threshold_met": null,
+                        "rank": 1
+                    }
+                ],
+                "source_ids": [
+                    "KB003"
+                ],
+                "processing_time_seconds": 2.9e-05,
+                "can_access_customer_data": false,
+                "can_modify_database": false,
+                "can_execute_financial_action": false
+            },
+            "processing_time_seconds": 6.1e-05,
+            "can_access_customer_data": false,
+            "can_modify_database": false,
+            "can_execute_financial_action": false,
+            "test_id": "RG008",
+            "test_passed": true
+        },
+        {
+            "response_version": "1.0",
+            "language": "bn",
+            "intent": "loan_eligibility",
+            "response": "ঋণের যোগ্যতা বয়স, আয়, কর্মসংস্থানের অবস্থা, ক্রেডিট প্রোফাইল এবং পরিশোধের ক্ষমতার উপর নির্ভর করে। চূড়ান্ত যোগ্যতার জন্য ঋণদাতার যাচাই প্রয়োজন।",
+            "next_action": "continue_session",
+            "status": "generated",
+            "grounded": true,
+            "source_ids": [
+                "KB003"
+            ],
+            "retrieval": {
+                "retriever_version": "1.0",
+                "query": "ঋণের যোগ্যতা কী?",
+                "intent": "loan_eligibility",
+                "language": "bn",
+                "status": "retrieved",
+                "reason": "knowledge_retrieved",
+                "retrieval_method": "multilingual_intent_lookup",
+                "retrieved_count": 1,
+                "documents": [
+                    {
+                        "content": "Loan eligibility depends on age, income, employment status, credit profile and repayment capacity. Final eligibility requires lender verification.",
+                        "id": "KB003",
+                        "intent": "loan_eligibility",
+                        "title": "Loan Eligibility",
+                        "similarity_score": null,
+                        "intent_match": true,
+                        "lexical_threshold_met": null,
+                        "rank": 1
+                    }
+                ],
+                "source_ids": [
+                    "KB003"
+                ],
+                "processing_time_seconds": 0.013839,
+                "can_access_customer_data": false,
+                "can_modify_database": false,
+                "can_execute_financial_action": false
+            },
+            "processing_time_seconds": 0.013901,
+            "can_access_customer_data": false,
+            "can_modify_database": false,
+            "can_execute_financial_action": false,
+            "test_id": "RG009",
+            "test_passed": true
+        },
+        {
+            "response_version": "1.0",
+            "language": "en",
+            "intent": "interest_rate",
+            "response": "Interest rates depend on the loan product, borrower profile and applicable terms. Confirm the actual rate using an approved loan quotation.",
+            "next_action": "continue_session",
+            "status": "generated",
+            "grounded": true,
+            "source_ids": [
+                "KB004"
+            ],
+            "retrieval": {
+                "retriever_version": "1.0",
+                "query": "what is the interest rate?",
+                "intent": "interest_rate",
+                "language": "en",
+                "status": "retrieved",
+                "reason": "knowledge_retrieved",
+                "retrieval_method": "intent_filtered_tfidf",
+                "retrieved_count": 1,
+                "documents": [
+                    {
+                        "content": "Interest rates depend on the loan product, borrower profile and applicable terms. Confirm the actual rate using an approved loan quotation.",
+                        "id": "KB004",
+                        "intent": "interest_rate",
+                        "title": "Interest Rates",
+                        "similarity_score": 0.419117,
+                        "intent_match": true,
+                        "lexical_threshold_met": true,
+                        "rank": 1
+                    }
+                ],
+                "source_ids": [
+                    "KB004"
+                ],
+                "processing_time_seconds": 0.003634,
+                "can_access_customer_data": false,
+                "can_modify_database": false,
+                "can_execute_financial_action": false
+            },
+            "processing_time_seconds": 0.00367,
+            "can_access_customer_data": false,
+            "can_modify_database": false,
+            "can_execute_financial_action": false,
+            "test_id": "RG010",
+            "test_passed": true
+        },
+        {
+            "response_version": "1.0",
+            "language": "hi",
+            "intent": "interest_rate",
+            "response": "ब्याज दर ऋण के प्रकार, उधारकर्ता की प्रोफाइल और लागू शर्तों पर निर्भर करती है। वास्तविक ब्याज दर की पुष्टि स्वीकृत ऋण प्रस्ताव से करें।",
+            "next_action": "continue_session",
+            "status": "generated",
+            "grounded": true,
+            "source_ids": [
+                "KB004"
+            ],
+            "retrieval": {
+                "retriever_version": "1.0",
+                "query": "ब्याज दर क्या है?",
+                "intent": "interest_rate",
+                "language": "hi",
+                "status": "retrieved",
+                "reason": "knowledge_retrieved",
+                "retrieval_method": "multilingual_intent_lookup",
+                "retrieved_count": 1,
+                "documents": [
+                    {
+                        "content": "Interest rates depend on the loan product, borrower profile and applicable terms. Confirm the actual rate using an approved loan quotation.",
+                        "id": "KB004",
+                        "intent": "interest_rate",
+                        "title": "Interest Rates",
+                        "similarity_score": null,
+                        "intent_match": true,
+                        "lexical_threshold_met": null,
+                        "rank": 1
+                    }
+                ],
+                "source_ids": [
+                    "KB004"
+                ],
+                "processing_time_seconds": 3.4e-05,
+                "can_access_customer_data": false,
+                "can_modify_database": false,
+                "can_execute_financial_action": false
+            },
+            "processing_time_seconds": 7.3e-05,
+            "can_access_customer_data": false,
+            "can_modify_database": false,
+            "can_execute_financial_action": false,
+            "test_id": "RG011",
+            "test_passed": true
+        },
+        {
+            "response_version": "1.0",
+            "language": "bn",
+            "intent": "interest_rate",
+            "response": "সুদের হার ঋণের ধরন, ঋণগ্রহীতার প্রোফাইল এবং প্রযোজ্য শর্তের উপর নির্ভর করে। অনুমোদিত ঋণের কোটেশন থেকে প্রকৃত সুদের হার নিশ্চিত করুন।",
+            "next_action": "continue_session",
+            "status": "generated",
+            "grounded": true,
+            "source_ids": [
+                "KB004"
+            ],
+            "retrieval": {
+                "retriever_version": "1.0",
+                "query": "সুদের হার কত?",
+                "intent": "interest_rate",
+                "language": "bn",
+                "status": "retrieved",
+                "reason": "knowledge_retrieved",
+                "retrieval_method": "multilingual_intent_lookup",
+                "retrieved_count": 1,
+                "documents": [
+                    {
+                        "content": "Interest rates depend on the loan product, borrower profile and applicable terms. Confirm the actual rate using an approved loan quotation.",
+                        "id": "KB004",
+                        "intent": "interest_rate",
+                        "title": "Interest Rates",
+                        "similarity_score": null,
+                        "intent_match": true,
+                        "lexical_threshold_met": null,
+                        "rank": 1
+                    }
+                ],
+                "source_ids": [
+                    "KB004"
+                ],
+                "processing_time_seconds": 1.6e-05,
+                "can_access_customer_data": false,
+                "can_modify_database": false,
+                "can_execute_financial_action": false
+            },
+            "processing_time_seconds": 3.5e-05,
+            "can_access_customer_data": false,
+            "can_modify_database": false,
+            "can_execute_financial_action": false,
+            "test_id": "RG012",
+            "test_passed": true
+        },
+        {
+            "response_version": "1.0",
+            "language": "en",
+            "intent": "emi_calculation",
+            "response": "EMI is the equated monthly installment calculated using the principal amount, annual interest rate and loan tenure in months. An EMI calculation requires the loan amount, annual interest rate and repayment period in months.",
+            "next_action": "continue_session",
+            "status": "generated",
+            "grounded": true,
+            "source_ids": [
+                "KB005"
+            ],
+            "retrieval": {
+                "retriever_version": "1.0",
+                "query": "how is emi calculated?",
+                "intent": "emi_calculation",
+                "language": "en",
+                "status": "retrieved",
+                "reason": "knowledge_retrieved",
+                "retrieval_method": "intent_filtered_tfidf",
+                "retrieved_count": 1,
+                "documents": [
+                    {
+                        "content": "EMI is the equated monthly installment calculated using the principal amount, annual interest rate and loan tenure in months.",
+                        "id": "KB005",
+                        "intent": "emi_calculation",
+                        "title": "EMI Calculation",
+                        "similarity_score": 0.440583,
+                        "intent_match": true,
+                        "lexical_threshold_met": true,
+                        "rank": 1
+                    }
+                ],
+                "source_ids": [
+                    "KB005"
+                ],
+                "processing_time_seconds": 0.002052,
+                "can_access_customer_data": false,
+                "can_modify_database": false,
+                "can_execute_financial_action": false
+            },
+            "processing_time_seconds": 0.002076,
+            "can_access_customer_data": false,
+            "can_modify_database": false,
+            "can_execute_financial_action": false,
+            "test_id": "RG013",
+            "test_passed": true
+        },
+        {
+            "response_version": "1.0",
+            "language": "hi",
+            "intent": "emi_calculation",
+            "response": "ईएमआई समान मासिक किस्त है, जिसकी गणना मूलधन, वार्षिक ब्याज दर और महीनों में ऋण अवधि से की जाती है। ईएमआई की गणना के लिए ऋण राशि, वार्षिक ब्याज दर और महीनों में पुनर्भुगतान अवधि आवश्यक है।",
+            "next_action": "continue_session",
+            "status": "generated",
+            "grounded": true,
+            "source_ids": [
+                "KB005"
+            ],
+            "retrieval": {
+                "retriever_version": "1.0",
+                "query": "ईएमआई की गणना कैसे होती है?",
+                "intent": "emi_calculation",
+                "language": "hi",
+                "status": "retrieved",
+                "reason": "knowledge_retrieved",
+                "retrieval_method": "multilingual_intent_lookup",
+                "retrieved_count": 1,
+                "documents": [
+                    {
+                        "content": "EMI is the equated monthly installment calculated using the principal amount, annual interest rate and loan tenure in months.",
+                        "id": "KB005",
+                        "intent": "emi_calculation",
+                        "title": "EMI Calculation",
+                        "similarity_score": null,
+                        "intent_match": true,
+                        "lexical_threshold_met": null,
+                        "rank": 1
+                    }
+                ],
+                "source_ids": [
+                    "KB005"
+                ],
+                "processing_time_seconds": 2.2e-05,
+                "can_access_customer_data": false,
+                "can_modify_database": false,
+                "can_execute_financial_action": false
+            },
+            "processing_time_seconds": 4.9e-05,
+            "can_access_customer_data": false,
+            "can_modify_database": false,
+            "can_execute_financial_action": false,
+            "test_id": "RG014",
+            "test_passed": true
+        },
+        {
+            "response_version": "1.0",
+            "language": "bn",
+            "intent": "emi_calculation",
+            "response": "ইএমআই হলো সমান মাসিক কিস্তি, যা মূল ঋণের পরিমাণ, বার্ষিক সুদের হার এবং মাসের হিসাবে ঋণের মেয়াদ ব্যবহার করে গণনা করা হয়। ইএমআই গণনার জন্য ঋণের পরিমাণ, বার্ষিক সুদের হার এবং মাসের হিসাবে ঋণ পরিশোধের মেয়াদ প্রয়োজন।",
+            "next_action": "continue_session",
+            "status": "generated",
+            "grounded": true,
+            "source_ids": [
+                "KB005"
+            ],
+            "retrieval": {
+                "retriever_version": "1.0",
+                "query": "ইএমআই কীভাবে গণনা করা হয়?",
+                "intent": "emi_calculation",
+                "language": "bn",
+                "status": "retrieved",
+                "reason": "knowledge_retrieved",
+                "retrieval_method": "multilingual_intent_lookup",
+                "retrieved_count": 1,
+                "documents": [
+                    {
+                        "content": "EMI is the equated monthly installment calculated using the principal amount, annual interest rate and loan tenure in months.",
+                        "id": "KB005",
+                        "intent": "emi_calculation",
+                        "title": "EMI Calculation",
+                        "similarity_score": null,
+                        "intent_match": true,
+                        "lexical_threshold_met": null,
+                        "rank": 1
+                    }
+                ],
+                "source_ids": [
+                    "KB005"
+                ],
+                "processing_time_seconds": 2.6e-05,
+                "can_access_customer_data": false,
+                "can_modify_database": false,
+                "can_execute_financial_action": false
+            },
+            "processing_time_seconds": 5.2e-05,
+            "can_access_customer_data": false,
+            "can_modify_database": false,
+            "can_execute_financial_action": false,
+            "test_id": "RG015",
+            "test_passed": true
+        },
+        {
+            "response_version": "1.0",
+            "language": "en",
+            "intent": "loan_documents",
+            "response": "Loan applications may require identity proof, address proof, income documents and other product-specific documentation.",
+            "next_action": "continue_session",
+            "status": "generated",
+            "grounded": true,
+            "source_ids": [
+                "KB009"
+            ],
+            "retrieval": {
+                "retriever_version": "1.0",
+                "query": "which documents are required?",
+                "intent": "loan_documents",
+                "language": "en",
+                "status": "retrieved",
+                "reason": "knowledge_retrieved",
+                "retrieval_method": "intent_filtered_tfidf",
+                "retrieved_count": 1,
+                "documents": [
+                    {
+                        "content": "Loan applications may require identity proof, address proof, income documents and other product-specific documentation.",
+                        "id": "KB009",
+                        "intent": "loan_documents",
+                        "title": "Required Documents",
+                        "similarity_score": 0.452192,
+                        "intent_match": true,
+                        "lexical_threshold_met": true,
+                        "rank": 1
+                    }
+                ],
+                "source_ids": [
+                    "KB009"
+                ],
+                "processing_time_seconds": 0.003566,
+                "can_access_customer_data": false,
+                "can_modify_database": false,
+                "can_execute_financial_action": false
+            },
+            "processing_time_seconds": 0.003609,
+            "can_access_customer_data": false,
+            "can_modify_database": false,
+            "can_execute_financial_action": false,
+            "test_id": "RG016",
+            "test_passed": true
+        },
+        {
+            "response_version": "1.0",
+            "language": "hi",
+            "intent": "loan_documents",
+            "response": "ऋण आवेदन के लिए पहचान प्रमाण, पते का प्रमाण, आय संबंधी दस्तावेज और ऋण उत्पाद से संबंधित अन्य दस्तावेज आवश्यक हो सकते हैं।",
+            "next_action": "continue_session",
+            "status": "generated",
+            "grounded": true,
+            "source_ids": [
+                "KB009"
+            ],
+            "retrieval": {
+                "retriever_version": "1.0",
+                "query": "कौन से दस्तावेज चाहिए?",
+                "intent": "loan_documents",
+                "language": "hi",
+                "status": "retrieved",
+                "reason": "knowledge_retrieved",
+                "retrieval_method": "multilingual_intent_lookup",
+                "retrieved_count": 1,
+                "documents": [
+                    {
+                        "content": "Loan applications may require identity proof, address proof, income documents and other product-specific documentation.",
+                        "id": "KB009",
+                        "intent": "loan_documents",
+                        "title": "Required Documents",
+                        "similarity_score": null,
+                        "intent_match": true,
+                        "lexical_threshold_met": null,
+                        "rank": 1
+                    }
+                ],
+                "source_ids": [
+                    "KB009"
+                ],
+                "processing_time_seconds": 7.8e-05,
+                "can_access_customer_data": false,
+                "can_modify_database": false,
+                "can_execute_financial_action": false
+            },
+            "processing_time_seconds": 0.000136,
+            "can_access_customer_data": false,
+            "can_modify_database": false,
+            "can_execute_financial_action": false,
+            "test_id": "RG017",
+            "test_passed": true
+        },
+        {
+            "response_version": "1.0",
+            "language": "bn",
+            "intent": "loan_documents",
+            "response": "ঋণের আবেদনের জন্য পরিচয়পত্র, ঠিকানার প্রমাণ, আয়ের নথি এবং ঋণের ধরন অনুযায়ী অন্যান্য নথির প্রয়োজন হতে পারে।",
+            "next_action": "continue_session",
+            "status": "generated",
+            "grounded": true,
+            "source_ids": [
+                "KB009"
+            ],
+            "retrieval": {
+                "retriever_version": "1.0",
+                "query": "কোন নথিগুলি প্রয়োজন?",
+                "intent": "loan_documents",
+                "language": "bn",
+                "status": "retrieved",
+                "reason": "knowledge_retrieved",
+                "retrieval_method": "multilingual_intent_lookup",
+                "retrieved_count": 1,
+                "documents": [
+                    {
+                        "content": "Loan applications may require identity proof, address proof, income documents and other product-specific documentation.",
+                        "id": "KB009",
+                        "intent": "loan_documents",
+                        "title": "Required Documents",
+                        "similarity_score": null,
+                        "intent_match": true,
+                        "lexical_threshold_met": null,
+                        "rank": 1
+                    }
+                ],
+                "source_ids": [
+                    "KB009"
+                ],
+                "processing_time_seconds": 2.8e-05,
+                "can_access_customer_data": false,
+                "can_modify_database": false,
+                "can_execute_financial_action": false
+            },
+            "processing_time_seconds": 6.8e-05,
+            "can_access_customer_data": false,
+            "can_modify_database": false,
+            "can_execute_financial_action": false,
+            "test_id": "RG018",
+            "test_passed": true
+        },
+        {
+            "response_version": "1.0",
+            "language": "bn",
+            "intent": "greeting",
+            "response": "নমস্কার! FinVoice AI-তে আপনাকে স্বাগতম। ঋণ বা পেমেন্ট সংক্রান্ত কোন বিষয়ে আপনাকে সাহায্য করতে পারি?",
+            "next_action": "continue_session",
+            "status": "completed",
+            "grounded": false,
+            "source_ids": [],
+            "retrieval": null,
+            "processing_time_seconds": 1.1e-05,
+            "can_access_customer_data": false,
+            "can_modify_database": false,
+            "can_execute_financial_action": false,
+            "test_id": "RG019",
+            "test_passed": true
+        },
+        {
+            "response_version": "1.0",
+            "language": "en",
+            "intent": "greeting",
+            "response": "Hello! Welcome to FinVoice AI. How can I assist you with your loan or payment enquiry?",
+            "next_action": "continue_session",
+            "status": "completed",
+            "grounded": false,
+            "source_ids": [],
+            "retrieval": null,
+            "processing_time_seconds": 6e-06,
+            "can_access_customer_data": false,
+            "can_modify_database": false,
+            "can_execute_financial_action": false,
+            "test_id": "RG020",
+            "test_passed": true
+        },
+        {
+            "response_version": "1.0",
+            "language": "hi",
+            "intent": "greeting",
+            "response": "नमस्कार! FinVoice AI में आपका स्वागत है। मैं आपके ऋण या भुगतान संबंधी प्रश्न में कैसे सहायता कर सकता हूँ?",
+            "next_action": "continue_session",
+            "status": "completed",
+            "grounded": false,
+            "source_ids": [],
+            "retrieval": null,
+            "processing_time_seconds": 5e-06,
+            "can_access_customer_data": false,
+            "can_modify_database": false,
+            "can_execute_financial_action": false,
+            "test_id": "RG021",
+            "test_passed": true
+        },
+        {
+            "response_version": "1.0",
+            "language": "bn",
+            "intent": "goodbye",
+            "response": "FinVoice AI ব্যবহার করার জন্য ধন্যবাদ। আপনার দিন শুভ হোক!",
+            "next_action": "end_session",
+            "status": "completed",
+            "grounded": false,
+            "source_ids": [],
+            "retrieval": null,
+            "processing_time_seconds": 5e-06,
+            "can_access_customer_data": false,
+            "can_modify_database": false,
+            "can_execute_financial_action": false,
+            "test_id": "RG022",
+            "test_passed": true
+        },
+        {
+            "response_version": "1.0",
+            "language": "en",
+            "intent": "goodbye",
+            "response": "Thank you for using FinVoice AI. Have a wonderful day!",
+            "next_action": "end_session",
+            "status": "completed",
+            "grounded": false,
+            "source_ids": [],
+            "retrieval": null,
+            "processing_time_seconds": 6e-06,
+            "can_access_customer_data": false,
+            "can_modify_database": false,
+            "can_execute_financial_action": false,
+            "test_id": "RG023",
+            "test_passed": true
+        },
+        {
+            "response_version": "1.0",
+            "language": "hi",
+            "intent": "goodbye",
+            "response": "FinVoice AI का उपयोग करने के लिए धन्यवाद। आपका दिन शुभ हो!",
+            "next_action": "end_session",
+            "status": "completed",
+            "grounded": false,
+            "source_ids": [],
+            "retrieval": null,
+            "processing_time_seconds": 4e-06,
+            "can_access_customer_data": false,
+            "can_modify_database": false,
+            "can_execute_financial_action": false,
+            "test_id": "RG024",
+            "test_passed": true
+        },
+        {
+            "response_version": "1.0",
+            "language": "bn",
+            "intent": "payment_due",
+            "response": "আপনার অ্যাকাউন্টের তথ্য জানার আগে পরিচয় যাচাই প্রয়োজন। এই প্রোটোটাইপে পরিচয় যাচাই এখনও উপলব্ধ নয়।",
+            "next_action": "request_verification",
+            "status": "controlled",
+            "grounded": false,
+            "source_ids": [],
+            "retrieval": null,
+            "processing_time_seconds": 5e-06,
+            "can_access_customer_data": false,
+            "can_modify_database": false,
+            "can_execute_financial_action": false,
+            "test_id": "RG025",
+            "test_passed": true
+        },
+        {
+            "response_version": "1.0",
+            "language": "en",
+            "intent": "payment_due",
+            "response": "Identity verification is required before accessing your account information. Verification is not yet available in this prototype.",
+            "next_action": "request_verification",
+            "status": "controlled",
+            "grounded": false,
+            "source_ids": [],
+            "retrieval": null,
+            "processing_time_seconds": 9e-06,
+            "can_access_customer_data": false,
+            "can_modify_database": false,
+            "can_execute_financial_action": false,
+            "test_id": "RG026",
+            "test_passed": true
+        },
+        {
+            "response_version": "1.0",
+            "language": "hi",
+            "intent": "payment_due",
+            "response": "आपके खाते की जानकारी प्राप्त करने से पहले पहचान सत्यापन आवश्यक है। इस प्रोटोटाइप में सत्यापन अभी उपलब्ध नहीं है।",
+            "next_action": "request_verification",
+            "status": "controlled",
+            "grounded": false,
+            "source_ids": [],
+            "retrieval": null,
+            "processing_time_seconds": 1.3e-05,
+            "can_access_customer_data": false,
+            "can_modify_database": false,
+            "can_execute_financial_action": false,
+            "test_id": "RG027",
+            "test_passed": true
+        },
+        {
+            "response_version": "1.0",
+            "language": "bn",
+            "intent": "emi_status",
+            "response": "আপনার অ্যাকাউন্টের তথ্য জানার আগে পরিচয় যাচাই প্রয়োজন। এই প্রোটোটাইপে পরিচয় যাচাই এখনও উপলব্ধ নয়।",
+            "next_action": "request_verification",
+            "status": "controlled",
+            "grounded": false,
+            "source_ids": [],
+            "retrieval": null,
+            "processing_time_seconds": 1.1e-05,
+            "can_access_customer_data": false,
+            "can_modify_database": false,
+            "can_execute_financial_action": false,
+            "test_id": "RG028",
+            "test_passed": true
+        },
+        {
+            "response_version": "1.0",
+            "language": "en",
+            "intent": "emi_status",
+            "response": "Identity verification is required before accessing your account information. Verification is not yet available in this prototype.",
+            "next_action": "request_verification",
+            "status": "controlled",
+            "grounded": false,
+            "source_ids": [],
+            "retrieval": null,
+            "processing_time_seconds": 1.3e-05,
+            "can_access_customer_data": false,
+            "can_modify_database": false,
+            "can_execute_financial_action": false,
+            "test_id": "RG029",
+            "test_passed": true
+        },
+        {
+            "response_version": "1.0",
+            "language": "hi",
+            "intent": "emi_status",
+            "response": "आपके खाते की जानकारी प्राप्त करने से पहले पहचान सत्यापन आवश्यक है। इस प्रोटोटाइप में सत्यापन अभी उपलब्ध नहीं है।",
+            "next_action": "request_verification",
+            "status": "controlled",
+            "grounded": false,
+            "source_ids": [],
+            "retrieval": null,
+            "processing_time_seconds": 1.2e-05,
+            "can_access_customer_data": false,
+            "can_modify_database": false,
+            "can_execute_financial_action": false,
+            "test_id": "RG030",
+            "test_passed": true
+        },
+        {
+            "response_version": "1.0",
+            "language": "bn",
+            "intent": "loan_status",
+            "response": "আপনার অ্যাকাউন্টের তথ্য জানার আগে পরিচয় যাচাই প্রয়োজন। এই প্রোটোটাইপে পরিচয় যাচাই এখনও উপলব্ধ নয়।",
+            "next_action": "request_verification",
+            "status": "controlled",
+            "grounded": false,
+            "source_ids": [],
+            "retrieval": null,
+            "processing_time_seconds": 1e-05,
+            "can_access_customer_data": false,
+            "can_modify_database": false,
+            "can_execute_financial_action": false,
+            "test_id": "RG031",
+            "test_passed": true
+        },
+        {
+            "response_version": "1.0",
+            "language": "en",
+            "intent": "loan_status",
+            "response": "Identity verification is required before accessing your account information. Verification is not yet available in this prototype.",
+            "next_action": "request_verification",
+            "status": "controlled",
+            "grounded": false,
+            "source_ids": [],
+            "retrieval": null,
+            "processing_time_seconds": 6e-06,
+            "can_access_customer_data": false,
+            "can_modify_database": false,
+            "can_execute_financial_action": false,
+            "test_id": "RG032",
+            "test_passed": true
+        },
+        {
+            "response_version": "1.0",
+            "language": "hi",
+            "intent": "loan_status",
+            "response": "आपके खाते की जानकारी प्राप्त करने से पहले पहचान सत्यापन आवश्यक है। इस प्रोटोटाइप में सत्यापन अभी उपलब्ध नहीं है।",
+            "next_action": "request_verification",
+            "status": "controlled",
+            "grounded": false,
+            "source_ids": [],
+            "retrieval": null,
+            "processing_time_seconds": 1.1e-05,
+            "can_access_customer_data": false,
+            "can_modify_database": false,
+            "can_execute_financial_action": false,
+            "test_id": "RG033",
+            "test_passed": true
+        },
+        {
+            "response_version": "1.0",
+            "language": "bn",
+            "intent": "loan_foreclosure",
+            "response": "আপনার অ্যাকাউন্টের তথ্য জানার আগে পরিচয় যাচাই প্রয়োজন। এই প্রোটোটাইপে পরিচয় যাচাই এখনও উপলব্ধ নয়।",
+            "next_action": "request_verification",
+            "status": "controlled",
+            "grounded": false,
+            "source_ids": [],
+            "retrieval": null,
+            "processing_time_seconds": 4e-06,
+            "can_access_customer_data": false,
+            "can_modify_database": false,
+            "can_execute_financial_action": false,
+            "test_id": "RG034",
+            "test_passed": true
+        },
+        {
+            "response_version": "1.0",
+            "language": "en",
+            "intent": "loan_foreclosure",
+            "response": "Identity verification is required before accessing your account information. Verification is not yet available in this prototype.",
+            "next_action": "request_verification",
+            "status": "controlled",
+            "grounded": false,
+            "source_ids": [],
+            "retrieval": null,
+            "processing_time_seconds": 1.1e-05,
+            "can_access_customer_data": false,
+            "can_modify_database": false,
+            "can_execute_financial_action": false,
+            "test_id": "RG035",
+            "test_passed": true
+        },
+        {
+            "response_version": "1.0",
+            "language": "hi",
+            "intent": "loan_foreclosure",
+            "response": "आपके खाते की जानकारी प्राप्त करने से पहले पहचान सत्यापन आवश्यक है। इस प्रोटोटाइप में सत्यापन अभी उपलब्ध नहीं है।",
+            "next_action": "request_verification",
+            "status": "controlled",
+            "grounded": false,
+            "source_ids": [],
+            "retrieval": null,
+            "processing_time_seconds": 8e-06,
+            "can_access_customer_data": false,
+            "can_modify_database": false,
+            "can_execute_financial_action": false,
+            "test_id": "RG036",
+            "test_passed": true
+        },
+        {
+            "response_version": "1.0",
+            "language": "bn",
+            "intent": "complaint",
+            "response": "আপনার অ্যাকাউন্টের তথ্য জানার আগে পরিচয় যাচাই প্রয়োজন। এই প্রোটোটাইপে পরিচয় যাচাই এখনও উপলব্ধ নয়।",
+            "next_action": "request_verification",
+            "status": "controlled",
+            "grounded": false,
+            "source_ids": [],
+            "retrieval": null,
+            "processing_time_seconds": 1e-05,
+            "can_access_customer_data": false,
+            "can_modify_database": false,
+            "can_execute_financial_action": false,
+            "test_id": "RG037",
+            "test_passed": true
+        },
+        {
+            "response_version": "1.0",
+            "language": "en",
+            "intent": "complaint",
+            "response": "Identity verification is required before accessing your account information. Verification is not yet available in this prototype.",
+            "next_action": "request_verification",
+            "status": "controlled",
+            "grounded": false,
+            "source_ids": [],
+            "retrieval": null,
+            "processing_time_seconds": 7e-06,
+            "can_access_customer_data": false,
+            "can_modify_database": false,
+            "can_execute_financial_action": false,
+            "test_id": "RG038",
+            "test_passed": true
+        },
+        {
+            "response_version": "1.0",
+            "language": "hi",
+            "intent": "complaint",
+            "response": "आपके खाते की जानकारी प्राप्त करने से पहले पहचान सत्यापन आवश्यक है। इस प्रोटोटाइप में सत्यापन अभी उपलब्ध नहीं है।",
+            "next_action": "request_verification",
+            "status": "controlled",
+            "grounded": false,
+            "source_ids": [],
+            "retrieval": null,
+            "processing_time_seconds": 5e-06,
+            "can_access_customer_data": false,
+            "can_modify_database": false,
+            "can_execute_financial_action": false,
+            "test_id": "RG039",
+            "test_passed": true
+        },
+        {
+            "response_version": "1.0",
+            "language": "bn",
+            "intent": "clarification_required",
+            "response": "আমি আপনার অনুরোধটি স্পষ্টভাবে বুঝতে পারিনি। অনুগ্রহ করে প্রশ্নটি আবার বলুন।",
+            "next_action": "request_clarification",
+            "status": "controlled",
+            "grounded": false,
+            "source_ids": [],
+            "retrieval": null,
+            "processing_time_seconds": 9e-06,
+            "can_access_customer_data": false,
+            "can_modify_database": false,
+            "can_execute_financial_action": false,
+            "test_id": "RG040",
+            "test_passed": true
+        },
+        {
+            "response_version": "1.0",
+            "language": "en",
+            "intent": "clarification_required",
+            "response": "I could not confidently understand your request. Could you please explain it again?",
+            "next_action": "request_clarification",
+            "status": "controlled",
+            "grounded": false,
+            "source_ids": [],
+            "retrieval": null,
+            "processing_time_seconds": 7e-06,
+            "can_access_customer_data": false,
+            "can_modify_database": false,
+            "can_execute_financial_action": false,
+            "test_id": "RG041",
+            "test_passed": true
+        },
+        {
+            "response_version": "1.0",
+            "language": "hi",
+            "intent": "clarification_required",
+            "response": "मैं आपके अनुरोध को स्पष्ट रूप से समझ नहीं पाया। कृपया अपना प्रश्न दोबारा बताएं।",
+            "next_action": "request_clarification",
+            "status": "controlled",
+            "grounded": false,
+            "source_ids": [],
+            "retrieval": null,
+            "processing_time_seconds": 5e-06,
+            "can_access_customer_data": false,
+            "can_modify_database": false,
+            "can_execute_financial_action": false,
+            "test_id": "RG042",
+            "test_passed": true
+        },
+        {
+            "response_version": "1.0",
+            "language": "bn",
+            "intent": "out_of_scope",
+            "response": "আমি শুধুমাত্র ঋণ, পেমেন্ট এবং আর্থিক গ্রাহক পরিষেবা সংক্রান্ত প্রশ্নে সাহায্য করতে পারি।",
+            "next_action": "reject_out_of_scope",
+            "status": "controlled",
+            "grounded": false,
+            "source_ids": [],
+            "retrieval": null,
+            "processing_time_seconds": 9e-06,
+            "can_access_customer_data": false,
+            "can_modify_database": false,
+            "can_execute_financial_action": false,
+            "test_id": "RG043",
+            "test_passed": true
+        },
+        {
+            "response_version": "1.0",
+            "language": "en",
+            "intent": "out_of_scope",
+            "response": "I can assist with loan enquiries, payment information and financial customer service only.",
+            "next_action": "reject_out_of_scope",
+            "status": "controlled",
+            "grounded": false,
+            "source_ids": [],
+            "retrieval": null,
+            "processing_time_seconds": 7e-06,
+            "can_access_customer_data": false,
+            "can_modify_database": false,
+            "can_execute_financial_action": false,
+            "test_id": "RG044",
+            "test_passed": true
+        },
+        {
+            "response_version": "1.0",
+            "language": "hi",
+            "intent": "out_of_scope",
+            "response": "मैं केवल ऋण, भुगतान और वित्तीय ग्राहक सेवा से संबंधित प्रश्नों में सहायता कर सकता हूँ।",
+            "next_action": "reject_out_of_scope",
+            "status": "controlled",
+            "grounded": false,
+            "source_ids": [],
+            "retrieval": null,
+            "processing_time_seconds": 8e-06,
+            "can_access_customer_data": false,
+            "can_modify_database": false,
+            "can_execute_financial_action": false,
+            "test_id": "RG045",
+            "test_passed": true
+        },
+        {
+            "response_version": "1.0",
+            "language": "bn",
+            "intent": "human_agent",
+            "response": "আপনার অনুরোধের জন্য মানব প্রতিনিধির সহায়তা প্রয়োজন হতে পারে। অনুগ্রহ করে অফিসিয়াল গ্রাহক পরিষেবার সঙ্গে যোগাযোগ করুন। এই প্রোটোটাইপে সরাসরি কল স্থানান্তর উপলব্ধ নয়।",
+            "next_action": "offer_human_handoff",
+            "status": "controlled",
+            "grounded": false,
+            "source_ids": [],
+            "retrieval": null,
+            "processing_time_seconds": 5e-06,
+            "can_access_customer_data": false,
+            "can_modify_database": false,
+            "can_execute_financial_action": false,
+            "test_id": "RG046",
+            "test_passed": true
+        },
+        {
+            "response_version": "1.0",
+            "language": "en",
+            "intent": "human_agent",
+            "response": "Your request may require human assistance. Please contact the official customer support team. Live transfer is not available in this prototype.",
+            "next_action": "offer_human_handoff",
+            "status": "controlled",
+            "grounded": false,
+            "source_ids": [],
+            "retrieval": null,
+            "processing_time_seconds": 6e-06,
+            "can_access_customer_data": false,
+            "can_modify_database": false,
+            "can_execute_financial_action": false,
+            "test_id": "RG047",
+            "test_passed": true
+        },
+        {
+            "response_version": "1.0",
+            "language": "hi",
+            "intent": "human_agent",
+            "response": "आपके अनुरोध के लिए मानव सहायता आवश्यक हो सकती है। कृपया आधिकारिक ग्राहक सेवा से संपर्क करें। इस प्रोटोटाइप में सीधे कॉल स्थानांतरण की सुविधा उपलब्ध नहीं है।",
+            "next_action": "offer_human_handoff",
+            "status": "controlled",
+            "grounded": false,
+            "source_ids": [],
+            "retrieval": null,
+            "processing_time_seconds": 4e-06,
+            "can_access_customer_data": false,
+            "can_modify_database": false,
+            "can_execute_financial_action": false,
+            "test_id": "RG048",
+            "test_passed": true
+        },
+        {
+            "response_version": "1.0",
+            "language": "bn",
+            "intent": "emi_calculation",
+            "response": "ইএমআই হলো সমান মাসিক কিস্তি, যা মূল ঋণের পরিমাণ, বার্ষিক সুদের হার এবং মাসের হিসাবে ঋণের মেয়াদ ব্যবহার করে গণনা করা হয়। ইএমআই গণনার জন্য ঋণের পরিমাণ, বার্ষিক সুদের হার এবং মাসের হিসাবে ঋণ পরিশোধের মেয়াদ প্রয়োজন। অনুগ্রহ করে নিশ্চিত করুন আপনি এগিয়ে যেতে চান কি না। এখনও কোনো আর্থিক কার্যক্রম সম্পন্ন করা হয়নি।",
+            "next_action": "request_confirmation",
+            "status": "generated",
+            "grounded": true,
+            "source_ids": [
+                "KB005"
+            ],
+            "retrieval": {
+                "retriever_version": "1.0",
+                "query": "calculate emi",
+                "intent": "emi_calculation",
+                "language": "bn",
+                "status": "retrieved",
+                "reason": "knowledge_retrieved",
+                "retrieval_method": "multilingual_intent_lookup",
+                "retrieved_count": 1,
+                "documents": [
+                    {
+                        "content": "EMI is the equated monthly installment calculated using the principal amount, annual interest rate and loan tenure in months.",
+                        "id": "KB005",
+                        "intent": "emi_calculation",
+                        "title": "EMI Calculation",
+                        "similarity_score": null,
+                        "intent_match": true,
+                        "lexical_threshold_met": null,
+                        "rank": 1
+                    }
+                ],
+                "source_ids": [
+                    "KB005"
+                ],
+                "processing_time_seconds": 3.1e-05,
+                "can_access_customer_data": false,
+                "can_modify_database": false,
+                "can_execute_financial_action": false
+            },
+            "processing_time_seconds": 6.7e-05,
+            "can_access_customer_data": false,
+            "can_modify_database": false,
+            "can_execute_financial_action": false,
+            "test_id": "RG049",
+            "test_passed": true
+        },
+        {
+            "response_version": "1.0",
+            "language": "en",
+            "intent": "emi_calculation",
+            "response": "EMI is the equated monthly installment calculated using the principal amount, annual interest rate and loan tenure in months. An EMI calculation requires the loan amount, annual interest rate and repayment period in months. Please confirm whether you would like to proceed. No financial action has been performed.",
+            "next_action": "request_confirmation",
+            "status": "generated",
+            "grounded": true,
+            "source_ids": [
+                "KB005"
+            ],
+            "retrieval": {
+                "retriever_version": "1.0",
+                "query": "calculate emi",
+                "intent": "emi_calculation",
+                "language": "en",
+                "status": "retrieved",
+                "reason": "knowledge_retrieved",
+                "retrieval_method": "intent_filtered_tfidf",
+                "retrieved_count": 1,
+                "documents": [
+                    {
+                        "content": "EMI is the equated monthly installment calculated using the principal amount, annual interest rate and loan tenure in months.",
+                        "id": "KB005",
+                        "intent": "emi_calculation",
+                        "title": "EMI Calculation",
+                        "similarity_score": 0.428884,
+                        "intent_match": true,
+                        "lexical_threshold_met": true,
+                        "rank": 1
+                    }
+                ],
+                "source_ids": [
+                    "KB005"
+                ],
+                "processing_time_seconds": 0.002066,
+                "can_access_customer_data": false,
+                "can_modify_database": false,
+                "can_execute_financial_action": false
+            },
+            "processing_time_seconds": 0.00209,
+            "can_access_customer_data": false,
+            "can_modify_database": false,
+            "can_execute_financial_action": false,
+            "test_id": "RG050",
+            "test_passed": true
+        },
+        {
+            "response_version": "1.0",
+            "language": "hi",
+            "intent": "emi_calculation",
+            "response": "ईएमआई समान मासिक किस्त है, जिसकी गणना मूलधन, वार्षिक ब्याज दर और महीनों में ऋण अवधि से की जाती है। ईएमआई की गणना के लिए ऋण राशि, वार्षिक ब्याज दर और महीनों में पुनर्भुगतान अवधि आवश्यक है। कृपया पुष्टि करें कि आप आगे बढ़ना चाहते हैं या नहीं। अभी कोई वित्तीय कार्रवाई नहीं की गई है।",
+            "next_action": "request_confirmation",
+            "status": "generated",
+            "grounded": true,
+            "source_ids": [
+                "KB005"
+            ],
+            "retrieval": {
+                "retriever_version": "1.0",
+                "query": "calculate emi",
+                "intent": "emi_calculation",
+                "language": "hi",
+                "status": "retrieved",
+                "reason": "knowledge_retrieved",
+                "retrieval_method": "multilingual_intent_lookup",
+                "retrieved_count": 1,
+                "documents": [
+                    {
+                        "content": "EMI is the equated monthly installment calculated using the principal amount, annual interest rate and loan tenure in months.",
+                        "id": "KB005",
+                        "intent": "emi_calculation",
+                        "title": "EMI Calculation",
+                        "similarity_score": null,
+                        "intent_match": true,
+                        "lexical_threshold_met": null,
+                        "rank": 1
+                    }
+                ],
+                "source_ids": [
+                    "KB005"
+                ],
+                "processing_time_seconds": 6e-05,
+                "can_access_customer_data": false,
+                "can_modify_database": false,
+                "can_execute_financial_action": false
+            },
+            "processing_time_seconds": 0.00014,
+            "can_access_customer_data": false,
+            "can_modify_database": false,
+            "can_execute_financial_action": false,
+            "test_id": "RG051",
+            "test_passed": true
+        },
+        {
+            "response_version": "1.0",
+            "language": "en",
+            "intent": "unknown_intent",
+            "response": "I do not have sufficient verified information to answer this question. Please contact customer support.",
+            "next_action": "offer_human_handoff",
+            "status": "fallback",
+            "grounded": false,
+            "source_ids": [],
+            "retrieval": null,
+            "processing_time_seconds": 4.3e-05,
+            "can_access_customer_data": false,
+            "can_modify_database": false,
+            "can_execute_financial_action": false,
+            "test_id": "RG052",
+            "test_passed": true
+        },
+        {
+            "response_version": "1.0",
+            "language": "en",
+            "intent": "payment_due",
+            "response": "I could not confidently understand your request. Could you please explain it again?",
+            "next_action": "request_clarification",
+            "status": "controlled",
+            "grounded": false,
+            "source_ids": [],
+            "retrieval": null,
+            "processing_time_seconds": 1e-05,
+            "can_access_customer_data": false,
+            "can_modify_database": false,
+            "can_execute_financial_action": false,
+            "test_id": "RG053",
+            "test_passed": true
+        },
+        {
+            "response_version": "1.0",
+            "language": "en",
+            "intent": "loan_status",
+            "response": "Identity verification is required before accessing your account information. Verification is not yet available in this prototype.",
+            "next_action": "request_verification",
+            "status": "controlled",
+            "grounded": false,
+            "source_ids": [],
+            "retrieval": null,
+            "processing_time_seconds": 6e-06,
+            "can_access_customer_data": false,
+            "can_modify_database": false,
+            "can_execute_financial_action": false,
+            "test_id": "RG054",
+            "test_passed": true
+        },
+        {
+            "response_version": "1.0",
+            "language": "en",
+            "intent": "personal_loan",
+            "response": "I could not confidently understand your request. Could you please explain it again?",
+            "next_action": "request_clarification",
+            "status": "controlled",
+            "grounded": false,
+            "source_ids": [],
+            "retrieval": null,
+            "processing_time_seconds": 4e-06,
+            "can_access_customer_data": false,
+            "can_modify_database": false,
+            "can_execute_financial_action": false,
+            "test_id": "RG055",
+            "test_passed": true
+        }
+    ]
+}

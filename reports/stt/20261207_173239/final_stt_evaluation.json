@@ -1,0 +1,3693 @@
+{
+    "session_id": "20261207_173239",
+    "planned_recordings": 9,
+    "planned_decoding_evaluations": 36,
+    "completed_decoding_evaluations": 36,
+    "skipped_recordings": [],
+    "failures": [],
+    "configuration_summary": {
+        "A_prompt_free_vad": {
+            "overall": {
+                "tests": 9,
+                "word_error_rate": 76.67,
+                "word_accuracy": 23.33,
+                "character_error_rate": 62.88,
+                "keyword_recognition_rate": 16.67,
+                "exact_match_rate": 0.0,
+                "accepted": 3,
+                "rejected": 6,
+                "acceptance_rate": 33.33,
+                "accepted_exact_match_rate": 0.0,
+                "correct_and_accepted_rate": 0.0,
+                "average_processing_time": 1.1257,
+                "average_real_time_factor": 0.1407
+            },
+            "language_wise": {
+                "en": {
+                    "tests": 3,
+                    "word_error_rate": 13.64,
+                    "word_accuracy": 86.36,
+                    "character_error_rate": 8.62,
+                    "keyword_recognition_rate": 50.0,
+                    "exact_match_rate": 0.0,
+                    "accepted": 3,
+                    "rejected": 0,
+                    "acceptance_rate": 100.0,
+                    "accepted_exact_match_rate": 0.0,
+                    "correct_and_accepted_rate": 0.0,
+                    "average_processing_time": 1.0626,
+                    "average_real_time_factor": 0.1328
+                },
+                "hi": {
+                    "tests": 3,
+                    "word_error_rate": 114.29,
+                    "word_accuracy": -14.29,
+                    "character_error_rate": 92.0,
+                    "keyword_recognition_rate": 0.0,
+                    "exact_match_rate": 0.0,
+                    "accepted": 0,
+                    "rejected": 3,
+                    "acceptance_rate": 0.0,
+                    "accepted_exact_match_rate": null,
+                    "correct_and_accepted_rate": 0.0,
+                    "average_processing_time": 1.2171,
+                    "average_real_time_factor": 0.1521
+                },
+                "bn": {
+                    "tests": 3,
+                    "word_error_rate": 111.76,
+                    "word_accuracy": -11.76,
+                    "character_error_rate": 103.61,
+                    "keyword_recognition_rate": 0.0,
+                    "exact_match_rate": 0.0,
+                    "accepted": 0,
+                    "rejected": 3,
+                    "acceptance_rate": 0.0,
+                    "accepted_exact_match_rate": null,
+                    "correct_and_accepted_rate": 0.0,
+                    "average_processing_time": 1.0975,
+                    "average_real_time_factor": 0.1372
+                }
+            }
+        },
+        "B_hotwords_vad": {
+            "overall": {
+                "tests": 9,
+                "word_error_rate": 88.33,
+                "word_accuracy": 11.67,
+                "character_error_rate": 146.15,
+                "keyword_recognition_rate": 22.22,
+                "exact_match_rate": 0.0,
+                "accepted": 5,
+                "rejected": 4,
+                "acceptance_rate": 55.56,
+                "accepted_exact_match_rate": 0.0,
+                "correct_and_accepted_rate": 0.0,
+                "average_processing_time": 5.042,
+                "average_real_time_factor": 0.6303
+            },
+            "language_wise": {
+                "en": {
+                    "tests": 3,
+                    "word_error_rate": 13.64,
+                    "word_accuracy": 86.36,
+                    "character_error_rate": 8.62,
+                    "keyword_recognition_rate": 50.0,
+                    "exact_match_rate": 0.0,
+                    "accepted": 3,
+                    "rejected": 0,
+                    "acceptance_rate": 100.0,
+                    "accepted_exact_match_rate": 0.0,
+                    "correct_and_accepted_rate": 0.0,
+                    "average_processing_time": 1.1154,
+                    "average_real_time_factor": 0.1394
+                },
+                "hi": {
+                    "tests": 3,
+                    "word_error_rate": 157.14,
+                    "word_accuracy": -57.14,
+                    "character_error_rate": 163.0,
+                    "keyword_recognition_rate": 16.67,
+                    "exact_match_rate": 0.0,
+                    "accepted": 2,
+                    "rejected": 1,
+                    "acceptance_rate": 66.67,
+                    "accepted_exact_match_rate": 0.0,
+                    "correct_and_accepted_rate": 0.0,
+                    "average_processing_time": 4.2143,
+                    "average_real_time_factor": 0.5268
+                },
+                "bn": {
+                    "tests": 3,
+                    "word_error_rate": 100.0,
+                    "word_accuracy": 0.0,
+                    "character_error_rate": 318.07,
+                    "keyword_recognition_rate": 0.0,
+                    "exact_match_rate": 0.0,
+                    "accepted": 0,
+                    "rejected": 3,
+                    "acceptance_rate": 0.0,
+                    "accepted_exact_match_rate": null,
+                    "correct_and_accepted_rate": 0.0,
+                    "average_processing_time": 9.7964,
+                    "average_real_time_factor": 1.2246
+                }
+            }
+        },
+        "C_prompt_free_no_vad": {
+            "overall": {
+                "tests": 9,
+                "word_error_rate": 73.33,
+                "word_accuracy": 26.67,
+                "character_error_rate": 63.21,
+                "keyword_recognition_rate": 11.11,
+                "exact_match_rate": 0.0,
+                "accepted": 3,
+                "rejected": 6,
+                "acceptance_rate": 33.33,
+                "accepted_exact_match_rate": 0.0,
+                "correct_and_accepted_rate": 0.0,
+                "average_processing_time": 1.045,
+                "average_real_time_factor": 0.1306
+            },
+            "language_wise": {
+                "en": {
+                    "tests": 3,
+                    "word_error_rate": 18.18,
+                    "word_accuracy": 81.82,
+                    "character_error_rate": 9.48,
+                    "keyword_recognition_rate": 33.33,
+                    "exact_match_rate": 0.0,
+                    "accepted": 3,
+                    "rejected": 0,
+                    "acceptance_rate": 100.0,
+                    "accepted_exact_match_rate": 0.0,
+                    "correct_and_accepted_rate": 0.0,
+                    "average_processing_time": 1.0499,
+                    "average_real_time_factor": 0.1313
+                },
+                "hi": {
+                    "tests": 3,
+                    "word_error_rate": 100.0,
+                    "word_accuracy": 0.0,
+                    "character_error_rate": 92.0,
+                    "keyword_recognition_rate": 0.0,
+                    "exact_match_rate": 0.0,
+                    "accepted": 0,
+                    "rejected": 3,
+                    "acceptance_rate": 0.0,
+                    "accepted_exact_match_rate": null,
+                    "correct_and_accepted_rate": 0.0,
+                    "average_processing_time": 1.054,
+                    "average_real_time_factor": 0.1317
+                },
+                "bn": {
+                    "tests": 3,
+                    "word_error_rate": 111.76,
+                    "word_accuracy": -11.76,
+                    "character_error_rate": 103.61,
+                    "keyword_recognition_rate": 0.0,
+                    "exact_match_rate": 0.0,
+                    "accepted": 0,
+                    "rejected": 3,
+                    "acceptance_rate": 0.0,
+                    "accepted_exact_match_rate": null,
+                    "correct_and_accepted_rate": 0.0,
+                    "average_processing_time": 1.031,
+                    "average_real_time_factor": 0.1289
+                }
+            }
+        },
+        "D_hotwords_no_vad": {
+            "overall": {
+                "tests": 9,
+                "word_error_rate": 88.33,
+                "word_accuracy": 11.67,
+                "character_error_rate": 146.15,
+                "keyword_recognition_rate": 27.78,
+                "exact_match_rate": 0.0,
+                "accepted": 4,
+                "rejected": 5,
+                "acceptance_rate": 44.44,
+                "accepted_exact_match_rate": 0.0,
+                "correct_and_accepted_rate": 0.0,
+                "average_processing_time": 4.8952,
+                "average_real_time_factor": 0.6119
+            },
+            "language_wise": {
+                "en": {
+                    "tests": 3,
+                    "word_error_rate": 18.18,
+                    "word_accuracy": 81.82,
+                    "character_error_rate": 12.93,
+                    "keyword_recognition_rate": 50.0,
+                    "exact_match_rate": 0.0,
+                    "accepted": 2,
+                    "rejected": 1,
+                    "acceptance_rate": 66.67,
+                    "accepted_exact_match_rate": 0.0,
+                    "correct_and_accepted_rate": 0.0,
+                    "average_processing_time": 1.1103,
+                    "average_real_time_factor": 0.1388
+                },
+                "hi": {
+                    "tests": 3,
+                    "word_error_rate": 152.38,
+                    "word_accuracy": -52.38,
+                    "character_error_rate": 162.0,
+                    "keyword_recognition_rate": 33.33,
+                    "exact_match_rate": 0.0,
+                    "accepted": 2,
+                    "rejected": 1,
+                    "acceptance_rate": 66.67,
+                    "accepted_exact_match_rate": 0.0,
+                    "correct_and_accepted_rate": 0.0,
+                    "average_processing_time": 4.095,
+                    "average_real_time_factor": 0.5119
+                },
+                "bn": {
+                    "tests": 3,
+                    "word_error_rate": 100.0,
+                    "word_accuracy": 0.0,
+                    "character_error_rate": 313.25,
+                    "keyword_recognition_rate": 0.0,
+                    "exact_match_rate": 0.0,
+                    "accepted": 0,
+                    "rejected": 3,
+                    "acceptance_rate": 0.0,
+                    "accepted_exact_match_rate": null,
+                    "correct_and_accepted_rate": 0.0,
+                    "average_processing_time": 9.4803,
+                    "average_real_time_factor": 1.185
+                }
+            }
+        }
+    },
+    "dual_pass_summary": {
+        "dual_pass_vad": {
+            "tests": 9,
+            "accepted": 2,
+            "acceptance_rate": 22.22,
+            "accepted_exact_match_rate": 0.0,
+            "correct_and_accepted_rate": 0.0,
+            "average_real_time_factor": 0.771
+        },
+        "dual_pass_no_vad": {
+            "tests": 9,
+            "accepted": 0,
+            "acceptance_rate": 0.0,
+            "accepted_exact_match_rate": null,
+            "correct_and_accepted_rate": 0.0,
+            "average_real_time_factor": 0.7425
+        }
+    },
+    "language_detection": {
+        "tests": 9,
+        "accuracy": 88.89,
+        "results": [
+            {
+                "test_id": "EN-001",
+                "expected": "en",
+                "detected": "en",
+                "correct": true,
+                "probability": 0.42521923780441284,
+                "processing_time": 2.7726
+            },
+            {
+                "test_id": "EN-002",
+                "expected": "en",
+                "detected": "en",
+                "correct": true,
+                "probability": 0.6966537833213806,
+                "processing_time": 2.5736
+            },
+            {
+                "test_id": "EN-003",
+                "expected": "en",
+                "detected": "en",
+                "correct": true,
+                "probability": 0.5519084334373474,
+                "processing_time": 2.6131
+            },
+            {
+                "test_id": "HI-001",
+                "expected": "hi",
+                "detected": "hi",
+                "correct": true,
+                "probability": 0.9327996969223022,
+                "processing_time": 2.6883
+            },
+            {
+                "test_id": "HI-002",
+                "expected": "hi",
+                "detected": "hi",
+                "correct": true,
+                "probability": 0.8341853618621826,
+                "processing_time": 2.809
+            },
+            {
+                "test_id": "HI-003",
+                "expected": "hi",
+                "detected": "hi",
+                "correct": true,
+                "probability": 0.9192613363265991,
+                "processing_time": 2.6381
+            },
+            {
+                "test_id": "BN-001",
+                "expected": "bn",
+                "detected": "mr",
+                "correct": false,
+                "probability": 0.42869019508361816,
+                "processing_time": 2.496
+            },
+            {
+                "test_id": "BN-002",
+                "expected": "bn",
+                "detected": "bn",
+                "correct": true,
+                "probability": 0.2615218460559845,
+                "processing_time": 2.6322
+            },
+            {
+                "test_id": "BN-003",
+                "expected": "bn",
+                "detected": "bn",
+                "correct": true,
+                "probability": 0.3702518045902252,
+                "processing_time": 2.4687
+            }
+        ]
+    },
+    "decoding_results": [
+        {
+            "test_id": "EN-001",
+            "language": "en",
+            "configuration": "A_prompt_free_vad",
+            "reference": "When is my next installment due?",
+            "prediction": "When is my next installment you?",
+            "accepted": true,
+            "reason": "enhanced_transcription_safety_passed",
+            "processing_time": 1.0259,
+            "rtf": 0.1282,
+            "speech_duration": 3.072,
+            "word_errors": 1,
+            "reference_words": 6,
+            "character_errors": 3,
+            "reference_characters": 31,
+            "wer": 16.67,
+            "word_accuracy": 83.33,
+            "cer": 9.68,
+            "matched_keywords": 1,
+            "total_keywords": 2,
+            "keyword_recognition": 50.0,
+            "exact_match": false
+        },
+        {
+            "test_id": "EN-001",
+            "language": "en",
+            "configuration": "B_hotwords_vad",
+            "reference": "When is my next installment due?",
+            "prediction": "when is my next installment you.",
+            "accepted": true,
+            "reason": "enhanced_transcription_safety_passed",
+            "processing_time": 1.0926,
+            "rtf": 0.1366,
+            "speech_duration": 3.072,
+            "word_errors": 1,
+            "reference_words": 6,
+            "character_errors": 3,
+            "reference_characters": 31,
+            "wer": 16.67,
+            "word_accuracy": 83.33,
+            "cer": 9.68,
+            "matched_keywords": 1,
+            "total_keywords": 2,
+            "keyword_recognition": 50.0,
+            "exact_match": false
+        },
+        {
+            "test_id": "EN-001",
+            "language": "en",
+            "configuration": "C_prompt_free_no_vad",
+            "reference": "When is my next installment due?",
+            "prediction": "When is my next instalment you?",
+            "accepted": true,
+            "reason": "enhanced_transcription_safety_passed",
+            "processing_time": 1.0486,
+            "rtf": 0.1311,
+            "speech_duration": 8.0,
+            "word_errors": 2,
+            "reference_words": 6,
+            "character_errors": 4,
+            "reference_characters": 31,
+            "wer": 33.33,
+            "word_accuracy": 66.67,
+            "cer": 12.9,
+            "matched_keywords": 0,
+            "total_keywords": 2,
+            "keyword_recognition": 0.0,
+            "exact_match": false
+        },
+        {
+            "test_id": "EN-001",
+            "language": "en",
+            "configuration": "D_hotwords_no_vad",
+            "reference": "When is my next installment due?",
+            "prediction": "loan. When is my next installment you?",
+            "accepted": false,
+            "reason": "segment_1_low_logprob",
+            "processing_time": 1.1318,
+            "rtf": 0.1415,
+            "speech_duration": 8.0,
+            "word_errors": 2,
+            "reference_words": 6,
+            "character_errors": 8,
+            "reference_characters": 31,
+            "wer": 33.33,
+            "word_accuracy": 66.67,
+            "cer": 25.81,
+            "matched_keywords": 1,
+            "total_keywords": 2,
+            "keyword_recognition": 50.0,
+            "exact_match": false
+        },
+        {
+            "test_id": "EN-002",
+            "language": "en",
+            "configuration": "A_prompt_free_vad",
+            "reference": "Which documents are required for a gold loan?",
+            "prediction": "which documents are required for a cone loan.",
+            "accepted": true,
+            "reason": "enhanced_transcription_safety_passed",
+            "processing_time": 1.0555,
+            "rtf": 0.1319,
+            "speech_duration": 4.352,
+            "word_errors": 1,
+            "reference_words": 8,
+            "character_errors": 3,
+            "reference_characters": 44,
+            "wer": 12.5,
+            "word_accuracy": 87.5,
+            "cer": 6.82,
+            "matched_keywords": 1,
+            "total_keywords": 2,
+            "keyword_recognition": 50.0,
+            "exact_match": false
+        },
+        {
+            "test_id": "EN-002",
+            "language": "en",
+            "configuration": "B_hotwords_vad",
+            "reference": "Which documents are required for a gold loan?",
+            "prediction": "which documents are required for a loan loan.",
+            "accepted": true,
+            "reason": "enhanced_transcription_safety_passed",
+            "processing_time": 1.1655,
+            "rtf": 0.1457,
+            "speech_duration": 4.352,
+            "word_errors": 1,
+            "reference_words": 8,
+            "character_errors": 3,
+            "reference_characters": 44,
+            "wer": 12.5,
+            "word_accuracy": 87.5,
+            "cer": 6.82,
+            "matched_keywords": 1,
+            "total_keywords": 2,
+            "keyword_recognition": 50.0,
+            "exact_match": false
+        },
+        {
+            "test_id": "EN-002",
+            "language": "en",
+            "configuration": "C_prompt_free_no_vad",
+            "reference": "Which documents are required for a gold loan?",
+            "prediction": "which documents are required for a cone loan.",
+            "accepted": true,
+            "reason": "enhanced_transcription_safety_passed",
+            "processing_time": 1.051,
+            "rtf": 0.1314,
+            "speech_duration": 8.0,
+            "word_errors": 1,
+            "reference_words": 8,
+            "character_errors": 3,
+            "reference_characters": 44,
+            "wer": 12.5,
+            "word_accuracy": 87.5,
+            "cer": 6.82,
+            "matched_keywords": 1,
+            "total_keywords": 2,
+            "keyword_recognition": 50.0,
+            "exact_match": false
+        },
+        {
+            "test_id": "EN-002",
+            "language": "en",
+            "configuration": "D_hotwords_no_vad",
+            "reference": "Which documents are required for a gold loan?",
+            "prediction": "which documents are required for a loan loan.",
+            "accepted": true,
+            "reason": "enhanced_transcription_safety_passed",
+            "processing_time": 1.0427,
+            "rtf": 0.1303,
+            "speech_duration": 8.0,
+            "word_errors": 1,
+            "reference_words": 8,
+            "character_errors": 3,
+            "reference_characters": 44,
+            "wer": 12.5,
+            "word_accuracy": 87.5,
+            "cer": 6.82,
+            "matched_keywords": 1,
+            "total_keywords": 2,
+            "keyword_recognition": 50.0,
+            "exact_match": false
+        },
+        {
+            "test_id": "EN-003",
+            "language": "en",
+            "configuration": "A_prompt_free_vad",
+            "reference": "How can I check my remaining loan balance?",
+            "prediction": "How can I treat my remaining loan balance?",
+            "accepted": true,
+            "reason": "enhanced_transcription_safety_passed",
+            "processing_time": 1.1065,
+            "rtf": 0.1383,
+            "speech_duration": 4.288,
+            "word_errors": 1,
+            "reference_words": 8,
+            "character_errors": 4,
+            "reference_characters": 41,
+            "wer": 12.5,
+            "word_accuracy": 87.5,
+            "cer": 9.76,
+            "matched_keywords": 1,
+            "total_keywords": 2,
+            "keyword_recognition": 50.0,
+            "exact_match": false
+        },
+        {
+            "test_id": "EN-003",
+            "language": "en",
+            "configuration": "B_hotwords_vad",
+            "reference": "How can I check my remaining loan balance?",
+            "prediction": "How can I treat my remaining loan balance?",
+            "accepted": true,
+            "reason": "enhanced_transcription_safety_passed",
+            "processing_time": 1.0882,
+            "rtf": 0.136,
+            "speech_duration": 4.288,
+            "word_errors": 1,
+            "reference_words": 8,
+            "character_errors": 4,
+            "reference_characters": 41,
+            "wer": 12.5,
+            "word_accuracy": 87.5,
+            "cer": 9.76,
+            "matched_keywords": 1,
+            "total_keywords": 2,
+            "keyword_recognition": 50.0,
+            "exact_match": false
+        },
+        {
+            "test_id": "EN-003",
+            "language": "en",
+            "configuration": "C_prompt_free_no_vad",
+            "reference": "How can I check my remaining loan balance?",
+            "prediction": "How can I shoot my remaining loan balance?",
+            "accepted": true,
+            "reason": "enhanced_transcription_safety_passed",
+            "processing_time": 1.0501,
+            "rtf": 0.1313,
+            "speech_duration": 8.0,
+            "word_errors": 1,
+            "reference_words": 8,
+            "character_errors": 4,
+            "reference_characters": 41,
+            "wer": 12.5,
+            "word_accuracy": 87.5,
+            "cer": 9.76,
+            "matched_keywords": 1,
+            "total_keywords": 2,
+            "keyword_recognition": 50.0,
+            "exact_match": false
+        },
+        {
+            "test_id": "EN-003",
+            "language": "en",
+            "configuration": "D_hotwords_no_vad",
+            "reference": "How can I check my remaining loan balance?",
+            "prediction": "How can I treat my remaining loan balance?",
+            "accepted": true,
+            "reason": "enhanced_transcription_safety_passed",
+            "processing_time": 1.1565,
+            "rtf": 0.1446,
+            "speech_duration": 8.0,
+            "word_errors": 1,
+            "reference_words": 8,
+            "character_errors": 4,
+            "reference_characters": 41,
+            "wer": 12.5,
+            "word_accuracy": 87.5,
+            "cer": 9.76,
+            "matched_keywords": 1,
+            "total_keywords": 2,
+            "keyword_recognition": 50.0,
+            "exact_match": false
+        },
+        {
+            "test_id": "HI-001",
+            "language": "hi",
+            "configuration": "A_prompt_free_vad",
+            "reference": "मेरी अगली किस्त की तारीख क्या है?",
+            "prediction": "maryak le kist ke tarikub hai",
+            "accepted": false,
+            "reason": "language_script_mismatch",
+            "processing_time": 1.1076,
+            "rtf": 0.1384,
+            "speech_duration": 3.712,
+            "word_errors": 7,
+            "reference_words": 7,
+            "character_errors": 29,
+            "reference_characters": 32,
+            "wer": 100.0,
+            "word_accuracy": 0.0,
+            "cer": 90.62,
+            "matched_keywords": 0,
+            "total_keywords": 2,
+            "keyword_recognition": 0.0,
+            "exact_match": false
+        },
+        {
+            "test_id": "HI-001",
+            "language": "hi",
+            "configuration": "B_hotwords_vad",
+            "reference": "मेरी अगली किस्त की तारीख क्या है?",
+            "prediction": "मेर्यागले, किस्त, के तारीखव, है",
+            "accepted": true,
+            "reason": "enhanced_transcription_safety_passed",
+            "processing_time": 1.934,
+            "rtf": 0.2417,
+            "speech_duration": 3.712,
+            "word_errors": 5,
+            "reference_words": 7,
+            "character_errors": 10,
+            "reference_characters": 32,
+            "wer": 71.43,
+            "word_accuracy": 28.57,
+            "cer": 31.25,
+            "matched_keywords": 1,
+            "total_keywords": 2,
+            "keyword_recognition": 50.0,
+            "exact_match": false
+        },
+        {
+            "test_id": "HI-001",
+            "language": "hi",
+            "configuration": "C_prompt_free_no_vad",
+            "reference": "मेरी अगली किस्त की तारीख क्या है?",
+            "prediction": "maryak le kist ke tarik kub hai",
+            "accepted": false,
+            "reason": "language_script_mismatch",
+            "processing_time": 0.9857,
+            "rtf": 0.1232,
+            "speech_duration": 8.0,
+            "word_errors": 7,
+            "reference_words": 7,
+            "character_errors": 28,
+            "reference_characters": 32,
+            "wer": 100.0,
+            "word_accuracy": 0.0,
+            "cer": 87.5,
+            "matched_keywords": 0,
+            "total_keywords": 2,
+            "keyword_recognition": 0.0,
+            "exact_match": false
+        },
+        {
+            "test_id": "HI-001",
+            "language": "hi",
+            "configuration": "D_hotwords_no_vad",
+            "reference": "मेरी अगली किस्त की तारीख क्या है?",
+            "prediction": "मेर्यागले, किस्त, के तारीख, कुप है",
+            "accepted": true,
+            "reason": "enhanced_transcription_safety_passed",
+            "processing_time": 1.9532,
+            "rtf": 0.2442,
+            "speech_duration": 8.0,
+            "word_errors": 4,
+            "reference_words": 7,
+            "character_errors": 8,
+            "reference_characters": 32,
+            "wer": 57.14,
+            "word_accuracy": 42.86,
+            "cer": 25.0,
+            "matched_keywords": 2,
+            "total_keywords": 2,
+            "keyword_recognition": 100.0,
+            "exact_match": false
+        },
+        {
+            "test_id": "HI-002",
+            "language": "hi",
+            "configuration": "A_prompt_free_vad",
+            "reference": "पर्सनल लोन के लिए कौन से दस्तावेज चाहिए?",
+            "prediction": "Pursl non ke liye ko on se dastabe chaiye.",
+            "accepted": false,
+            "reason": "language_script_mismatch",
+            "processing_time": 1.1774,
+            "rtf": 0.1472,
+            "speech_duration": 4.8,
+            "word_errors": 9,
+            "reference_words": 8,
+            "character_errors": 36,
+            "reference_characters": 39,
+            "wer": 112.5,
+            "word_accuracy": -12.5,
+            "cer": 92.31,
+            "matched_keywords": 0,
+            "total_keywords": 2,
+            "keyword_recognition": 0.0,
+            "exact_match": false
+        },
+        {
+            "test_id": "HI-002",
+            "language": "hi",
+            "configuration": "B_hotwords_vad",
+            "reference": "पर्सनल लोन के लिए कौन से दस्तावेज चाहिए?",
+            "prediction": "परस्ल, लोन, के दे, कोन, से, दस्तावेजाये",
+            "accepted": true,
+            "reason": "enhanced_transcription_safety_passed",
+            "processing_time": 2.1019,
+            "rtf": 0.2627,
+            "speech_duration": 4.8,
+            "word_errors": 5,
+            "reference_words": 8,
+            "character_errors": 11,
+            "reference_characters": 39,
+            "wer": 62.5,
+            "word_accuracy": 37.5,
+            "cer": 28.21,
+            "matched_keywords": 0,
+            "total_keywords": 2,
+            "keyword_recognition": 0.0,
+            "exact_match": false
+        },
+        {
+            "test_id": "HI-002",
+            "language": "hi",
+            "configuration": "C_prompt_free_no_vad",
+            "reference": "पर्सनल लोन के लिए कौन से दस्तावेज चाहिए?",
+            "prediction": "Pursl non ke liye ko nanset dastabhe chaiye.",
+            "accepted": false,
+            "reason": "language_script_mismatch",
+            "processing_time": 1.0936,
+            "rtf": 0.1367,
+            "speech_duration": 8.0,
+            "word_errors": 8,
+            "reference_words": 8,
+            "character_errors": 38,
+            "reference_characters": 39,
+            "wer": 100.0,
+            "word_accuracy": 0.0,
+            "cer": 97.44,
+            "matched_keywords": 0,
+            "total_keywords": 2,
+            "keyword_recognition": 0.0,
+            "exact_match": false
+        },
+        {
+            "test_id": "HI-002",
+            "language": "hi",
+            "configuration": "D_hotwords_no_vad",
+            "reference": "पर्सनल लोन के लिए कौन से दस्तावेज चाहिए?",
+            "prediction": "परस्ल लोन, के ले, कोलन, से दस्तावेजाये",
+            "accepted": true,
+            "reason": "enhanced_transcription_safety_passed",
+            "processing_time": 1.923,
+            "rtf": 0.2404,
+            "speech_duration": 8.0,
+            "word_errors": 5,
+            "reference_words": 8,
+            "character_errors": 11,
+            "reference_characters": 39,
+            "wer": 62.5,
+            "word_accuracy": 37.5,
+            "cer": 28.21,
+            "matched_keywords": 0,
+            "total_keywords": 2,
+            "keyword_recognition": 0.0,
+            "exact_match": false
+        },
+        {
+            "test_id": "HI-003",
+            "language": "hi",
+            "configuration": "A_prompt_free_vad",
+            "reference": "मेरे लोन पर कितना ब्याज लगेगा?",
+            "prediction": "میرے loan پر کتنہ بھی آچ لگے گا",
+            "accepted": false,
+            "reason": "language_script_mismatch",
+            "processing_time": 1.3664,
+            "rtf": 0.1708,
+            "speech_duration": 3.392,
+            "word_errors": 8,
+            "reference_words": 6,
+            "character_errors": 27,
+            "reference_characters": 29,
+            "wer": 133.33,
+            "word_accuracy": -33.33,
+            "cer": 93.1,
+            "matched_keywords": 0,
+            "total_keywords": 2,
+            "keyword_recognition": 0.0,
+            "exact_match": false
+        },
+        {
+            "test_id": "HI-003",
+            "language": "hi",
+            "configuration": "B_hotwords_vad",
+            "reference": "मेरे लोन पर कितना ब्याज लगेगा?",
+            "prediction": "भुगतान, पुगतान, पुगतान, पुगतान, पुगतान, पुगतान, पुगतान, पुगतान, पुगतान, पुगतान, पुगतान, पुगतान, पुगतान, पुगतान, पुगतान, पुगतान, पुगतान, पुगतान, पुगतान, पुगतान, पुगतान, पुगतान, प�",
+            "accepted": false,
+            "reason": "corrupted_unicode",
+            "processing_time": 8.6071,
+            "rtf": 1.0759,
+            "speech_duration": 3.392,
+            "word_errors": 23,
+            "reference_words": 6,
+            "character_errors": 142,
+            "reference_characters": 29,
+            "wer": 383.33,
+            "word_accuracy": -283.33,
+            "cer": 489.66,
+            "matched_keywords": 0,
+            "total_keywords": 2,
+            "keyword_recognition": 0.0,
+            "exact_match": false
+        },
+        {
+            "test_id": "HI-003",
+            "language": "hi",
+            "configuration": "C_prompt_free_no_vad",
+            "reference": "मेरे लोन पर कितना ब्याज लगेगा?",
+            "prediction": "میریلون پر کتنہ بھیاچ لگے گا",
+            "accepted": false,
+            "reason": "language_script_mismatch",
+            "processing_time": 1.0827,
+            "rtf": 0.1353,
+            "speech_duration": 8.0,
+            "word_errors": 6,
+            "reference_words": 6,
+            "character_errors": 26,
+            "reference_characters": 29,
+            "wer": 100.0,
+            "word_accuracy": 0.0,
+            "cer": 89.66,
+            "matched_keywords": 0,
+            "total_keywords": 2,
+            "keyword_recognition": 0.0,
+            "exact_match": false
+        },
+        {
+            "test_id": "HI-003",
+            "language": "hi",
+            "configuration": "D_hotwords_no_vad",
+            "reference": "मेरे लोन पर कितना ब्याज लगेगा?",
+            "prediction": "भुगतान, भुगतान, भुगतान, भुगतान, भुगतान, भुगतान, भुगतान, भुगतान, भुगतान, भुगतान, भुगतान, भुगतान, भुगतान, भुगतान, भुगतान, भुगतान, भुगतान, भुगतान, भुगतान, भुगतान, भुगतान, भुगतान, भ�",
+            "accepted": false,
+            "reason": "corrupted_unicode",
+            "processing_time": 8.4089,
+            "rtf": 1.0511,
+            "speech_duration": 8.0,
+            "word_errors": 23,
+            "reference_words": 6,
+            "character_errors": 143,
+            "reference_characters": 29,
+            "wer": 383.33,
+            "word_accuracy": -283.33,
+            "cer": 493.1,
+            "matched_keywords": 0,
+            "total_keywords": 2,
+            "keyword_recognition": 0.0,
+            "exact_match": false
+        },
+        {
+            "test_id": "BN-001",
+            "language": "bn",
+            "configuration": "A_prompt_free_vad",
+            "reference": "আমার পরবর্তী কিস্তির তারিখ কত?",
+            "prediction": "aamad puri bhatto kestit lu tarik kato",
+            "accepted": false,
+            "reason": "language_script_mismatch",
+            "processing_time": 1.1185,
+            "rtf": 0.1398,
+            "speech_duration": 4.288,
+            "word_errors": 7,
+            "reference_words": 5,
+            "character_errors": 34,
+            "reference_characters": 29,
+            "wer": 140.0,
+            "word_accuracy": -40.0,
+            "cer": 117.24,
+            "matched_keywords": 0,
+            "total_keywords": 2,
+            "keyword_recognition": 0.0,
+            "exact_match": false
+        },
+        {
+            "test_id": "BN-001",
+            "language": "bn",
+            "configuration": "B_hotwords_vad",
+            "reference": "আমার পরবর্তী কিস্তির তারিখ কত?",
+            "prediction": "পেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেন",
+            "accepted": false,
+            "reason": "repetitive_hallucination",
+            "processing_time": 9.7445,
+            "rtf": 1.2181,
+            "speech_duration": 4.288,
+            "word_errors": 5,
+            "reference_words": 5,
+            "character_errors": 89,
+            "reference_characters": 29,
+            "wer": 100.0,
+            "word_accuracy": 0.0,
+            "cer": 306.9,
+            "matched_keywords": 0,
+            "total_keywords": 2,
+            "keyword_recognition": 0.0,
+            "exact_match": false
+        },
+        {
+            "test_id": "BN-001",
+            "language": "bn",
+            "configuration": "C_prompt_free_no_vad",
+            "reference": "আমার পরবর্তী কিস্তির তারিখ কত?",
+            "prediction": "aad puri bhatto kestit lu tarik kato",
+            "accepted": false,
+            "reason": "language_script_mismatch",
+            "processing_time": 1.0648,
+            "rtf": 0.1331,
+            "speech_duration": 8.0,
+            "word_errors": 7,
+            "reference_words": 5,
+            "character_errors": 33,
+            "reference_characters": 29,
+            "wer": 140.0,
+            "word_accuracy": -40.0,
+            "cer": 113.79,
+            "matched_keywords": 0,
+            "total_keywords": 2,
+            "keyword_recognition": 0.0,
+            "exact_match": false
+        },
+        {
+            "test_id": "BN-001",
+            "language": "bn",
+            "configuration": "D_hotwords_no_vad",
+            "reference": "আমার পরবর্তী কিস্তির তারিখ কত?",
+            "prediction": "পেনেন্নেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেন",
+            "accepted": false,
+            "reason": "repetitive_hallucination",
+            "processing_time": 9.2441,
+            "rtf": 1.1555,
+            "speech_duration": 8.0,
+            "word_errors": 5,
+            "reference_words": 5,
+            "character_errors": 89,
+            "reference_characters": 29,
+            "wer": 100.0,
+            "word_accuracy": 0.0,
+            "cer": 306.9,
+            "matched_keywords": 0,
+            "total_keywords": 2,
+            "keyword_recognition": 0.0,
+            "exact_match": false
+        },
+        {
+            "test_id": "BN-002",
+            "language": "bn",
+            "configuration": "A_prompt_free_vad",
+            "reference": "গোল্ড লোনের জন্য কী কী নথি লাগবে?",
+            "prediction": "GOLD LONAR JONNO KIKI LOTE LADBAY",
+            "accepted": false,
+            "reason": "language_script_mismatch",
+            "processing_time": 1.0826,
+            "rtf": 0.1353,
+            "speech_duration": 4.512,
+            "word_errors": 7,
+            "reference_words": 7,
+            "character_errors": 30,
+            "reference_characters": 32,
+            "wer": 100.0,
+            "word_accuracy": 0.0,
+            "cer": 93.75,
+            "matched_keywords": 0,
+            "total_keywords": 2,
+            "keyword_recognition": 0.0,
+            "exact_match": false
+        },
+        {
+            "test_id": "BN-002",
+            "language": "bn",
+            "configuration": "B_hotwords_vad",
+            "reference": "গোল্ড লোনের জন্য কী কী নথি লাগবে?",
+            "prediction": "পেমেন্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য",
+            "accepted": false,
+            "reason": "repetitive_hallucination",
+            "processing_time": 9.9509,
+            "rtf": 1.2439,
+            "speech_duration": 4.512,
+            "word_errors": 7,
+            "reference_words": 7,
+            "character_errors": 86,
+            "reference_characters": 32,
+            "wer": 100.0,
+            "word_accuracy": 0.0,
+            "cer": 268.75,
+            "matched_keywords": 0,
+            "total_keywords": 2,
+            "keyword_recognition": 0.0,
+            "exact_match": false
+        },
+        {
+            "test_id": "BN-002",
+            "language": "bn",
+            "configuration": "C_prompt_free_no_vad",
+            "reference": "গোল্ড লোনের জন্য কী কী নথি লাগবে?",
+            "prediction": "GOLD LONAR JONNO KIKI LUTHI LATBEC",
+            "accepted": false,
+            "reason": "language_script_mismatch",
+            "processing_time": 1.0852,
+            "rtf": 0.1356,
+            "speech_duration": 8.0,
+            "word_errors": 7,
+            "reference_words": 7,
+            "character_errors": 31,
+            "reference_characters": 32,
+            "wer": 100.0,
+            "word_accuracy": 0.0,
+            "cer": 96.88,
+            "matched_keywords": 0,
+            "total_keywords": 2,
+            "keyword_recognition": 0.0,
+            "exact_match": false
+        },
+        {
+            "test_id": "BN-002",
+            "language": "bn",
+            "configuration": "D_hotwords_no_vad",
+            "reference": "গোল্ড লোনের জন্য কী কী নথি লাগবে?",
+            "prediction": "পেমেনেন্যেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেন",
+            "accepted": false,
+            "reason": "repetitive_hallucination",
+            "processing_time": 9.5939,
+            "rtf": 1.1992,
+            "speech_duration": 8.0,
+            "word_errors": 7,
+            "reference_words": 7,
+            "character_errors": 83,
+            "reference_characters": 32,
+            "wer": 100.0,
+            "word_accuracy": 0.0,
+            "cer": 259.38,
+            "matched_keywords": 0,
+            "total_keywords": 2,
+            "keyword_recognition": 0.0,
+            "exact_match": false
+        },
+        {
+            "test_id": "BN-003",
+            "language": "bn",
+            "configuration": "A_prompt_free_vad",
+            "reference": "আমার ঋণের বাকি টাকা কত?",
+            "prediction": "our linear baki taka kato",
+            "accepted": false,
+            "reason": "language_script_mismatch",
+            "processing_time": 1.0913,
+            "rtf": 0.1364,
+            "speech_duration": 3.808,
+            "word_errors": 5,
+            "reference_words": 5,
+            "character_errors": 22,
+            "reference_characters": 22,
+            "wer": 100.0,
+            "word_accuracy": 0.0,
+            "cer": 100.0,
+            "matched_keywords": 0,
+            "total_keywords": 2,
+            "keyword_recognition": 0.0,
+            "exact_match": false
+        },
+        {
+            "test_id": "BN-003",
+            "language": "bn",
+            "configuration": "B_hotwords_vad",
+            "reference": "আমার ঋণের বাকি টাকা কত?",
+            "prediction": "পেনেন্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য",
+            "accepted": false,
+            "reason": "repetitive_hallucination",
+            "processing_time": 9.6937,
+            "rtf": 1.2117,
+            "speech_duration": 3.808,
+            "word_errors": 5,
+            "reference_words": 5,
+            "character_errors": 89,
+            "reference_characters": 22,
+            "wer": 100.0,
+            "word_accuracy": 0.0,
+            "cer": 404.55,
+            "matched_keywords": 0,
+            "total_keywords": 2,
+            "keyword_recognition": 0.0,
+            "exact_match": false
+        },
+        {
+            "test_id": "BN-003",
+            "language": "bn",
+            "configuration": "C_prompt_free_no_vad",
+            "reference": "আমার ঋণের বাকি টাকা কত?",
+            "prediction": "our linear baki taka kato",
+            "accepted": false,
+            "reason": "language_script_mismatch",
+            "processing_time": 0.9429,
+            "rtf": 0.1179,
+            "speech_duration": 8.0,
+            "word_errors": 5,
+            "reference_words": 5,
+            "character_errors": 22,
+            "reference_characters": 22,
+            "wer": 100.0,
+            "word_accuracy": 0.0,
+            "cer": 100.0,
+            "matched_keywords": 0,
+            "total_keywords": 2,
+            "keyword_recognition": 0.0,
+            "exact_match": false
+        },
+        {
+            "test_id": "BN-003",
+            "language": "bn",
+            "configuration": "D_hotwords_no_vad",
+            "reference": "আমার ঋণের বাকি টাকা কত?",
+            "prediction": "পেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেন",
+            "accepted": false,
+            "reason": "repetitive_hallucination",
+            "processing_time": 9.6028,
+            "rtf": 1.2004,
+            "speech_duration": 8.0,
+            "word_errors": 5,
+            "reference_words": 5,
+            "character_errors": 88,
+            "reference_characters": 22,
+            "wer": 100.0,
+            "word_accuracy": 0.0,
+            "cer": 400.0,
+            "matched_keywords": 0,
+            "total_keywords": 2,
+            "keyword_recognition": 0.0,
+            "exact_match": false
+        }
+    ],
+    "dual_pass_results": [
+        {
+            "test_id": "EN-001",
+            "language": "en",
+            "configuration": "dual_pass_vad",
+            "reference": "When is my next installment due?",
+            "prediction": "When is my next installment you?",
+            "accepted": true,
+            "reason": "safe_candidate_agreement",
+            "exact_match": false,
+            "processing_time": 2.1185,
+            "rtf": 0.2648
+        },
+        {
+            "test_id": "EN-001",
+            "language": "en",
+            "configuration": "dual_pass_no_vad",
+            "reference": "When is my next installment due?",
+            "prediction": "",
+            "accepted": false,
+            "reason": "secondary_candidate_rejected",
+            "exact_match": false,
+            "processing_time": 2.1804,
+            "rtf": 0.2725
+        },
+        {
+            "test_id": "EN-002",
+            "language": "en",
+            "configuration": "dual_pass_vad",
+            "reference": "Which documents are required for a gold loan?",
+            "prediction": "",
+            "accepted": false,
+            "reason": "transcription_disagreement",
+            "exact_match": false,
+            "processing_time": 2.221,
+            "rtf": 0.2776
+        },
+        {
+            "test_id": "EN-002",
+            "language": "en",
+            "configuration": "dual_pass_no_vad",
+            "reference": "Which documents are required for a gold loan?",
+            "prediction": "",
+            "accepted": false,
+            "reason": "transcription_disagreement",
+            "exact_match": false,
+            "processing_time": 2.0937,
+            "rtf": 0.2617
+        },
+        {
+            "test_id": "EN-003",
+            "language": "en",
+            "configuration": "dual_pass_vad",
+            "reference": "How can I check my remaining loan balance?",
+            "prediction": "How can I treat my remaining loan balance?",
+            "accepted": true,
+            "reason": "safe_candidate_agreement",
+            "exact_match": false,
+            "processing_time": 2.1947,
+            "rtf": 0.2743
+        },
+        {
+            "test_id": "EN-003",
+            "language": "en",
+            "configuration": "dual_pass_no_vad",
+            "reference": "How can I check my remaining loan balance?",
+            "prediction": "",
+            "accepted": false,
+            "reason": "transcription_disagreement",
+            "exact_match": false,
+            "processing_time": 2.2066,
+            "rtf": 0.2758
+        },
+        {
+            "test_id": "HI-001",
+            "language": "hi",
+            "configuration": "dual_pass_vad",
+            "reference": "मेरी अगली किस्त की तारीख क्या है?",
+            "prediction": "",
+            "accepted": false,
+            "reason": "primary_candidate_rejected",
+            "exact_match": false,
+            "processing_time": 3.0416,
+            "rtf": 0.3802
+        },
+        {
+            "test_id": "HI-001",
+            "language": "hi",
+            "configuration": "dual_pass_no_vad",
+            "reference": "मेरी अगली किस्त की तारीख क्या है?",
+            "prediction": "",
+            "accepted": false,
+            "reason": "primary_candidate_rejected",
+            "exact_match": false,
+            "processing_time": 2.9389,
+            "rtf": 0.3674
+        },
+        {
+            "test_id": "HI-002",
+            "language": "hi",
+            "configuration": "dual_pass_vad",
+            "reference": "पर्सनल लोन के लिए कौन से दस्तावेज चाहिए?",
+            "prediction": "",
+            "accepted": false,
+            "reason": "primary_candidate_rejected",
+            "exact_match": false,
+            "processing_time": 3.2793,
+            "rtf": 0.4099
+        },
+        {
+            "test_id": "HI-002",
+            "language": "hi",
+            "configuration": "dual_pass_no_vad",
+            "reference": "पर्सनल लोन के लिए कौन से दस्तावेज चाहिए?",
+            "prediction": "",
+            "accepted": false,
+            "reason": "primary_candidate_rejected",
+            "exact_match": false,
+            "processing_time": 3.0166,
+            "rtf": 0.3771
+        },
+        {
+            "test_id": "HI-003",
+            "language": "hi",
+            "configuration": "dual_pass_vad",
+            "reference": "मेरे लोन पर कितना ब्याज लगेगा?",
+            "prediction": "",
+            "accepted": false,
+            "reason": "all_candidates_rejected",
+            "exact_match": false,
+            "processing_time": 9.9735,
+            "rtf": 1.2467
+        },
+        {
+            "test_id": "HI-003",
+            "language": "hi",
+            "configuration": "dual_pass_no_vad",
+            "reference": "मेरे लोन पर कितना ब्याज लगेगा?",
+            "prediction": "",
+            "accepted": false,
+            "reason": "all_candidates_rejected",
+            "exact_match": false,
+            "processing_time": 9.4916,
+            "rtf": 1.1864
+        },
+        {
+            "test_id": "BN-001",
+            "language": "bn",
+            "configuration": "dual_pass_vad",
+            "reference": "আমার পরবর্তী কিস্তির তারিখ কত?",
+            "prediction": "",
+            "accepted": false,
+            "reason": "all_candidates_rejected",
+            "exact_match": false,
+            "processing_time": 10.863,
+            "rtf": 1.3579
+        },
+        {
+            "test_id": "BN-001",
+            "language": "bn",
+            "configuration": "dual_pass_no_vad",
+            "reference": "আমার পরবর্তী কিস্তির তারিখ কত?",
+            "prediction": "",
+            "accepted": false,
+            "reason": "all_candidates_rejected",
+            "exact_match": false,
+            "processing_time": 10.3089,
+            "rtf": 1.2886
+        },
+        {
+            "test_id": "BN-002",
+            "language": "bn",
+            "configuration": "dual_pass_vad",
+            "reference": "গোল্ড লোনের জন্য কী কী নথি লাগবে?",
+            "prediction": "",
+            "accepted": false,
+            "reason": "all_candidates_rejected",
+            "exact_match": false,
+            "processing_time": 11.0335,
+            "rtf": 1.3792
+        },
+        {
+            "test_id": "BN-002",
+            "language": "bn",
+            "configuration": "dual_pass_no_vad",
+            "reference": "গোল্ড লোনের জন্য কী কী নথি লাগবে?",
+            "prediction": "",
+            "accepted": false,
+            "reason": "all_candidates_rejected",
+            "exact_match": false,
+            "processing_time": 10.6791,
+            "rtf": 1.3349
+        },
+        {
+            "test_id": "BN-003",
+            "language": "bn",
+            "configuration": "dual_pass_vad",
+            "reference": "আমার ঋণের বাকি টাকা কত?",
+            "prediction": "",
+            "accepted": false,
+            "reason": "all_candidates_rejected",
+            "exact_match": false,
+            "processing_time": 10.785,
+            "rtf": 1.3481
+        },
+        {
+            "test_id": "BN-003",
+            "language": "bn",
+            "configuration": "dual_pass_no_vad",
+            "reference": "আমার ঋণের বাকি টাকা কত?",
+            "prediction": "",
+            "accepted": false,
+            "reason": "all_candidates_rejected",
+            "exact_match": false,
+            "processing_time": 10.5457,
+            "rtf": 1.3182
+        }
+    ],
+    "diagnostics": [
+        {
+            "test_id": "EN-001",
+            "audio_path": "D:\\FinVoice-AI\\audio\\final_20261207_173239_EN-001_1.wav",
+            "configuration": "A_prompt_free_vad",
+            "mode": "prompt_free",
+            "text": "When is my next installment you?",
+            "accepted": true,
+            "safety": {
+                "safety_version": "1.3",
+                "passed": true,
+                "reason": "enhanced_transcription_safety_passed",
+                "issues": [],
+                "warnings": [],
+                "next_action": "classify_intent",
+                "baseline_safety": {
+                    "passed": true,
+                    "reason": "transcription_safety_passed",
+                    "script_distribution": {
+                        "en": 1.0
+                    }
+                },
+                "prompt_analysis": {
+                    "word_count": 6,
+                    "vocabulary_overlap": 0.1667,
+                    "longest_matching_sequence": 1,
+                    "sequence_ratio": 0.1667,
+                    "prompt_copy_detected": false
+                },
+                "keyword_analysis": {
+                    "total_items": 1,
+                    "matched_items": [],
+                    "match_ratio": 0.0,
+                    "keyword_list_detected": false
+                },
+                "segment_analysis": {
+                    "passed": true,
+                    "issues": [],
+                    "warnings": [],
+                    "segment_count": 1,
+                    "average_logprob": -0.6513,
+                    "minimum_logprob": -0.6512920618057251,
+                    "maximum_no_speech_probability": 0.0523032508790493,
+                    "maximum_compression_ratio": 0.8
+                },
+                "duration_after_vad": 3.072
+            },
+            "reason": "enhanced_transcription_safety_passed",
+            "processing_time": 1.0259,
+            "duration_after_vad": 3.072,
+            "segments": [
+                {
+                    "start": 2.8,
+                    "end": 5.8,
+                    "text": "When is my next installment you?",
+                    "avg_logprob": -0.6512920618057251,
+                    "no_speech_probability": 0.0523032508790493,
+                    "compression_ratio": 0.8
+                }
+            ]
+        },
+        {
+            "test_id": "EN-001",
+            "audio_path": "D:\\FinVoice-AI\\audio\\final_20261207_173239_EN-001_1.wav",
+            "configuration": "B_hotwords_vad",
+            "mode": "hotwords_only",
+            "text": "when is my next installment you.",
+            "accepted": true,
+            "safety": {
+                "safety_version": "1.3",
+                "passed": true,
+                "reason": "enhanced_transcription_safety_passed",
+                "issues": [],
+                "warnings": [],
+                "next_action": "classify_intent",
+                "baseline_safety": {
+                    "passed": true,
+                    "reason": "transcription_safety_passed",
+                    "script_distribution": {
+                        "en": 1.0
+                    }
+                },
+                "prompt_analysis": {
+                    "word_count": 6,
+                    "vocabulary_overlap": 0.1667,
+                    "longest_matching_sequence": 1,
+                    "sequence_ratio": 0.1667,
+                    "prompt_copy_detected": false
+                },
+                "keyword_analysis": {
+                    "total_items": 1,
+                    "matched_items": [],
+                    "match_ratio": 0.0,
+                    "keyword_list_detected": false
+                },
+                "segment_analysis": {
+                    "passed": true,
+                    "issues": [],
+                    "warnings": [],
+                    "segment_count": 1,
+                    "average_logprob": -0.7926,
+                    "minimum_logprob": -0.7926466226577759,
+                    "maximum_no_speech_probability": 0.0785510390996933,
+                    "maximum_compression_ratio": 0.8
+                },
+                "duration_after_vad": 3.072
+            },
+            "reason": "enhanced_transcription_safety_passed",
+            "processing_time": 1.0926,
+            "duration_after_vad": 3.072,
+            "segments": [
+                {
+                    "start": 2.8,
+                    "end": 23.2,
+                    "text": "when is my next installment you.",
+                    "avg_logprob": -0.7926466226577759,
+                    "no_speech_probability": 0.0785510390996933,
+                    "compression_ratio": 0.8
+                }
+            ]
+        },
+        {
+            "test_id": "EN-001",
+            "audio_path": "D:\\FinVoice-AI\\audio\\final_20261207_173239_EN-001_1.wav",
+            "configuration": "C_prompt_free_no_vad",
+            "mode": "prompt_free",
+            "text": "When is my next instalment you?",
+            "accepted": true,
+            "safety": {
+                "safety_version": "1.3",
+                "passed": true,
+                "reason": "enhanced_transcription_safety_passed",
+                "issues": [],
+                "warnings": [],
+                "next_action": "classify_intent",
+                "baseline_safety": {
+                    "passed": true,
+                    "reason": "transcription_safety_passed",
+                    "script_distribution": {
+                        "en": 1.0
+                    }
+                },
+                "prompt_analysis": {
+                    "word_count": 6,
+                    "vocabulary_overlap": 0.0,
+                    "longest_matching_sequence": 0,
+                    "sequence_ratio": 0.0,
+                    "prompt_copy_detected": false
+                },
+                "keyword_analysis": {
+                    "total_items": 1,
+                    "matched_items": [],
+                    "match_ratio": 0.0,
+                    "keyword_list_detected": false
+                },
+                "segment_analysis": {
+                    "passed": true,
+                    "issues": [],
+                    "warnings": [],
+                    "segment_count": 1,
+                    "average_logprob": -0.7927,
+                    "minimum_logprob": -0.7927005941217596,
+                    "maximum_no_speech_probability": 0.22149096429347992,
+                    "maximum_compression_ratio": 0.7948717948717948
+                },
+                "duration_after_vad": 8.0
+            },
+            "reason": "enhanced_transcription_safety_passed",
+            "processing_time": 1.0486,
+            "duration_after_vad": 8.0,
+            "segments": [
+                {
+                    "start": 0.0,
+                    "end": 7.0,
+                    "text": "When is my next instalment you?",
+                    "avg_logprob": -0.7927005941217596,
+                    "no_speech_probability": 0.22149096429347992,
+                    "compression_ratio": 0.7948717948717948
+                }
+            ]
+        },
+        {
+            "test_id": "EN-001",
+            "audio_path": "D:\\FinVoice-AI\\audio\\final_20261207_173239_EN-001_1.wav",
+            "configuration": "D_hotwords_no_vad",
+            "mode": "hotwords_only",
+            "text": "loan. When is my next installment you?",
+            "accepted": false,
+            "safety": {
+                "safety_version": "1.3",
+                "passed": false,
+                "reason": "segment_1_low_logprob",
+                "issues": [
+                    "segment_1_low_logprob"
+                ],
+                "warnings": [],
+                "next_action": "request_clarification",
+                "baseline_safety": {
+                    "passed": true,
+                    "reason": "transcription_safety_passed",
+                    "script_distribution": {
+                        "en": 1.0
+                    }
+                },
+                "prompt_analysis": {
+                    "word_count": 7,
+                    "vocabulary_overlap": 0.2857,
+                    "longest_matching_sequence": 1,
+                    "sequence_ratio": 0.1429,
+                    "prompt_copy_detected": false
+                },
+                "keyword_analysis": {
+                    "total_items": 1,
+                    "matched_items": [],
+                    "match_ratio": 0.0,
+                    "keyword_list_detected": false
+                },
+                "segment_analysis": {
+                    "passed": false,
+                    "issues": [
+                        "segment_1_low_logprob"
+                    ],
+                    "warnings": [],
+                    "segment_count": 1,
+                    "average_logprob": -1.007,
+                    "minimum_logprob": -1.0069881776968639,
+                    "maximum_no_speech_probability": 0.1382780820131302,
+                    "maximum_compression_ratio": 0.8260869565217391
+                },
+                "duration_after_vad": 8.0
+            },
+            "reason": "segment_1_low_logprob",
+            "processing_time": 1.1318,
+            "duration_after_vad": 8.0,
+            "segments": [
+                {
+                    "start": 0.0,
+                    "end": 7.0,
+                    "text": "loan. When is my next installment you?",
+                    "avg_logprob": -1.0069881776968639,
+                    "no_speech_probability": 0.1382780820131302,
+                    "compression_ratio": 0.8260869565217391
+                }
+            ]
+        },
+        {
+            "test_id": "EN-002",
+            "audio_path": "D:\\FinVoice-AI\\audio\\final_20261207_173239_EN-002_1.wav",
+            "configuration": "A_prompt_free_vad",
+            "mode": "prompt_free",
+            "text": "which documents are required for a cone loan.",
+            "accepted": true,
+            "safety": {
+                "safety_version": "1.3",
+                "passed": true,
+                "reason": "enhanced_transcription_safety_passed",
+                "issues": [],
+                "warnings": [],
+                "next_action": "classify_intent",
+                "baseline_safety": {
+                    "passed": true,
+                    "reason": "transcription_safety_passed",
+                    "script_distribution": {
+                        "en": 1.0
+                    }
+                },
+                "prompt_analysis": {
+                    "word_count": 8,
+                    "vocabulary_overlap": 0.25,
+                    "longest_matching_sequence": 1,
+                    "sequence_ratio": 0.125,
+                    "prompt_copy_detected": false
+                },
+                "keyword_analysis": {
+                    "total_items": 1,
+                    "matched_items": [],
+                    "match_ratio": 0.0,
+                    "keyword_list_detected": false
+                },
+                "segment_analysis": {
+                    "passed": true,
+                    "issues": [],
+                    "warnings": [],
+                    "segment_count": 1,
+                    "average_logprob": -0.4964,
+                    "minimum_logprob": -0.496377761165301,
+                    "maximum_no_speech_probability": 0.030117327347397804,
+                    "maximum_compression_ratio": 0.8653846153846154
+                },
+                "duration_after_vad": 4.352
+            },
+            "reason": "enhanced_transcription_safety_passed",
+            "processing_time": 1.0555,
+            "duration_after_vad": 4.352,
+            "segments": [
+                {
+                    "start": 1.65,
+                    "end": 5.65,
+                    "text": "which documents are required for a cone loan.",
+                    "avg_logprob": -0.496377761165301,
+                    "no_speech_probability": 0.030117327347397804,
+                    "compression_ratio": 0.8653846153846154
+                }
+            ]
+        },
+        {
+            "test_id": "EN-002",
+            "audio_path": "D:\\FinVoice-AI\\audio\\final_20261207_173239_EN-002_1.wav",
+            "configuration": "B_hotwords_vad",
+            "mode": "hotwords_only",
+            "text": "which documents are required for a loan loan.",
+            "accepted": true,
+            "safety": {
+                "safety_version": "1.3",
+                "passed": true,
+                "reason": "enhanced_transcription_safety_passed",
+                "issues": [],
+                "warnings": [],
+                "next_action": "classify_intent",
+                "baseline_safety": {
+                    "passed": true,
+                    "reason": "transcription_safety_passed",
+                    "script_distribution": {
+                        "en": 1.0
+                    }
+                },
+                "prompt_analysis": {
+                    "word_count": 8,
+                    "vocabulary_overlap": 0.375,
+                    "longest_matching_sequence": 1,
+                    "sequence_ratio": 0.125,
+                    "prompt_copy_detected": false
+                },
+                "keyword_analysis": {
+                    "total_items": 1,
+                    "matched_items": [],
+                    "match_ratio": 0.0,
+                    "keyword_list_detected": false
+                },
+                "segment_analysis": {
+                    "passed": true,
+                    "issues": [],
+                    "warnings": [],
+                    "segment_count": 1,
+                    "average_logprob": -0.5381,
+                    "minimum_logprob": -0.53806700805823,
+                    "maximum_no_speech_probability": 0.023493317887187004,
+                    "maximum_compression_ratio": 0.9183673469387755
+                },
+                "duration_after_vad": 4.352
+            },
+            "reason": "enhanced_transcription_safety_passed",
+            "processing_time": 1.1655,
+            "duration_after_vad": 4.352,
+            "segments": [
+                {
+                    "start": 1.65,
+                    "end": 5.65,
+                    "text": "which documents are required for a loan loan.",
+                    "avg_logprob": -0.53806700805823,
+                    "no_speech_probability": 0.023493317887187004,
+                    "compression_ratio": 0.9183673469387755
+                }
+            ]
+        },
+        {
+            "test_id": "EN-002",
+            "audio_path": "D:\\FinVoice-AI\\audio\\final_20261207_173239_EN-002_1.wav",
+            "configuration": "C_prompt_free_no_vad",
+            "mode": "prompt_free",
+            "text": "which documents are required for a cone loan.",
+            "accepted": true,
+            "safety": {
+                "safety_version": "1.3",
+                "passed": true,
+                "reason": "enhanced_transcription_safety_passed",
+                "issues": [],
+                "warnings": [],
+                "next_action": "classify_intent",
+                "baseline_safety": {
+                    "passed": true,
+                    "reason": "transcription_safety_passed",
+                    "script_distribution": {
+                        "en": 1.0
+                    }
+                },
+                "prompt_analysis": {
+                    "word_count": 8,
+                    "vocabulary_overlap": 0.25,
+                    "longest_matching_sequence": 1,
+                    "sequence_ratio": 0.125,
+                    "prompt_copy_detected": false
+                },
+                "keyword_analysis": {
+                    "total_items": 1,
+                    "matched_items": [],
+                    "match_ratio": 0.0,
+                    "keyword_list_detected": false
+                },
+                "segment_analysis": {
+                    "passed": true,
+                    "issues": [],
+                    "warnings": [],
+                    "segment_count": 1,
+                    "average_logprob": -0.6775,
+                    "minimum_logprob": -0.6775330106417338,
+                    "maximum_no_speech_probability": 0.08973874896764755,
+                    "maximum_compression_ratio": 0.8653846153846154
+                },
+                "duration_after_vad": 8.0
+            },
+            "reason": "enhanced_transcription_safety_passed",
+            "processing_time": 1.051,
+            "duration_after_vad": 8.0,
+            "segments": [
+                {
+                    "start": 0.0,
+                    "end": 7.0,
+                    "text": "which documents are required for a cone loan.",
+                    "avg_logprob": -0.6775330106417338,
+                    "no_speech_probability": 0.08973874896764755,
+                    "compression_ratio": 0.8653846153846154
+                }
+            ]
+        },
+        {
+            "test_id": "EN-002",
+            "audio_path": "D:\\FinVoice-AI\\audio\\final_20261207_173239_EN-002_1.wav",
+            "configuration": "D_hotwords_no_vad",
+            "mode": "hotwords_only",
+            "text": "which documents are required for a loan loan.",
+            "accepted": true,
+            "safety": {
+                "safety_version": "1.3",
+                "passed": true,
+                "reason": "enhanced_transcription_safety_passed",
+                "issues": [],
+                "warnings": [],
+                "next_action": "classify_intent",
+                "baseline_safety": {
+                    "passed": true,
+                    "reason": "transcription_safety_passed",
+                    "script_distribution": {
+                        "en": 1.0
+                    }
+                },
+                "prompt_analysis": {
+                    "word_count": 8,
+                    "vocabulary_overlap": 0.375,
+                    "longest_matching_sequence": 1,
+                    "sequence_ratio": 0.125,
+                    "prompt_copy_detected": false
+                },
+                "keyword_analysis": {
+                    "total_items": 1,
+                    "matched_items": [],
+                    "match_ratio": 0.0,
+                    "keyword_list_detected": false
+                },
+                "segment_analysis": {
+                    "passed": true,
+                    "issues": [],
+                    "warnings": [],
+                    "segment_count": 1,
+                    "average_logprob": -0.6612,
+                    "minimum_logprob": -0.6612295905749003,
+                    "maximum_no_speech_probability": 0.03444678336381912,
+                    "maximum_compression_ratio": 0.9183673469387755
+                },
+                "duration_after_vad": 8.0
+            },
+            "reason": "enhanced_transcription_safety_passed",
+            "processing_time": 1.0427,
+            "duration_after_vad": 8.0,
+            "segments": [
+                {
+                    "start": 0.0,
+                    "end": 7.0,
+                    "text": "which documents are required for a loan loan.",
+                    "avg_logprob": -0.6612295905749003,
+                    "no_speech_probability": 0.03444678336381912,
+                    "compression_ratio": 0.9183673469387755
+                }
+            ]
+        },
+        {
+            "test_id": "EN-003",
+            "audio_path": "D:\\FinVoice-AI\\audio\\final_20261207_173239_EN-003_1.wav",
+            "configuration": "A_prompt_free_vad",
+            "mode": "prompt_free",
+            "text": "How can I treat my remaining loan balance?",
+            "accepted": true,
+            "safety": {
+                "safety_version": "1.3",
+                "passed": true,
+                "reason": "enhanced_transcription_safety_passed",
+                "issues": [],
+                "warnings": [],
+                "next_action": "classify_intent",
+                "baseline_safety": {
+                    "passed": true,
+                    "reason": "transcription_safety_passed",
+                    "script_distribution": {
+                        "en": 1.0
+                    }
+                },
+                "prompt_analysis": {
+                    "word_count": 8,
+                    "vocabulary_overlap": 0.25,
+                    "longest_matching_sequence": 1,
+                    "sequence_ratio": 0.125,
+                    "prompt_copy_detected": false
+                },
+                "keyword_analysis": {
+                    "total_items": 1,
+                    "matched_items": [],
+                    "match_ratio": 0.0,
+                    "keyword_list_detected": false
+                },
+                "segment_analysis": {
+                    "passed": true,
+                    "issues": [],
+                    "warnings": [],
+                    "segment_count": 1,
+                    "average_logprob": -0.5851,
+                    "minimum_logprob": -0.5850616196791331,
+                    "maximum_no_speech_probability": 0.048070184886455536,
+                    "maximum_compression_ratio": 0.8571428571428571
+                },
+                "duration_after_vad": 4.288
+            },
+            "reason": "enhanced_transcription_safety_passed",
+            "processing_time": 1.1065,
+            "duration_after_vad": 4.288,
+            "segments": [
+                {
+                    "start": 1.01,
+                    "end": 5.01,
+                    "text": "How can I treat my remaining loan balance?",
+                    "avg_logprob": -0.5850616196791331,
+                    "no_speech_probability": 0.048070184886455536,
+                    "compression_ratio": 0.8571428571428571
+                }
+            ]
+        },
+        {
+            "test_id": "EN-003",
+            "audio_path": "D:\\FinVoice-AI\\audio\\final_20261207_173239_EN-003_1.wav",
+            "configuration": "B_hotwords_vad",
+            "mode": "hotwords_only",
+            "text": "How can I treat my remaining loan balance?",
+            "accepted": true,
+            "safety": {
+                "safety_version": "1.3",
+                "passed": true,
+                "reason": "enhanced_transcription_safety_passed",
+                "issues": [],
+                "warnings": [],
+                "next_action": "classify_intent",
+                "baseline_safety": {
+                    "passed": true,
+                    "reason": "transcription_safety_passed",
+                    "script_distribution": {
+                        "en": 1.0
+                    }
+                },
+                "prompt_analysis": {
+                    "word_count": 8,
+                    "vocabulary_overlap": 0.25,
+                    "longest_matching_sequence": 1,
+                    "sequence_ratio": 0.125,
+                    "prompt_copy_detected": false
+                },
+                "keyword_analysis": {
+                    "total_items": 1,
+                    "matched_items": [],
+                    "match_ratio": 0.0,
+                    "keyword_list_detected": false
+                },
+                "segment_analysis": {
+                    "passed": true,
+                    "issues": [],
+                    "warnings": [],
+                    "segment_count": 1,
+                    "average_logprob": -0.5628,
+                    "minimum_logprob": -0.562828873594602,
+                    "maximum_no_speech_probability": 0.05319855362176895,
+                    "maximum_compression_ratio": 0.8571428571428571
+                },
+                "duration_after_vad": 4.288
+            },
+            "reason": "enhanced_transcription_safety_passed",
+            "processing_time": 1.0882,
+            "duration_after_vad": 4.288,
+            "segments": [
+                {
+                    "start": 1.01,
+                    "end": 5.01,
+                    "text": "How can I treat my remaining loan balance?",
+                    "avg_logprob": -0.562828873594602,
+                    "no_speech_probability": 0.05319855362176895,
+                    "compression_ratio": 0.8571428571428571
+                }
+            ]
+        },
+        {
+            "test_id": "EN-003",
+            "audio_path": "D:\\FinVoice-AI\\audio\\final_20261207_173239_EN-003_1.wav",
+            "configuration": "C_prompt_free_no_vad",
+            "mode": "prompt_free",
+            "text": "How can I shoot my remaining loan balance?",
+            "accepted": true,
+            "safety": {
+                "safety_version": "1.3",
+                "passed": true,
+                "reason": "enhanced_transcription_safety_passed",
+                "issues": [],
+                "warnings": [],
+                "next_action": "classify_intent",
+                "baseline_safety": {
+                    "passed": true,
+                    "reason": "transcription_safety_passed",
+                    "script_distribution": {
+                        "en": 1.0
+                    }
+                },
+                "prompt_analysis": {
+                    "word_count": 8,
+                    "vocabulary_overlap": 0.25,
+                    "longest_matching_sequence": 1,
+                    "sequence_ratio": 0.125,
+                    "prompt_copy_detected": false
+                },
+                "keyword_analysis": {
+                    "total_items": 1,
+                    "matched_items": [],
+                    "match_ratio": 0.0,
+                    "keyword_list_detected": false
+                },
+                "segment_analysis": {
+                    "passed": true,
+                    "issues": [],
+                    "warnings": [],
+                    "segment_count": 1,
+                    "average_logprob": -0.5619,
+                    "minimum_logprob": -0.5619104703267416,
+                    "maximum_no_speech_probability": 0.07232771068811417,
+                    "maximum_compression_ratio": 0.8571428571428571
+                },
+                "duration_after_vad": 8.0
+            },
+            "reason": "enhanced_transcription_safety_passed",
+            "processing_time": 1.0501,
+            "duration_after_vad": 8.0,
+            "segments": [
+                {
+                    "start": 0.0,
+                    "end": 7.0,
+                    "text": "How can I shoot my remaining loan balance?",
+                    "avg_logprob": -0.5619104703267416,
+                    "no_speech_probability": 0.07232771068811417,
+                    "compression_ratio": 0.8571428571428571
+                }
+            ]
+        },
+        {
+            "test_id": "EN-003",
+            "audio_path": "D:\\FinVoice-AI\\audio\\final_20261207_173239_EN-003_1.wav",
+            "configuration": "D_hotwords_no_vad",
+            "mode": "hotwords_only",
+            "text": "How can I treat my remaining loan balance?",
+            "accepted": true,
+            "safety": {
+                "safety_version": "1.3",
+                "passed": true,
+                "reason": "enhanced_transcription_safety_passed",
+                "issues": [],
+                "warnings": [],
+                "next_action": "classify_intent",
+                "baseline_safety": {
+                    "passed": true,
+                    "reason": "transcription_safety_passed",
+                    "script_distribution": {
+                        "en": 1.0
+                    }
+                },
+                "prompt_analysis": {
+                    "word_count": 8,
+                    "vocabulary_overlap": 0.25,
+                    "longest_matching_sequence": 1,
+                    "sequence_ratio": 0.125,
+                    "prompt_copy_detected": false
+                },
+                "keyword_analysis": {
+                    "total_items": 1,
+                    "matched_items": [],
+                    "match_ratio": 0.0,
+                    "keyword_list_detected": false
+                },
+                "segment_analysis": {
+                    "passed": true,
+                    "issues": [],
+                    "warnings": [],
+                    "segment_count": 1,
+                    "average_logprob": -0.6106,
+                    "minimum_logprob": -0.6105873733758926,
+                    "maximum_no_speech_probability": 0.0657462552189827,
+                    "maximum_compression_ratio": 0.8571428571428571
+                },
+                "duration_after_vad": 8.0
+            },
+            "reason": "enhanced_transcription_safety_passed",
+            "processing_time": 1.1565,
+            "duration_after_vad": 8.0,
+            "segments": [
+                {
+                    "start": 0.0,
+                    "end": 7.0,
+                    "text": "How can I treat my remaining loan balance?",
+                    "avg_logprob": -0.6105873733758926,
+                    "no_speech_probability": 0.0657462552189827,
+                    "compression_ratio": 0.8571428571428571
+                }
+            ]
+        },
+        {
+            "test_id": "HI-001",
+            "audio_path": "D:\\FinVoice-AI\\audio\\final_20261207_173239_HI-001_1.wav",
+            "configuration": "A_prompt_free_vad",
+            "mode": "prompt_free",
+            "text": "maryak le kist ke tarikub hai",
+            "accepted": false,
+            "safety": {
+                "safety_version": "1.3",
+                "passed": false,
+                "reason": "language_script_mismatch",
+                "issues": [
+                    "language_script_mismatch"
+                ],
+                "warnings": [],
+                "next_action": "request_clarification",
+                "baseline_safety": {
+                    "passed": false,
+                    "reason": "language_script_mismatch",
+                    "script_distribution": {
+                        "en": 1.0
+                    }
+                },
+                "prompt_analysis": {
+                    "word_count": 6,
+                    "vocabulary_overlap": 0.0,
+                    "longest_matching_sequence": 0,
+                    "sequence_ratio": 0.0,
+                    "prompt_copy_detected": false
+                },
+                "keyword_analysis": {
+                    "total_items": 1,
+                    "matched_items": [],
+                    "match_ratio": 0.0,
+                    "keyword_list_detected": false
+                },
+                "segment_analysis": {
+                    "passed": true,
+                    "issues": [],
+                    "warnings": [],
+                    "segment_count": 1,
+                    "average_logprob": -0.9918,
+                    "minimum_logprob": -0.9917574184281486,
+                    "maximum_no_speech_probability": 0.020315326750278473,
+                    "maximum_compression_ratio": 0.7837837837837838
+                },
+                "duration_after_vad": 3.712
+            },
+            "reason": "language_script_mismatch",
+            "processing_time": 1.1076,
+            "duration_after_vad": 3.712,
+            "segments": [
+                {
+                    "start": 0.94,
+                    "end": 4.42,
+                    "text": "maryak le kist ke tarikub hai",
+                    "avg_logprob": -0.9917574184281486,
+                    "no_speech_probability": 0.020315326750278473,
+                    "compression_ratio": 0.7837837837837838
+                }
+            ]
+        },
+        {
+            "test_id": "HI-001",
+            "audio_path": "D:\\FinVoice-AI\\audio\\final_20261207_173239_HI-001_1.wav",
+            "configuration": "B_hotwords_vad",
+            "mode": "hotwords_only",
+            "text": "मेर्यागले, किस्त, के तारीखव, है",
+            "accepted": true,
+            "safety": {
+                "safety_version": "1.3",
+                "passed": true,
+                "reason": "enhanced_transcription_safety_passed",
+                "issues": [],
+                "warnings": [],
+                "next_action": "classify_intent",
+                "baseline_safety": {
+                    "passed": true,
+                    "reason": "transcription_safety_passed",
+                    "script_distribution": {
+                        "hi": 1.0
+                    }
+                },
+                "prompt_analysis": {
+                    "word_count": 5,
+                    "vocabulary_overlap": 0.2,
+                    "longest_matching_sequence": 1,
+                    "sequence_ratio": 0.2,
+                    "prompt_copy_detected": false
+                },
+                "keyword_analysis": {
+                    "total_items": 4,
+                    "matched_items": [
+                        "किस्त"
+                    ],
+                    "match_ratio": 0.25,
+                    "keyword_list_detected": false
+                },
+                "segment_analysis": {
+                    "passed": true,
+                    "issues": [],
+                    "warnings": [],
+                    "segment_count": 1,
+                    "average_logprob": -0.4763,
+                    "minimum_logprob": -0.4763353810165868,
+                    "maximum_no_speech_probability": 0.007958737201988697,
+                    "maximum_compression_ratio": 1.1126760563380282
+                },
+                "duration_after_vad": 3.712
+            },
+            "reason": "enhanced_transcription_safety_passed",
+            "processing_time": 1.934,
+            "duration_after_vad": 3.712,
+            "segments": [
+                {
+                    "start": 0.94,
+                    "end": 4.65,
+                    "text": "मेर्यागले, किस्त, के तारीखव, है",
+                    "avg_logprob": -0.4763353810165868,
+                    "no_speech_probability": 0.007958737201988697,
+                    "compression_ratio": 1.1126760563380282
+                }
+            ]
+        },
+        {
+            "test_id": "HI-001",
+            "audio_path": "D:\\FinVoice-AI\\audio\\final_20261207_173239_HI-001_1.wav",
+            "configuration": "C_prompt_free_no_vad",
+            "mode": "prompt_free",
+            "text": "maryak le kist ke tarik kub hai",
+            "accepted": false,
+            "safety": {
+                "safety_version": "1.3",
+                "passed": false,
+                "reason": "language_script_mismatch",
+                "issues": [
+                    "language_script_mismatch",
+                    "segment_1_low_logprob"
+                ],
+                "warnings": [],
+                "next_action": "request_clarification",
+                "baseline_safety": {
+                    "passed": false,
+                    "reason": "language_script_mismatch",
+                    "script_distribution": {
+                        "en": 1.0
+                    }
+                },
+                "prompt_analysis": {
+                    "word_count": 7,
+                    "vocabulary_overlap": 0.0,
+                    "longest_matching_sequence": 0,
+                    "sequence_ratio": 0.0,
+                    "prompt_copy_detected": false
+                },
+                "keyword_analysis": {
+                    "total_items": 1,
+                    "matched_items": [],
+                    "match_ratio": 0.0,
+                    "keyword_list_detected": false
+                },
+                "segment_analysis": {
+                    "passed": false,
+                    "issues": [
+                        "segment_1_low_logprob"
+                    ],
+                    "warnings": [],
+                    "segment_count": 1,
+                    "average_logprob": -1.086,
+                    "minimum_logprob": -1.0860062758127849,
+                    "maximum_no_speech_probability": 0.029622359201312065,
+                    "maximum_compression_ratio": 0.7948717948717948
+                },
+                "duration_after_vad": 8.0
+            },
+            "reason": "language_script_mismatch",
+            "processing_time": 0.9857,
+            "duration_after_vad": 8.0,
+            "segments": [
+                {
+                    "start": 0.0,
+                    "end": 4.0,
+                    "text": "maryak le kist ke tarik kub hai",
+                    "avg_logprob": -1.0860062758127849,
+                    "no_speech_probability": 0.029622359201312065,
+                    "compression_ratio": 0.7948717948717948
+                }
+            ]
+        },
+        {
+            "test_id": "HI-001",
+            "audio_path": "D:\\FinVoice-AI\\audio\\final_20261207_173239_HI-001_1.wav",
+            "configuration": "D_hotwords_no_vad",
+            "mode": "hotwords_only",
+            "text": "मेर्यागले, किस्त, के तारीख, कुप है",
+            "accepted": true,
+            "safety": {
+                "safety_version": "1.3",
+                "passed": true,
+                "reason": "enhanced_transcription_safety_passed",
+                "issues": [],
+                "warnings": [],
+                "next_action": "classify_intent",
+                "baseline_safety": {
+                    "passed": true,
+                    "reason": "transcription_safety_passed",
+                    "script_distribution": {
+                        "hi": 1.0
+                    }
+                },
+                "prompt_analysis": {
+                    "word_count": 6,
+                    "vocabulary_overlap": 0.3333,
+                    "longest_matching_sequence": 1,
+                    "sequence_ratio": 0.1667,
+                    "prompt_copy_detected": false
+                },
+                "keyword_analysis": {
+                    "total_items": 4,
+                    "matched_items": [
+                        "किस्त"
+                    ],
+                    "match_ratio": 0.25,
+                    "keyword_list_detected": false
+                },
+                "segment_analysis": {
+                    "passed": true,
+                    "issues": [],
+                    "warnings": [],
+                    "segment_count": 1,
+                    "average_logprob": -0.4999,
+                    "minimum_logprob": -0.4999311099181304,
+                    "maximum_no_speech_probability": 0.03219706192612648,
+                    "maximum_compression_ratio": 1.178082191780822
+                },
+                "duration_after_vad": 8.0
+            },
+            "reason": "enhanced_transcription_safety_passed",
+            "processing_time": 1.9532,
+            "duration_after_vad": 8.0,
+            "segments": [
+                {
+                    "start": 0.0,
+                    "end": 5.0,
+                    "text": "मेर्यागले, किस्त, के तारीख, कुप है",
+                    "avg_logprob": -0.4999311099181304,
+                    "no_speech_probability": 0.03219706192612648,
+                    "compression_ratio": 1.178082191780822
+                }
+            ]
+        },
+        {
+            "test_id": "HI-002",
+            "audio_path": "D:\\FinVoice-AI\\audio\\final_20261207_173239_HI-002_1.wav",
+            "configuration": "A_prompt_free_vad",
+            "mode": "prompt_free",
+            "text": "Pursl non ke liye ko on se dastabe chaiye.",
+            "accepted": false,
+            "safety": {
+                "safety_version": "1.3",
+                "passed": false,
+                "reason": "language_script_mismatch",
+                "issues": [
+                    "language_script_mismatch"
+                ],
+                "warnings": [],
+                "next_action": "request_clarification",
+                "baseline_safety": {
+                    "passed": false,
+                    "reason": "language_script_mismatch",
+                    "script_distribution": {
+                        "en": 1.0
+                    }
+                },
+                "prompt_analysis": {
+                    "word_count": 9,
+                    "vocabulary_overlap": 0.0,
+                    "longest_matching_sequence": 0,
+                    "sequence_ratio": 0.0,
+                    "prompt_copy_detected": false
+                },
+                "keyword_analysis": {
+                    "total_items": 1,
+                    "matched_items": [],
+                    "match_ratio": 0.0,
+                    "keyword_list_detected": false
+                },
+                "segment_analysis": {
+                    "passed": true,
+                    "issues": [],
+                    "warnings": [],
+                    "segment_count": 1,
+                    "average_logprob": -0.9008,
+                    "minimum_logprob": -0.9007513135671615,
+                    "maximum_no_speech_probability": 0.005801372230052948,
+                    "maximum_compression_ratio": 0.8936170212765957
+                },
+                "duration_after_vad": 4.8
+            },
+            "reason": "language_script_mismatch",
+            "processing_time": 1.1774,
+            "duration_after_vad": 4.8,
+            "segments": [
+                {
+                    "start": 1.26,
+                    "end": 6.26,
+                    "text": "Pursl non ke liye ko on se dastabe chaiye.",
+                    "avg_logprob": -0.9007513135671615,
+                    "no_speech_probability": 0.005801372230052948,
+                    "compression_ratio": 0.8936170212765957
+                }
+            ]
+        },
+        {
+            "test_id": "HI-002",
+            "audio_path": "D:\\FinVoice-AI\\audio\\final_20261207_173239_HI-002_1.wav",
+            "configuration": "B_hotwords_vad",
+            "mode": "hotwords_only",
+            "text": "परस्ल, लोन, के दे, कोन, से, दस्तावेजाये",
+            "accepted": true,
+            "safety": {
+                "safety_version": "1.3",
+                "passed": true,
+                "reason": "enhanced_transcription_safety_passed",
+                "issues": [],
+                "warnings": [],
+                "next_action": "classify_intent",
+                "baseline_safety": {
+                    "passed": true,
+                    "reason": "transcription_safety_passed",
+                    "script_distribution": {
+                        "hi": 1.0
+                    }
+                },
+                "prompt_analysis": {
+                    "word_count": 7,
+                    "vocabulary_overlap": 0.1429,
+                    "longest_matching_sequence": 1,
+                    "sequence_ratio": 0.1429,
+                    "prompt_copy_detected": false
+                },
+                "keyword_analysis": {
+                    "total_items": 6,
+                    "matched_items": [
+                        "लोन"
+                    ],
+                    "match_ratio": 0.1667,
+                    "keyword_list_detected": false
+                },
+                "segment_analysis": {
+                    "passed": true,
+                    "issues": [],
+                    "warnings": [],
+                    "segment_count": 1,
+                    "average_logprob": -0.5469,
+                    "minimum_logprob": -0.5468876187394305,
+                    "maximum_no_speech_probability": 0.0033017508685588837,
+                    "maximum_compression_ratio": 1.3013698630136987
+                },
+                "duration_after_vad": 4.8
+            },
+            "reason": "enhanced_transcription_safety_passed",
+            "processing_time": 2.1019,
+            "duration_after_vad": 4.8,
+            "segments": [
+                {
+                    "start": 1.26,
+                    "end": 6.06,
+                    "text": "परस्ल, लोन, के दे, कोन, से, दस्तावेजाये",
+                    "avg_logprob": -0.5468876187394305,
+                    "no_speech_probability": 0.0033017508685588837,
+                    "compression_ratio": 1.3013698630136987
+                }
+            ]
+        },
+        {
+            "test_id": "HI-002",
+            "audio_path": "D:\\FinVoice-AI\\audio\\final_20261207_173239_HI-002_1.wav",
+            "configuration": "C_prompt_free_no_vad",
+            "mode": "prompt_free",
+            "text": "Pursl non ke liye ko nanset dastabhe chaiye.",
+            "accepted": false,
+            "safety": {
+                "safety_version": "1.3",
+                "passed": false,
+                "reason": "language_script_mismatch",
+                "issues": [
+                    "language_script_mismatch"
+                ],
+                "warnings": [],
+                "next_action": "request_clarification",
+                "baseline_safety": {
+                    "passed": false,
+                    "reason": "language_script_mismatch",
+                    "script_distribution": {
+                        "en": 1.0
+                    }
+                },
+                "prompt_analysis": {
+                    "word_count": 8,
+                    "vocabulary_overlap": 0.0,
+                    "longest_matching_sequence": 0,
+                    "sequence_ratio": 0.0,
+                    "prompt_copy_detected": false
+                },
+                "keyword_analysis": {
+                    "total_items": 1,
+                    "matched_items": [],
+                    "match_ratio": 0.0,
+                    "keyword_list_detected": false
+                },
+                "segment_analysis": {
+                    "passed": true,
+                    "issues": [],
+                    "warnings": [],
+                    "segment_count": 1,
+                    "average_logprob": -0.9194,
+                    "minimum_logprob": -0.9194108735431324,
+                    "maximum_no_speech_probability": 0.12212692201137543,
+                    "maximum_compression_ratio": 0.8627450980392157
+                },
+                "duration_after_vad": 8.0
+            },
+            "reason": "language_script_mismatch",
+            "processing_time": 1.0936,
+            "duration_after_vad": 8.0,
+            "segments": [
+                {
+                    "start": 0.0,
+                    "end": 7.0,
+                    "text": "Pursl non ke liye ko nanset dastabhe chaiye.",
+                    "avg_logprob": -0.9194108735431324,
+                    "no_speech_probability": 0.12212692201137543,
+                    "compression_ratio": 0.8627450980392157
+                }
+            ]
+        },
+        {
+            "test_id": "HI-002",
+            "audio_path": "D:\\FinVoice-AI\\audio\\final_20261207_173239_HI-002_1.wav",
+            "configuration": "D_hotwords_no_vad",
+            "mode": "hotwords_only",
+            "text": "परस्ल लोन, के ले, कोलन, से दस्तावेजाये",
+            "accepted": true,
+            "safety": {
+                "safety_version": "1.3",
+                "passed": true,
+                "reason": "enhanced_transcription_safety_passed",
+                "issues": [],
+                "warnings": [],
+                "next_action": "classify_intent",
+                "baseline_safety": {
+                    "passed": true,
+                    "reason": "transcription_safety_passed",
+                    "script_distribution": {
+                        "hi": 1.0
+                    }
+                },
+                "prompt_analysis": {
+                    "word_count": 7,
+                    "vocabulary_overlap": 0.1429,
+                    "longest_matching_sequence": 1,
+                    "sequence_ratio": 0.1429,
+                    "prompt_copy_detected": false
+                },
+                "keyword_analysis": {
+                    "total_items": 4,
+                    "matched_items": [],
+                    "match_ratio": 0.0,
+                    "keyword_list_detected": false
+                },
+                "segment_analysis": {
+                    "passed": true,
+                    "issues": [],
+                    "warnings": [],
+                    "segment_count": 1,
+                    "average_logprob": -0.6071,
+                    "minimum_logprob": -0.6070962712168694,
+                    "maximum_no_speech_probability": 0.09106316417455673,
+                    "maximum_compression_ratio": 1.2972972972972974
+                },
+                "duration_after_vad": 8.0
+            },
+            "reason": "enhanced_transcription_safety_passed",
+            "processing_time": 1.923,
+            "duration_after_vad": 8.0,
+            "segments": [
+                {
+                    "start": 0.0,
+                    "end": 8.0,
+                    "text": "परस्ल लोन, के ले, कोलन, से दस्तावेजाये",
+                    "avg_logprob": -0.6070962712168694,
+                    "no_speech_probability": 0.09106316417455673,
+                    "compression_ratio": 1.2972972972972974
+                }
+            ]
+        },
+        {
+            "test_id": "HI-003",
+            "audio_path": "D:\\FinVoice-AI\\audio\\final_20261207_173239_HI-003_1.wav",
+            "configuration": "A_prompt_free_vad",
+            "mode": "prompt_free",
+            "text": "میرے loan پر کتنہ بھی آچ لگے گا",
+            "accepted": false,
+            "safety": {
+                "safety_version": "1.3",
+                "passed": false,
+                "reason": "language_script_mismatch",
+                "issues": [
+                    "language_script_mismatch"
+                ],
+                "warnings": [],
+                "next_action": "request_clarification",
+                "baseline_safety": {
+                    "passed": false,
+                    "reason": "language_script_mismatch",
+                    "script_distribution": {
+                        "other": 0.8333,
+                        "en": 0.1667
+                    }
+                },
+                "prompt_analysis": {
+                    "word_count": 8,
+                    "vocabulary_overlap": 0.0,
+                    "longest_matching_sequence": 0,
+                    "sequence_ratio": 0.0,
+                    "prompt_copy_detected": false
+                },
+                "keyword_analysis": {
+                    "total_items": 1,
+                    "matched_items": [],
+                    "match_ratio": 0.0,
+                    "keyword_list_detected": false
+                },
+                "segment_analysis": {
+                    "passed": true,
+                    "issues": [],
+                    "warnings": [],
+                    "segment_count": 1,
+                    "average_logprob": -0.7751,
+                    "minimum_logprob": -0.7751438563520258,
+                    "maximum_no_speech_probability": 0.019174914807081223,
+                    "maximum_compression_ratio": 0.8225806451612904
+                },
+                "duration_after_vad": 3.392
+            },
+            "reason": "language_script_mismatch",
+            "processing_time": 1.3664,
+            "duration_after_vad": 3.392,
+            "segments": [
+                {
+                    "start": 0.78,
+                    "end": 3.78,
+                    "text": "میرے loan پر کتنہ بھی آچ لگے گا",
+                    "avg_logprob": -0.7751438563520258,
+                    "no_speech_probability": 0.019174914807081223,
+                    "compression_ratio": 0.8225806451612904
+                }
+            ]
+        },
+        {
+            "test_id": "HI-003",
+            "audio_path": "D:\\FinVoice-AI\\audio\\final_20261207_173239_HI-003_1.wav",
+            "configuration": "B_hotwords_vad",
+            "mode": "hotwords_only",
+            "text": "भुगतान, पुगतान, पुगतान, पुगतान, पुगतान, पुगतान, पुगतान, पुगतान, पुगतान, पुगतान, पुगतान, पुगतान, पुगतान, पुगतान, पुगतान, पुगतान, पुगतान, पुगतान, पुगतान, पुगतान, पुगतान, पुगतान, प�",
+            "accepted": false,
+            "safety": {
+                "safety_version": "1.3",
+                "passed": false,
+                "reason": "corrupted_unicode",
+                "issues": [
+                    "corrupted_unicode",
+                    "segment_1_high_compression"
+                ],
+                "warnings": [],
+                "next_action": "request_clarification",
+                "baseline_safety": {
+                    "passed": false,
+                    "reason": "corrupted_unicode",
+                    "script_distribution": {
+                        "hi": 1.0
+                    }
+                },
+                "prompt_analysis": {
+                    "word_count": 23,
+                    "vocabulary_overlap": 0.0435,
+                    "longest_matching_sequence": 1,
+                    "sequence_ratio": 0.0435,
+                    "prompt_copy_detected": false
+                },
+                "keyword_analysis": {
+                    "total_items": 23,
+                    "matched_items": [
+                        "भुगतान"
+                    ],
+                    "match_ratio": 0.0435,
+                    "keyword_list_detected": false
+                },
+                "segment_analysis": {
+                    "passed": false,
+                    "issues": [
+                        "segment_1_high_compression"
+                    ],
+                    "warnings": [],
+                    "segment_count": 1,
+                    "average_logprob": -0.1804,
+                    "minimum_logprob": -0.18043971803453235,
+                    "maximum_no_speech_probability": 0.003003654070198536,
+                    "maximum_compression_ratio": 10.878048780487806
+                },
+                "duration_after_vad": 3.392
+            },
+            "reason": "corrupted_unicode",
+            "processing_time": 8.6071,
+            "duration_after_vad": 3.392,
+            "segments": [
+                {
+                    "start": 0.78,
+                    "end": 4.17,
+                    "text": "भुगतान, पुगतान, पुगतान, पुगतान, पुगतान, पुगतान, पुगतान, पुगतान, पुगतान, पुगतान, पुगतान, पुगतान, पुगतान, पुगतान, पुगतान, पुगतान, पुगतान, पुगतान, पुगतान, पुगतान, पुगतान, पुगतान, प�",
+                    "avg_logprob": -0.18043971803453235,
+                    "no_speech_probability": 0.003003654070198536,
+                    "compression_ratio": 10.878048780487806
+                }
+            ]
+        },
+        {
+            "test_id": "HI-003",
+            "audio_path": "D:\\FinVoice-AI\\audio\\final_20261207_173239_HI-003_1.wav",
+            "configuration": "C_prompt_free_no_vad",
+            "mode": "prompt_free",
+            "text": "میریلون پر کتنہ بھیاچ لگے گا",
+            "accepted": false,
+            "safety": {
+                "safety_version": "1.3",
+                "passed": false,
+                "reason": "language_script_mismatch",
+                "issues": [
+                    "language_script_mismatch"
+                ],
+                "warnings": [],
+                "next_action": "request_clarification",
+                "baseline_safety": {
+                    "passed": false,
+                    "reason": "language_script_mismatch",
+                    "script_distribution": {
+                        "other": 1.0
+                    }
+                },
+                "prompt_analysis": {
+                    "word_count": 6,
+                    "vocabulary_overlap": 0.0,
+                    "longest_matching_sequence": 0,
+                    "sequence_ratio": 0.0,
+                    "prompt_copy_detected": false
+                },
+                "keyword_analysis": {
+                    "total_items": 1,
+                    "matched_items": [],
+                    "match_ratio": 0.0,
+                    "keyword_list_detected": false
+                },
+                "segment_analysis": {
+                    "passed": true,
+                    "issues": [],
+                    "warnings": [],
+                    "segment_count": 1,
+                    "average_logprob": -0.7834,
+                    "minimum_logprob": -0.783447959206321,
+                    "maximum_no_speech_probability": 0.03556613624095917,
+                    "maximum_compression_ratio": 0.85
+                },
+                "duration_after_vad": 8.0
+            },
+            "reason": "language_script_mismatch",
+            "processing_time": 1.0827,
+            "duration_after_vad": 8.0,
+            "segments": [
+                {
+                    "start": 0.0,
+                    "end": 4.0,
+                    "text": "میریلون پر کتنہ بھیاچ لگے گا",
+                    "avg_logprob": -0.783447959206321,
+                    "no_speech_probability": 0.03556613624095917,
+                    "compression_ratio": 0.85
+                }
+            ]
+        },
+        {
+            "test_id": "HI-003",
+            "audio_path": "D:\\FinVoice-AI\\audio\\final_20261207_173239_HI-003_1.wav",
+            "configuration": "D_hotwords_no_vad",
+            "mode": "hotwords_only",
+            "text": "भुगतान, भुगतान, भुगतान, भुगतान, भुगतान, भुगतान, भुगतान, भुगतान, भुगतान, भुगतान, भुगतान, भुगतान, भुगतान, भुगतान, भुगतान, भुगतान, भुगतान, भुगतान, भुगतान, भुगतान, भुगतान, भुगतान, भ�",
+            "accepted": false,
+            "safety": {
+                "safety_version": "1.3",
+                "passed": false,
+                "reason": "corrupted_unicode",
+                "issues": [
+                    "corrupted_unicode",
+                    "keyword_list_hallucination",
+                    "segment_1_high_compression"
+                ],
+                "warnings": [
+                    "high_financial_vocabulary_overlap"
+                ],
+                "next_action": "request_clarification",
+                "baseline_safety": {
+                    "passed": false,
+                    "reason": "corrupted_unicode",
+                    "script_distribution": {
+                        "hi": 1.0
+                    }
+                },
+                "prompt_analysis": {
+                    "word_count": 23,
+                    "vocabulary_overlap": 0.9565,
+                    "longest_matching_sequence": 1,
+                    "sequence_ratio": 0.0435,
+                    "prompt_copy_detected": false
+                },
+                "keyword_analysis": {
+                    "total_items": 23,
+                    "matched_items": [
+                        "भुगतान",
+                        "भुगतान",
+                        "भुगतान",
+                        "भुगतान",
+                        "भुगतान",
+                        "भुगतान",
+                        "भुगतान",
+                        "भुगतान",
+                        "भुगतान",
+                        "भुगतान",
+                        "भुगतान",
+                        "भुगतान",
+                        "भुगतान",
+                        "भुगतान",
+                        "भुगतान",
+                        "भुगतान",
+                        "भुगतान",
+                        "भुगतान",
+                        "भुगतान",
+                        "भुगतान",
+                        "भुगतान",
+                        "भुगतान"
+                    ],
+                    "match_ratio": 0.9565,
+                    "keyword_list_detected": true
+                },
+                "segment_analysis": {
+                    "passed": false,
+                    "issues": [
+                        "segment_1_high_compression"
+                    ],
+                    "warnings": [],
+                    "segment_count": 1,
+                    "average_logprob": -0.1528,
+                    "minimum_logprob": -0.15283046722412108,
+                    "maximum_no_speech_probability": 0.003338141832500696,
+                    "maximum_compression_ratio": 11.435897435897436
+                },
+                "duration_after_vad": 8.0
+            },
+            "reason": "corrupted_unicode",
+            "processing_time": 8.4089,
+            "duration_after_vad": 8.0,
+            "segments": [
+                {
+                    "start": 0.0,
+                    "end": 8.0,
+                    "text": "भुगतान, भुगतान, भुगतान, भुगतान, भुगतान, भुगतान, भुगतान, भुगतान, भुगतान, भुगतान, भुगतान, भुगतान, भुगतान, भुगतान, भुगतान, भुगतान, भुगतान, भुगतान, भुगतान, भुगतान, भुगतान, भुगतान, भ�",
+                    "avg_logprob": -0.15283046722412108,
+                    "no_speech_probability": 0.003338141832500696,
+                    "compression_ratio": 11.435897435897436
+                }
+            ]
+        },
+        {
+            "test_id": "BN-001",
+            "audio_path": "D:\\FinVoice-AI\\audio\\final_20261207_173239_BN-001_1.wav",
+            "configuration": "A_prompt_free_vad",
+            "mode": "prompt_free",
+            "text": "aamad puri bhatto kestit lu tarik kato",
+            "accepted": false,
+            "safety": {
+                "safety_version": "1.3",
+                "passed": false,
+                "reason": "language_script_mismatch",
+                "issues": [
+                    "language_script_mismatch"
+                ],
+                "warnings": [],
+                "next_action": "request_clarification",
+                "baseline_safety": {
+                    "passed": false,
+                    "reason": "language_script_mismatch",
+                    "script_distribution": {
+                        "en": 1.0
+                    }
+                },
+                "prompt_analysis": {
+                    "word_count": 7,
+                    "vocabulary_overlap": 0.0,
+                    "longest_matching_sequence": 0,
+                    "sequence_ratio": 0.0,
+                    "prompt_copy_detected": false
+                },
+                "keyword_analysis": {
+                    "total_items": 1,
+                    "matched_items": [],
+                    "match_ratio": 0.0,
+                    "keyword_list_detected": false
+                },
+                "segment_analysis": {
+                    "passed": true,
+                    "issues": [],
+                    "warnings": [],
+                    "segment_count": 1,
+                    "average_logprob": -0.9752,
+                    "minimum_logprob": -0.9751765477029901,
+                    "maximum_no_speech_probability": 0.03629429638385773,
+                    "maximum_compression_ratio": 0.8444444444444444
+                },
+                "duration_after_vad": 4.288
+            },
+            "reason": "language_script_mismatch",
+            "processing_time": 1.1185,
+            "duration_after_vad": 4.288,
+            "segments": [
+                {
+                    "start": 0.94,
+                    "end": 4.94,
+                    "text": "aamad puri bhatto kestit lu tarik kato",
+                    "avg_logprob": -0.9751765477029901,
+                    "no_speech_probability": 0.03629429638385773,
+                    "compression_ratio": 0.8444444444444444
+                }
+            ]
+        },
+        {
+            "test_id": "BN-001",
+            "audio_path": "D:\\FinVoice-AI\\audio\\final_20261207_173239_BN-001_1.wav",
+            "configuration": "B_hotwords_vad",
+            "mode": "hotwords_only",
+            "text": "পেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেন",
+            "accepted": false,
+            "safety": {
+                "safety_version": "1.3",
+                "passed": false,
+                "reason": "repetitive_hallucination",
+                "issues": [
+                    "repetitive_hallucination",
+                    "segment_1_high_compression"
+                ],
+                "warnings": [],
+                "next_action": "request_clarification",
+                "baseline_safety": {
+                    "passed": false,
+                    "reason": "repetitive_hallucination",
+                    "script_distribution": {
+                        "bn": 1.0
+                    }
+                },
+                "prompt_analysis": {
+                    "word_count": 1,
+                    "vocabulary_overlap": 0.0,
+                    "longest_matching_sequence": 0,
+                    "sequence_ratio": 0.0,
+                    "prompt_copy_detected": false
+                },
+                "keyword_analysis": {
+                    "total_items": 1,
+                    "matched_items": [],
+                    "match_ratio": 0.0,
+                    "keyword_list_detected": false
+                },
+                "segment_analysis": {
+                    "passed": false,
+                    "issues": [
+                        "segment_1_high_compression"
+                    ],
+                    "warnings": [],
+                    "segment_count": 1,
+                    "average_logprob": -0.2498,
+                    "minimum_logprob": -0.24981995900472007,
+                    "maximum_no_speech_probability": 0.18022944033145905,
+                    "maximum_compression_ratio": 14.052631578947368
+                },
+                "duration_after_vad": 4.288
+            },
+            "reason": "repetitive_hallucination",
+            "processing_time": 9.7445,
+            "duration_after_vad": 4.288,
+            "segments": [
+                {
+                    "start": 0.94,
+                    "end": 5.22,
+                    "text": "পেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেন",
+                    "avg_logprob": -0.24981995900472007,
+                    "no_speech_probability": 0.18022944033145905,
+                    "compression_ratio": 14.052631578947368
+                }
+            ]
+        },
+        {
+            "test_id": "BN-001",
+            "audio_path": "D:\\FinVoice-AI\\audio\\final_20261207_173239_BN-001_1.wav",
+            "configuration": "C_prompt_free_no_vad",
+            "mode": "prompt_free",
+            "text": "aad puri bhatto kestit lu tarik kato",
+            "accepted": false,
+            "safety": {
+                "safety_version": "1.3",
+                "passed": false,
+                "reason": "language_script_mismatch",
+                "issues": [
+                    "language_script_mismatch",
+                    "segment_1_low_logprob"
+                ],
+                "warnings": [],
+                "next_action": "request_clarification",
+                "baseline_safety": {
+                    "passed": false,
+                    "reason": "language_script_mismatch",
+                    "script_distribution": {
+                        "en": 1.0
+                    }
+                },
+                "prompt_analysis": {
+                    "word_count": 7,
+                    "vocabulary_overlap": 0.0,
+                    "longest_matching_sequence": 0,
+                    "sequence_ratio": 0.0,
+                    "prompt_copy_detected": false
+                },
+                "keyword_analysis": {
+                    "total_items": 1,
+                    "matched_items": [],
+                    "match_ratio": 0.0,
+                    "keyword_list_detected": false
+                },
+                "segment_analysis": {
+                    "passed": false,
+                    "issues": [
+                        "segment_1_low_logprob"
+                    ],
+                    "warnings": [],
+                    "segment_count": 1,
+                    "average_logprob": -1.1277,
+                    "minimum_logprob": -1.1277063025368586,
+                    "maximum_no_speech_probability": 0.06014556437730789,
+                    "maximum_compression_ratio": 0.8181818181818182
+                },
+                "duration_after_vad": 8.0
+            },
+            "reason": "language_script_mismatch",
+            "processing_time": 1.0648,
+            "duration_after_vad": 8.0,
+            "segments": [
+                {
+                    "start": 0.0,
+                    "end": 5.0,
+                    "text": "aad puri bhatto kestit lu tarik kato",
+                    "avg_logprob": -1.1277063025368586,
+                    "no_speech_probability": 0.06014556437730789,
+                    "compression_ratio": 0.8181818181818182
+                }
+            ]
+        },
+        {
+            "test_id": "BN-001",
+            "audio_path": "D:\\FinVoice-AI\\audio\\final_20261207_173239_BN-001_1.wav",
+            "configuration": "D_hotwords_no_vad",
+            "mode": "hotwords_only",
+            "text": "পেনেন্নেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেন",
+            "accepted": false,
+            "safety": {
+                "safety_version": "1.3",
+                "passed": false,
+                "reason": "repetitive_hallucination",
+                "issues": [
+                    "repetitive_hallucination",
+                    "segment_1_high_compression"
+                ],
+                "warnings": [],
+                "next_action": "request_clarification",
+                "baseline_safety": {
+                    "passed": false,
+                    "reason": "repetitive_hallucination",
+                    "script_distribution": {
+                        "bn": 1.0
+                    }
+                },
+                "prompt_analysis": {
+                    "word_count": 1,
+                    "vocabulary_overlap": 0.0,
+                    "longest_matching_sequence": 0,
+                    "sequence_ratio": 0.0,
+                    "prompt_copy_detected": false
+                },
+                "keyword_analysis": {
+                    "total_items": 1,
+                    "matched_items": [],
+                    "match_ratio": 0.0,
+                    "keyword_list_detected": false
+                },
+                "segment_analysis": {
+                    "passed": false,
+                    "issues": [
+                        "segment_1_high_compression"
+                    ],
+                    "warnings": [],
+                    "segment_count": 1,
+                    "average_logprob": -0.2653,
+                    "minimum_logprob": -0.2652964740329319,
+                    "maximum_no_speech_probability": 0.5574806928634644,
+                    "maximum_compression_ratio": 10.68
+                },
+                "duration_after_vad": 8.0
+            },
+            "reason": "repetitive_hallucination",
+            "processing_time": 9.2441,
+            "duration_after_vad": 8.0,
+            "segments": [
+                {
+                    "start": 0.0,
+                    "end": 8.0,
+                    "text": "পেনেন্নেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেন",
+                    "avg_logprob": -0.2652964740329319,
+                    "no_speech_probability": 0.5574806928634644,
+                    "compression_ratio": 10.68
+                }
+            ]
+        },
+        {
+            "test_id": "BN-002",
+            "audio_path": "D:\\FinVoice-AI\\audio\\final_20261207_173239_BN-002_1.wav",
+            "configuration": "A_prompt_free_vad",
+            "mode": "prompt_free",
+            "text": "GOLD LONAR JONNO KIKI LOTE LADBAY",
+            "accepted": false,
+            "safety": {
+                "safety_version": "1.3",
+                "passed": false,
+                "reason": "language_script_mismatch",
+                "issues": [
+                    "language_script_mismatch",
+                    "segment_1_low_logprob"
+                ],
+                "warnings": [],
+                "next_action": "request_clarification",
+                "baseline_safety": {
+                    "passed": false,
+                    "reason": "language_script_mismatch",
+                    "script_distribution": {
+                        "en": 1.0
+                    }
+                },
+                "prompt_analysis": {
+                    "word_count": 6,
+                    "vocabulary_overlap": 0.0,
+                    "longest_matching_sequence": 0,
+                    "sequence_ratio": 0.0,
+                    "prompt_copy_detected": false
+                },
+                "keyword_analysis": {
+                    "total_items": 1,
+                    "matched_items": [],
+                    "match_ratio": 0.0,
+                    "keyword_list_detected": false
+                },
+                "segment_analysis": {
+                    "passed": false,
+                    "issues": [
+                        "segment_1_low_logprob"
+                    ],
+                    "warnings": [],
+                    "segment_count": 1,
+                    "average_logprob": -1.0523,
+                    "minimum_logprob": -1.0523152351379395,
+                    "maximum_no_speech_probability": 0.07539939135313034,
+                    "maximum_compression_ratio": 0.825
+                },
+                "duration_after_vad": 4.512
+            },
+            "reason": "language_script_mismatch",
+            "processing_time": 1.0826,
+            "duration_after_vad": 4.512,
+            "segments": [
+                {
+                    "start": 0.85,
+                    "end": 4.85,
+                    "text": "GOLD LONAR JONNO KIKI LOTE LADBAY",
+                    "avg_logprob": -1.0523152351379395,
+                    "no_speech_probability": 0.07539939135313034,
+                    "compression_ratio": 0.825
+                }
+            ]
+        },
+        {
+            "test_id": "BN-002",
+            "audio_path": "D:\\FinVoice-AI\\audio\\final_20261207_173239_BN-002_1.wav",
+            "configuration": "B_hotwords_vad",
+            "mode": "hotwords_only",
+            "text": "পেমেন্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য",
+            "accepted": false,
+            "safety": {
+                "safety_version": "1.3",
+                "passed": false,
+                "reason": "repetitive_hallucination",
+                "issues": [
+                    "repetitive_hallucination",
+                    "segment_1_high_compression"
+                ],
+                "warnings": [],
+                "next_action": "request_clarification",
+                "baseline_safety": {
+                    "passed": false,
+                    "reason": "repetitive_hallucination",
+                    "script_distribution": {
+                        "bn": 1.0
+                    }
+                },
+                "prompt_analysis": {
+                    "word_count": 1,
+                    "vocabulary_overlap": 0.0,
+                    "longest_matching_sequence": 0,
+                    "sequence_ratio": 0.0,
+                    "prompt_copy_detected": false
+                },
+                "keyword_analysis": {
+                    "total_items": 1,
+                    "matched_items": [],
+                    "match_ratio": 0.0,
+                    "keyword_list_detected": false
+                },
+                "segment_analysis": {
+                    "passed": false,
+                    "issues": [
+                        "segment_1_high_compression"
+                    ],
+                    "warnings": [],
+                    "segment_count": 1,
+                    "average_logprob": -0.2703,
+                    "minimum_logprob": -0.2703049850463867,
+                    "maximum_no_speech_probability": 0.13413278758525848,
+                    "maximum_compression_ratio": 9.206896551724139
+                },
+                "duration_after_vad": 4.512
+            },
+            "reason": "repetitive_hallucination",
+            "processing_time": 9.9509,
+            "duration_after_vad": 4.512,
+            "segments": [
+                {
+                    "start": 0.85,
+                    "end": 5.36,
+                    "text": "পেমেন্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য",
+                    "avg_logprob": -0.2703049850463867,
+                    "no_speech_probability": 0.13413278758525848,
+                    "compression_ratio": 9.206896551724139
+                }
+            ]
+        },
+        {
+            "test_id": "BN-002",
+            "audio_path": "D:\\FinVoice-AI\\audio\\final_20261207_173239_BN-002_1.wav",
+            "configuration": "C_prompt_free_no_vad",
+            "mode": "prompt_free",
+            "text": "GOLD LONAR JONNO KIKI LUTHI LATBEC",
+            "accepted": false,
+            "safety": {
+                "safety_version": "1.3",
+                "passed": false,
+                "reason": "language_script_mismatch",
+                "issues": [
+                    "language_script_mismatch",
+                    "segment_1_low_logprob"
+                ],
+                "warnings": [],
+                "next_action": "request_clarification",
+                "baseline_safety": {
+                    "passed": false,
+                    "reason": "language_script_mismatch",
+                    "script_distribution": {
+                        "en": 1.0
+                    }
+                },
+                "prompt_analysis": {
+                    "word_count": 6,
+                    "vocabulary_overlap": 0.0,
+                    "longest_matching_sequence": 0,
+                    "sequence_ratio": 0.0,
+                    "prompt_copy_detected": false
+                },
+                "keyword_analysis": {
+                    "total_items": 1,
+                    "matched_items": [],
+                    "match_ratio": 0.0,
+                    "keyword_list_detected": false
+                },
+                "segment_analysis": {
+                    "passed": false,
+                    "issues": [
+                        "segment_1_low_logprob"
+                    ],
+                    "warnings": [],
+                    "segment_count": 1,
+                    "average_logprob": -1.0988,
+                    "minimum_logprob": -1.0987502282316035,
+                    "maximum_no_speech_probability": 0.23543062806129456,
+                    "maximum_compression_ratio": 0.85
+                },
+                "duration_after_vad": 8.0
+            },
+            "reason": "language_script_mismatch",
+            "processing_time": 1.0852,
+            "duration_after_vad": 8.0,
+            "segments": [
+                {
+                    "start": 0.0,
+                    "end": 7.0,
+                    "text": "GOLD LONAR JONNO KIKI LUTHI LATBEC",
+                    "avg_logprob": -1.0987502282316035,
+                    "no_speech_probability": 0.23543062806129456,
+                    "compression_ratio": 0.85
+                }
+            ]
+        },
+        {
+            "test_id": "BN-002",
+            "audio_path": "D:\\FinVoice-AI\\audio\\final_20261207_173239_BN-002_1.wav",
+            "configuration": "D_hotwords_no_vad",
+            "mode": "hotwords_only",
+            "text": "পেমেনেন্যেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেন",
+            "accepted": false,
+            "safety": {
+                "safety_version": "1.3",
+                "passed": false,
+                "reason": "repetitive_hallucination",
+                "issues": [
+                    "repetitive_hallucination",
+                    "segment_1_high_compression"
+                ],
+                "warnings": [],
+                "next_action": "request_clarification",
+                "baseline_safety": {
+                    "passed": false,
+                    "reason": "repetitive_hallucination",
+                    "script_distribution": {
+                        "bn": 1.0
+                    }
+                },
+                "prompt_analysis": {
+                    "word_count": 1,
+                    "vocabulary_overlap": 0.0,
+                    "longest_matching_sequence": 0,
+                    "sequence_ratio": 0.0,
+                    "prompt_copy_detected": false
+                },
+                "keyword_analysis": {
+                    "total_items": 1,
+                    "matched_items": [],
+                    "match_ratio": 0.0,
+                    "keyword_list_detected": false
+                },
+                "segment_analysis": {
+                    "passed": false,
+                    "issues": [
+                        "segment_1_high_compression"
+                    ],
+                    "warnings": [],
+                    "segment_count": 1,
+                    "average_logprob": -0.2975,
+                    "minimum_logprob": -0.2974670961168077,
+                    "maximum_no_speech_probability": 0.4780818521976471,
+                    "maximum_compression_ratio": 8.612903225806452
+                },
+                "duration_after_vad": 8.0
+            },
+            "reason": "repetitive_hallucination",
+            "processing_time": 9.5939,
+            "duration_after_vad": 8.0,
+            "segments": [
+                {
+                    "start": 0.0,
+                    "end": 8.0,
+                    "text": "পেমেনেন্যেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেন",
+                    "avg_logprob": -0.2974670961168077,
+                    "no_speech_probability": 0.4780818521976471,
+                    "compression_ratio": 8.612903225806452
+                }
+            ]
+        },
+        {
+            "test_id": "BN-003",
+            "audio_path": "D:\\FinVoice-AI\\audio\\final_20261207_173239_BN-003_1.wav",
+            "configuration": "A_prompt_free_vad",
+            "mode": "prompt_free",
+            "text": "our linear baki taka kato",
+            "accepted": false,
+            "safety": {
+                "safety_version": "1.3",
+                "passed": false,
+                "reason": "language_script_mismatch",
+                "issues": [
+                    "language_script_mismatch",
+                    "segment_1_low_logprob"
+                ],
+                "warnings": [],
+                "next_action": "request_clarification",
+                "baseline_safety": {
+                    "passed": false,
+                    "reason": "language_script_mismatch",
+                    "script_distribution": {
+                        "en": 1.0
+                    }
+                },
+                "prompt_analysis": {
+                    "word_count": 5,
+                    "vocabulary_overlap": 0.0,
+                    "longest_matching_sequence": 0,
+                    "sequence_ratio": 0.0,
+                    "prompt_copy_detected": false
+                },
+                "keyword_analysis": {
+                    "total_items": 1,
+                    "matched_items": [],
+                    "match_ratio": 0.0,
+                    "keyword_list_detected": false
+                },
+                "segment_analysis": {
+                    "passed": false,
+                    "issues": [
+                        "segment_1_low_logprob"
+                    ],
+                    "warnings": [],
+                    "segment_count": 1,
+                    "average_logprob": -1.0987,
+                    "minimum_logprob": -1.0987094315615566,
+                    "maximum_no_speech_probability": 0.05639918893575668,
+                    "maximum_compression_ratio": 0.7575757575757576
+                },
+                "duration_after_vad": 3.808
+            },
+            "reason": "language_script_mismatch",
+            "processing_time": 1.0913,
+            "duration_after_vad": 3.808,
+            "segments": [
+                {
+                    "start": 0.37,
+                    "end": 3.87,
+                    "text": "our linear baki taka kato",
+                    "avg_logprob": -1.0987094315615566,
+                    "no_speech_probability": 0.05639918893575668,
+                    "compression_ratio": 0.7575757575757576
+                }
+            ]
+        },
+        {
+            "test_id": "BN-003",
+            "audio_path": "D:\\FinVoice-AI\\audio\\final_20261207_173239_BN-003_1.wav",
+            "configuration": "B_hotwords_vad",
+            "mode": "hotwords_only",
+            "text": "পেনেন্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য",
+            "accepted": false,
+            "safety": {
+                "safety_version": "1.3",
+                "passed": false,
+                "reason": "repetitive_hallucination",
+                "issues": [
+                    "repetitive_hallucination",
+                    "segment_1_high_compression"
+                ],
+                "warnings": [],
+                "next_action": "request_clarification",
+                "baseline_safety": {
+                    "passed": false,
+                    "reason": "repetitive_hallucination",
+                    "script_distribution": {
+                        "bn": 1.0
+                    }
+                },
+                "prompt_analysis": {
+                    "word_count": 1,
+                    "vocabulary_overlap": 0.0,
+                    "longest_matching_sequence": 0,
+                    "sequence_ratio": 0.0,
+                    "prompt_copy_detected": false
+                },
+                "keyword_analysis": {
+                    "total_items": 1,
+                    "matched_items": [],
+                    "match_ratio": 0.0,
+                    "keyword_list_detected": false
+                },
+                "segment_analysis": {
+                    "passed": false,
+                    "issues": [
+                        "segment_1_high_compression"
+                    ],
+                    "warnings": [],
+                    "segment_count": 1,
+                    "average_logprob": -0.2615,
+                    "minimum_logprob": -0.26153590732150606,
+                    "maximum_no_speech_probability": 0.15252487361431122,
+                    "maximum_compression_ratio": 10.26923076923077
+                },
+                "duration_after_vad": 3.808
+            },
+            "reason": "repetitive_hallucination",
+            "processing_time": 9.6937,
+            "duration_after_vad": 3.808,
+            "segments": [
+                {
+                    "start": 0.37,
+                    "end": 4.17,
+                    "text": "পেনেন্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য্য",
+                    "avg_logprob": -0.26153590732150606,
+                    "no_speech_probability": 0.15252487361431122,
+                    "compression_ratio": 10.26923076923077
+                }
+            ]
+        },
+        {
+            "test_id": "BN-003",
+            "audio_path": "D:\\FinVoice-AI\\audio\\final_20261207_173239_BN-003_1.wav",
+            "configuration": "C_prompt_free_no_vad",
+            "mode": "prompt_free",
+            "text": "our linear baki taka kato",
+            "accepted": false,
+            "safety": {
+                "safety_version": "1.3",
+                "passed": false,
+                "reason": "language_script_mismatch",
+                "issues": [
+                    "language_script_mismatch",
+                    "segment_1_low_logprob"
+                ],
+                "warnings": [],
+                "next_action": "request_clarification",
+                "baseline_safety": {
+                    "passed": false,
+                    "reason": "language_script_mismatch",
+                    "script_distribution": {
+                        "en": 1.0
+                    }
+                },
+                "prompt_analysis": {
+                    "word_count": 5,
+                    "vocabulary_overlap": 0.0,
+                    "longest_matching_sequence": 0,
+                    "sequence_ratio": 0.0,
+                    "prompt_copy_detected": false
+                },
+                "keyword_analysis": {
+                    "total_items": 1,
+                    "matched_items": [],
+                    "match_ratio": 0.0,
+                    "keyword_list_detected": false
+                },
+                "segment_analysis": {
+                    "passed": false,
+                    "issues": [
+                        "segment_1_low_logprob"
+                    ],
+                    "warnings": [],
+                    "segment_count": 1,
+                    "average_logprob": -1.1317,
+                    "minimum_logprob": -1.1316570368680088,
+                    "maximum_no_speech_probability": 0.09453953802585602,
+                    "maximum_compression_ratio": 0.7575757575757576
+                },
+                "duration_after_vad": 8.0
+            },
+            "reason": "language_script_mismatch",
+            "processing_time": 0.9429,
+            "duration_after_vad": 8.0,
+            "segments": [
+                {
+                    "start": 0.0,
+                    "end": 4.0,
+                    "text": "our linear baki taka kato",
+                    "avg_logprob": -1.1316570368680088,
+                    "no_speech_probability": 0.09453953802585602,
+                    "compression_ratio": 0.7575757575757576
+                }
+            ]
+        },
+        {
+            "test_id": "BN-003",
+            "audio_path": "D:\\FinVoice-AI\\audio\\final_20261207_173239_BN-003_1.wav",
+            "configuration": "D_hotwords_no_vad",
+            "mode": "hotwords_only",
+            "text": "পেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেন",
+            "accepted": false,
+            "safety": {
+                "safety_version": "1.3",
+                "passed": false,
+                "reason": "repetitive_hallucination",
+                "issues": [
+                    "repetitive_hallucination",
+                    "segment_1_high_compression"
+                ],
+                "warnings": [],
+                "next_action": "request_clarification",
+                "baseline_safety": {
+                    "passed": false,
+                    "reason": "repetitive_hallucination",
+                    "script_distribution": {
+                        "bn": 1.0
+                    }
+                },
+                "prompt_analysis": {
+                    "word_count": 1,
+                    "vocabulary_overlap": 0.0,
+                    "longest_matching_sequence": 0,
+                    "sequence_ratio": 0.0,
+                    "prompt_copy_detected": false
+                },
+                "keyword_analysis": {
+                    "total_items": 1,
+                    "matched_items": [],
+                    "match_ratio": 0.0,
+                    "keyword_list_detected": false
+                },
+                "segment_analysis": {
+                    "passed": false,
+                    "issues": [
+                        "segment_1_high_compression"
+                    ],
+                    "warnings": [],
+                    "segment_count": 1,
+                    "average_logprob": -0.2561,
+                    "minimum_logprob": -0.2561013963487413,
+                    "maximum_no_speech_probability": 0.24589134752750397,
+                    "maximum_compression_ratio": 14.052631578947368
+                },
+                "duration_after_vad": 8.0
+            },
+            "reason": "repetitive_hallucination",
+            "processing_time": 9.6028,
+            "duration_after_vad": 8.0,
+            "segments": [
+                {
+                    "start": 0.0,
+                    "end": 8.0,
+                    "text": "পেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেনেন",
+                    "avg_logprob": -0.2561013963487413,
+                    "no_speech_probability": 0.24589134752750397,
+                    "compression_ratio": 14.052631578947368
+                }
+            ]
+        }
+    ]
+}

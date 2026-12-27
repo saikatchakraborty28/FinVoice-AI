@@ -1,0 +1,29 @@
+{
+    "version": "1.0",
+    "accepted": false,
+    "text": "",
+    "language": "en",
+    "customer_confirmed": false,
+    "attempt_count": 3,
+    "max_attempts": 3,
+    "next_action": "request_text_input",
+    "reason": "maximum_attempts_exhausted",
+    "total_time": 33.7871,
+    "attempts": [
+        {
+            "attempt": 1,
+            "status": "recording_or_stt_failed",
+            "reason": "Recording is too quiet. Speak closer to the microphone."
+        },
+        {
+            "attempt": 2,
+            "status": "recording_or_stt_failed",
+            "reason": "Recording is too quiet. Speak closer to the microphone."
+        },
+        {
+            "attempt": 3,
+            "status": "recording_or_stt_failed",
+            "reason": "Recording is too quiet. Speak closer to the microphone."
+        }
+    ]
+}

@@ -1,0 +1,42 @@
+{
+    "project": "FinVoice AI",
+    "assistant_version": "1.0",
+    "session_id": "b06baa9f370f4709a9bc93d167629efe",
+    "session_started_at": "2026-12-07T17:28:55.661349+00:00",
+    "session_active": false,
+    "total_turns": 1,
+    "error_free_turns": 1,
+    "runtime_errors": 0,
+    "grounded_responses": 1,
+    "fallback_turns": 0,
+    "language_distribution": {
+        "en": 1
+    },
+    "initialization_time_seconds": 0.134026,
+    "average_turn_seconds": 60.538492,
+    "session_duration_seconds": 96.327094,
+    "history": [
+        {
+            "turn_id": 1,
+            "language": "en",
+            "intent": "interest_rate",
+            "input_mode": "voice",
+            "response_status": "generated",
+            "grounded": true,
+            "source_ids": [
+                "KB004"
+            ],
+            "next_action": "continue_session",
+            "fallback_used": false,
+            "error": null,
+            "performance": {
+                "input_pipeline_seconds": 60.535499,
+                "response_generation_seconds": 0.002951,
+                "total_turn_seconds": 60.538492
+            }
+        }
+    ],
+    "can_access_customer_data": false,
+    "can_modify_database": false,
+    "can_execute_financial_action": false
+}

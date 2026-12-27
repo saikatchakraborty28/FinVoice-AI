@@ -1,0 +1,115 @@
+{
+    "project": "FinVoice AI",
+    "task": "08.1",
+    "component": "Application Configuration",
+    "version": "1.0",
+    "configuration": {
+        "project": "FinVoice AI",
+        "version": "1.0",
+        "project_root": "D:\\FinVoice-AI",
+        "language": "auto",
+        "input_mode": "menu",
+        "supported_languages": [
+            "auto",
+            "en",
+            "hi",
+            "bn"
+        ],
+        "speech_enabled": true,
+        "offline_only": false,
+        "private_text_only": false,
+        "online_public_tts_enabled": true,
+        "private_offline_tts_enabled": true,
+        "online_private_tts_enabled": false,
+        "financial_transactions_enabled": false,
+        "synthetic_demo_only": true,
+        "database_path": "D:\\FinVoice-AI\\data\\finvoice.db",
+        "knowledge_base_path": "D:\\FinVoice-AI\\knowledge_base\\financial_kb.json",
+        "intent_model_directory": "D:\\FinVoice-AI\\models\\v2.2",
+        "stt_model_directory": "D:\\FinVoice-AI\\models\\stt\\base",
+        "audio_runtime_directory": "D:\\FinVoice-AI\\audio\\tts_runtime",
+        "report_directory": "D:\\FinVoice-AI\\reports\\application"
+    },
+    "summary": {
+        "total_checks": 15,
+        "passed": 15,
+        "failed": 0,
+        "success_rate": 100.0,
+        "execution_time_seconds": 0.003082,
+        "approved": true
+    },
+    "results": [
+        {
+            "check": "financial_database",
+            "path": "D:\\FinVoice-AI\\data\\finvoice.db",
+            "passed": true
+        },
+        {
+            "check": "knowledge_base",
+            "path": "D:\\FinVoice-AI\\knowledge_base\\financial_kb.json",
+            "passed": true
+        },
+        {
+            "check": "stt_model_weights",
+            "path": "D:\\FinVoice-AI\\models\\stt\\base\\model.bin",
+            "passed": true
+        },
+        {
+            "check": "stt_model_configuration",
+            "path": "D:\\FinVoice-AI\\models\\stt\\base\\config.json",
+            "passed": true
+        },
+        {
+            "check": "stt_tokenizer",
+            "path": "D:\\FinVoice-AI\\models\\stt\\base\\tokenizer.json",
+            "passed": true
+        },
+        {
+            "check": "intent_classifier",
+            "path": "D:\\FinVoice-AI\\src\\intent_classifier.py",
+            "passed": true
+        },
+        {
+            "check": "integrated_assistant",
+            "path": "D:\\FinVoice-AI\\src\\integrated_assistant.py",
+            "passed": true
+        },
+        {
+            "check": "speech_to_text",
+            "path": "D:\\FinVoice-AI\\src\\speech_to_text_v131.py",
+            "passed": true
+        },
+        {
+            "check": "text_to_speech",
+            "path": "D:\\FinVoice-AI\\src\\text_to_speech.py",
+            "passed": true
+        },
+        {
+            "check": "financial_normalizer",
+            "path": "D:\\FinVoice-AI\\src\\financial_text_normalizer.py",
+            "passed": true
+        },
+        {
+            "check": "normalized_tts",
+            "path": "D:\\FinVoice-AI\\src\\normalized_tts.py",
+            "passed": true
+        },
+        {
+            "check": "intent_model_artifacts",
+            "path": "D:\\FinVoice-AI\\models\\v2.2",
+            "passed": true
+        },
+        {
+            "check": "financial_transactions_disabled",
+            "passed": true
+        },
+        {
+            "check": "private_cloud_tts_disabled",
+            "passed": true
+        },
+        {
+            "check": "synthetic_demo_restriction",
+            "passed": true
+        }
+    ]
+}

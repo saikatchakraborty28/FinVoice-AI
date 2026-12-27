@@ -1,0 +1,5 @@
+model,cv_f1_macro,best_params,training_seconds
+Linear SVM,0.5991380950204479,"{'classifier__C': 0.5, 'features__char__ngram_range': (2, 5), 'features__transformer_weights': {'word': 1.0, 'char': 1.0}}",8.83
+Logistic Regression,0.5764033170895916,"{'classifier__C': 50, 'features__char__ngram_range': (2, 5), 'features__transformer_weights': {'word': 1.0, 'char': 1.0}}",12.548
+Multinomial NB,0.5286002983371404,"{'classifier__alpha': 0.1, 'features__char__ngram_range': (2, 5), 'features__transformer_weights': {'word': 1.0, 'char': 1.0}}",1.931
+Complement NB,0.5256568739902073,"{'classifier__alpha': 0.01, 'features__char__ngram_range': (3, 5), 'features__transformer_weights': {'word': 0.5, 'char': 1.5}}",1.904

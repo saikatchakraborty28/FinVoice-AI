@@ -1,0 +1,310 @@
+{
+    "version": "1.0",
+    "accepted": true,
+    "text": "What is the interest rate for a personal loan?",
+    "language": "en",
+    "customer_confirmed": true,
+    "attempt_count": 1,
+    "max_attempts": 3,
+    "next_action": "classify_intent",
+    "reason": "customer_confirmed_transcription",
+    "total_time": 26.0718,
+    "attempts": [
+        {
+            "attempt": 1,
+            "status": "confirmed",
+            "reason": null,
+            "audio_path": "D:\\FinVoice-AI\\audio\\controlled_attempt_1.wav",
+            "audio_quality": {
+                "peak_amplitude": 0.177429,
+                "rms_amplitude": 0.010479,
+                "rms_dbfs": -39.59,
+                "clipping_percentage": 0.0,
+                "is_silent": false,
+                "is_clipped": false,
+                "quality_passed": true
+            },
+            "stt_result": {
+                "version": "1.3.1",
+                "model": "faster-whisper-base",
+                "device": "cpu",
+                "compute_type": "int8",
+                "beam_size": 5,
+                "text": "What is the interest rate for a personal loan?",
+                "diagnostic_text": "What is the interest rate for a personal loan?",
+                "unconfirmed_suggestion": null,
+                "preliminary_text": "",
+                "language": "en",
+                "language_name": "English",
+                "language_detection_mode": "specified",
+                "language_probability": null,
+                "language_probability_measured": false,
+                "accepted": true,
+                "reason": "safe_candidate_agreement",
+                "next_action": "classify_intent",
+                "selected_mode": "prompt_free",
+                "dual_pass_used": true,
+                "fallback_used": false,
+                "decoding_attempt_count": 2,
+                "max_decoding_attempts": 2,
+                "candidate_comparison": {
+                    "selector_version": "1.0",
+                    "accepted": true,
+                    "reason": "safe_candidate_agreement",
+                    "selected_candidate": {
+                        "mode": "prompt_free",
+                        "text": "What is the interest rate for a personal loan?",
+                        "language": "en",
+                        "accepted": true,
+                        "reason": "enhanced_transcription_safety_passed",
+                        "safety": {
+                            "safety_version": "1.3",
+                            "passed": true,
+                            "reason": "enhanced_transcription_safety_passed",
+                            "issues": [],
+                            "warnings": [],
+                            "next_action": "classify_intent",
+                            "baseline_safety": {
+                                "passed": true,
+                                "reason": "transcription_safety_passed",
+                                "script_distribution": {
+                                    "en": 1.0
+                                }
+                            },
+                            "prompt_analysis": {
+                                "word_count": 9,
+                                "vocabulary_overlap": 0.4444,
+                                "longest_matching_sequence": 2,
+                                "sequence_ratio": 0.2222,
+                                "prompt_copy_detected": false
+                            },
+                            "keyword_analysis": {
+                                "total_items": 1,
+                                "matched_items": [],
+                                "match_ratio": 0.0,
+                                "keyword_list_detected": false
+                            },
+                            "segment_analysis": {
+                                "passed": true,
+                                "issues": [],
+                                "warnings": [],
+                                "segment_count": 1,
+                                "average_logprob": -0.3565,
+                                "minimum_logprob": -0.35649344554314244,
+                                "maximum_no_speech_probability": 0.03197747841477394,
+                                "maximum_compression_ratio": 0.8846153846153846
+                            },
+                            "duration_after_vad": 4.288
+                        },
+                        "segments": [
+                            {
+                                "start": 3.6,
+                                "end": 7.32,
+                                "text": "What is the interest rate for a personal loan?",
+                                "avg_logprob": -0.35649344554314244,
+                                "no_speech_probability": 0.03197747841477394,
+                                "compression_ratio": 0.8846153846153846
+                            }
+                        ],
+                        "segment_count": 1,
+                        "duration_after_vad": 4.288,
+                        "processing_time": 2.1042
+                    },
+                    "unconfirmed_suggestion": null,
+                    "candidate_a_safe": true,
+                    "candidate_b_safe": true,
+                    "agreement": {
+                        "exact_agreement": true,
+                        "word_similarity": 1.0,
+                        "character_similarity": 1.0
+                    },
+                    "next_action": "classify_intent"
+                },
+                "safety": {
+                    "safety_version": "1.3",
+                    "passed": true,
+                    "reason": "enhanced_transcription_safety_passed",
+                    "issues": [],
+                    "warnings": [],
+                    "next_action": "classify_intent",
+                    "baseline_safety": {
+                        "passed": true,
+                        "reason": "transcription_safety_passed",
+                        "script_distribution": {
+                            "en": 1.0
+                        }
+                    },
+                    "prompt_analysis": {
+                        "word_count": 9,
+                        "vocabulary_overlap": 0.4444,
+                        "longest_matching_sequence": 2,
+                        "sequence_ratio": 0.2222,
+                        "prompt_copy_detected": false
+                    },
+                    "keyword_analysis": {
+                        "total_items": 1,
+                        "matched_items": [],
+                        "match_ratio": 0.0,
+                        "keyword_list_detected": false
+                    },
+                    "segment_analysis": {
+                        "passed": true,
+                        "issues": [],
+                        "warnings": [],
+                        "segment_count": 1,
+                        "average_logprob": -0.3565,
+                        "minimum_logprob": -0.35649344554314244,
+                        "maximum_no_speech_probability": 0.03197747841477394,
+                        "maximum_compression_ratio": 0.8846153846153846
+                    },
+                    "duration_after_vad": 4.288
+                },
+                "audio": {
+                    "sample_rate": 16000,
+                    "channels": 1,
+                    "duration": 8.0,
+                    "samples": 128000,
+                    "rms_amplitude": 0.010479
+                },
+                "duration_after_vad": 4.288,
+                "model_load_time": 0.9502659999998286,
+                "language_detection_time": 0.0,
+                "decoding_time": 3.1985,
+                "processing_time": 3.2017,
+                "real_time_factor": 0.4002,
+                "faster_than_real_time": true,
+                "segment_count": 1,
+                "segments": [
+                    {
+                        "start": 3.6,
+                        "end": 7.32,
+                        "text": "What is the interest rate for a personal loan?",
+                        "avg_logprob": -0.35649344554314244,
+                        "no_speech_probability": 0.03197747841477394,
+                        "compression_ratio": 0.8846153846153846
+                    }
+                ],
+                "attempts": [
+                    {
+                        "mode": "prompt_free",
+                        "text": "What is the interest rate for a personal loan?",
+                        "language": "en",
+                        "accepted": true,
+                        "reason": "enhanced_transcription_safety_passed",
+                        "safety": {
+                            "safety_version": "1.3",
+                            "passed": true,
+                            "reason": "enhanced_transcription_safety_passed",
+                            "issues": [],
+                            "warnings": [],
+                            "next_action": "classify_intent",
+                            "baseline_safety": {
+                                "passed": true,
+                                "reason": "transcription_safety_passed",
+                                "script_distribution": {
+                                    "en": 1.0
+                                }
+                            },
+                            "prompt_analysis": {
+                                "word_count": 9,
+                                "vocabulary_overlap": 0.4444,
+                                "longest_matching_sequence": 2,
+                                "sequence_ratio": 0.2222,
+                                "prompt_copy_detected": false
+                            },
+                            "keyword_analysis": {
+                                "total_items": 1,
+                                "matched_items": [],
+                                "match_ratio": 0.0,
+                                "keyword_list_detected": false
+                            },
+                            "segment_analysis": {
+                                "passed": true,
+                                "issues": [],
+                                "warnings": [],
+                                "segment_count": 1,
+                                "average_logprob": -0.3565,
+                                "minimum_logprob": -0.35649344554314244,
+                                "maximum_no_speech_probability": 0.03197747841477394,
+                                "maximum_compression_ratio": 0.8846153846153846
+                            },
+                            "duration_after_vad": 4.288
+                        },
+                        "segments": [
+                            {
+                                "start": 3.6,
+                                "end": 7.32,
+                                "text": "What is the interest rate for a personal loan?",
+                                "avg_logprob": -0.35649344554314244,
+                                "no_speech_probability": 0.03197747841477394,
+                                "compression_ratio": 0.8846153846153846
+                            }
+                        ],
+                        "segment_count": 1,
+                        "duration_after_vad": 4.288,
+                        "processing_time": 2.1042
+                    },
+                    {
+                        "mode": "hotwords_only",
+                        "text": "what is the interest rate for a personal loan?",
+                        "language": "en",
+                        "accepted": true,
+                        "reason": "enhanced_transcription_safety_passed",
+                        "safety": {
+                            "safety_version": "1.3",
+                            "passed": true,
+                            "reason": "enhanced_transcription_safety_passed",
+                            "issues": [],
+                            "warnings": [],
+                            "next_action": "classify_intent",
+                            "baseline_safety": {
+                                "passed": true,
+                                "reason": "transcription_safety_passed",
+                                "script_distribution": {
+                                    "en": 1.0
+                                }
+                            },
+                            "prompt_analysis": {
+                                "word_count": 9,
+                                "vocabulary_overlap": 0.4444,
+                                "longest_matching_sequence": 2,
+                                "sequence_ratio": 0.2222,
+                                "prompt_copy_detected": false
+                            },
+                            "keyword_analysis": {
+                                "total_items": 1,
+                                "matched_items": [],
+                                "match_ratio": 0.0,
+                                "keyword_list_detected": false
+                            },
+                            "segment_analysis": {
+                                "passed": true,
+                                "issues": [],
+                                "warnings": [],
+                                "segment_count": 1,
+                                "average_logprob": -0.4237,
+                                "minimum_logprob": -0.4236670182301448,
+                                "maximum_no_speech_probability": 0.016287686303257942,
+                                "maximum_compression_ratio": 0.9019607843137255
+                            },
+                            "duration_after_vad": 4.288
+                        },
+                        "segments": [
+                            {
+                                "start": 3.6,
+                                "end": 10.6,
+                                "text": "what is the interest rate for a personal loan?",
+                                "avg_logprob": -0.4236670182301448,
+                                "no_speech_probability": 0.016287686303257942,
+                                "compression_ratio": 0.9019607843137255
+                            }
+                        ],
+                        "segment_count": 1,
+                        "duration_after_vad": 4.288,
+                        "processing_time": 1.0943
+                    }
+                ]
+            }
+        }
+    ]
+}

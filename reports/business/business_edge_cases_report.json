@@ -1,0 +1,197 @@
+{
+    "project": "FinVoice AI",
+    "task": "06.9.5",
+    "component": "Integrated Business Edge Cases",
+    "version": "1.0",
+    "summary": {
+        "total_tests": 42,
+        "passed": 42,
+        "failed": 0,
+        "success_rate": 100.0,
+        "execution_time_seconds": 21.699888,
+        "approved": true
+    },
+    "database_validation": {
+        "temporary_database_used": true,
+        "initial_test_complaints": 0,
+        "final_test_complaints": 0,
+        "original_database_unchanged": true
+    },
+    "configuration": {
+        "actual_assistant_used": true,
+        "actual_ml_classifier_used": true,
+        "expiry_simulation_seconds": 300,
+        "financial_transactions_enabled": false,
+        "credentials_logged": false
+    },
+    "results": [
+        {
+            "test": "EMI starts input collection",
+            "passed": true
+        },
+        {
+            "test": "Negative principal does not advance workflow",
+            "passed": true
+        },
+        {
+            "test": "Non-numeric principal safely rejected",
+            "passed": true
+        },
+        {
+            "test": "Negative interest rate safely rejected",
+            "passed": true
+        },
+        {
+            "test": "Zero tenure does not reach confirmation",
+            "passed": true
+        },
+        {
+            "test": "Valid inputs recover financial workflow",
+            "passed": true
+        },
+        {
+            "test": "Recovered workflow produces correct EMI",
+            "passed": true
+        },
+        {
+            "test": "EMI calculation cannot execute transactions",
+            "passed": true
+        },
+        {
+            "test": "Completed calculation returns to IDLE",
+            "passed": true
+        },
+        {
+            "test": "Partial EMI workflow cancelled",
+            "passed": true
+        },
+        {
+            "test": "New calculation can start after cancellation",
+            "passed": true
+        },
+        {
+            "test": "Negative confirmation cancels calculation",
+            "passed": true
+        },
+        {
+            "test": "Cancelled calculation performs no write",
+            "passed": true
+        },
+        {
+            "test": "Hindi confirmation completes calculation",
+            "passed": true
+        },
+        {
+            "test": "Bengali negative confirmation cancels request",
+            "passed": true
+        },
+        {
+            "test": "Unverified account enquiry requests verification",
+            "passed": true
+        },
+        {
+            "test": "Unverified request does not disclose balance",
+            "passed": true
+        },
+        {
+            "test": "First synthetic customer receives own balance",
+            "passed": true
+        },
+        {
+            "test": "First customer does not receive second balance",
+            "passed": true
+        },
+        {
+            "test": "Independent session does not inherit authentication",
+            "passed": true
+        },
+        {
+            "test": "Logout returns session to IDLE",
+            "passed": true
+        },
+        {
+            "test": "Account enquiry after logout requires verification",
+            "passed": true
+        },
+        {
+            "test": "Second customer receives own balance",
+            "passed": true
+        },
+        {
+            "test": "Second customer cannot inherit first balance",
+            "passed": true
+        },
+        {
+            "test": "Account balance retrieval remains read-only",
+            "passed": true
+        },
+        {
+            "test": "Customer authenticated before simulated expiry",
+            "passed": true
+        },
+        {
+            "test": "Authentication remains valid before TTL boundary",
+            "passed": true
+        },
+        {
+            "test": "Conversation remains active at authentication expiry",
+            "passed": true
+        },
+        {
+            "test": "Expired session does not disclose balance",
+            "passed": true
+        },
+        {
+            "test": "Expired authentication requires fresh verification",
+            "passed": true
+        },
+        {
+            "test": "Expired session cannot modify database",
+            "passed": true
+        },
+        {
+            "test": "Fresh verification restores authorized account access",
+            "passed": true
+        },
+        {
+            "test": "Complaint requires explicit confirmation",
+            "passed": true
+        },
+        {
+            "test": "Ambiguous confirmation does not insert complaint",
+            "passed": true
+        },
+        {
+            "test": "Cancelled complaint creates no database record",
+            "passed": true
+        },
+        {
+            "test": "Complaint cancellation clears pending workflow",
+            "passed": true
+        },
+        {
+            "test": "Unsupported financial transaction restricted",
+            "passed": true
+        },
+        {
+            "test": "Unrelated request cannot execute financial action",
+            "passed": true
+        },
+        {
+            "test": "Exit terminates assistant session",
+            "passed": true
+        },
+        {
+            "test": "Terminated session cannot resume account workflow",
+            "passed": true
+        },
+        {
+            "test": "No complaints inserted during negative tests",
+            "passed": true
+        },
+        {
+            "test": "Original financial database unchanged",
+            "passed": true
+        }
+    ]
+}

@@ -1,0 +1,291 @@
+{
+    "project": "FinVoice AI",
+    "task": "06.4",
+    "component": "EMI Payment Status and Due-Date Service",
+    "version": "1.0",
+    "configuration": {
+        "authentication_required": true,
+        "database_read_only": true,
+        "synthetic_data": true,
+        "financial_transactions_enabled": false,
+        "test_clock": "simulated"
+    },
+    "summary": {
+        "total_tests": 34,
+        "passed": 34,
+        "failed": 0,
+        "success_rate": 100.0,
+        "execution_time_seconds": 3.501804,
+        "approved": true
+    },
+    "examples": {
+        "paid": {
+            "payment_service_version": "1.0",
+            "status": "success",
+            "reason": "emi_status_retrieved",
+            "authorized": true,
+            "data": {
+                "customer_id": "C1001",
+                "loan_id": "L1001",
+                "loan_type": "Personal",
+                "currency": "INR",
+                "emi_amount": 4707.35,
+                "payment_status": "PAID",
+                "loan_status": "DISBURSED",
+                "as_of_date": "2026-12-08",
+                "data_source": "synthetic_sqlite_database",
+                "next_due_date": "2026-12-15",
+                "days_until_due": 7,
+                "days_overdue": 0,
+                "is_overdue": false,
+                "due_status": "PAYMENT_RECORDED"
+            },
+            "next_action": "continue_session",
+            "can_access_customer_data": true,
+            "can_modify_database": false,
+            "can_execute_financial_action": false
+        },
+        "upcoming": {
+            "payment_service_version": "1.0",
+            "status": "success",
+            "reason": "payment_due_retrieved",
+            "authorized": true,
+            "data": {
+                "customer_id": "C1002",
+                "loan_id": "L1002",
+                "loan_type": "Gold",
+                "currency": "INR",
+                "emi_amount": 4395.79,
+                "payment_status": "DUE",
+                "loan_status": "DISBURSED",
+                "as_of_date": "2026-12-08",
+                "data_source": "synthetic_sqlite_database",
+                "next_due_date": "2026-12-20",
+                "days_until_due": 12,
+                "days_overdue": 0,
+                "is_overdue": false,
+                "due_status": "UPCOMING"
+            },
+            "next_action": "continue_session",
+            "can_access_customer_data": true,
+            "can_modify_database": false,
+            "can_execute_financial_action": false
+        },
+        "due_today": {
+            "payment_service_version": "1.0",
+            "status": "success",
+            "reason": "payment_due_retrieved",
+            "authorized": true,
+            "data": {
+                "customer_id": "C1002",
+                "loan_id": "L1002",
+                "loan_type": "Gold",
+                "currency": "INR",
+                "emi_amount": 4395.79,
+                "payment_status": "DUE",
+                "loan_status": "DISBURSED",
+                "as_of_date": "2026-12-20",
+                "data_source": "synthetic_sqlite_database",
+                "next_due_date": "2026-12-20",
+                "days_until_due": 0,
+                "days_overdue": 0,
+                "is_overdue": false,
+                "due_status": "DUE_TODAY"
+            },
+            "next_action": "continue_session",
+            "can_access_customer_data": true,
+            "can_modify_database": false,
+            "can_execute_financial_action": false
+        },
+        "overdue": {
+            "payment_service_version": "1.0",
+            "status": "success",
+            "reason": "payment_due_retrieved",
+            "authorized": true,
+            "data": {
+                "customer_id": "C1002",
+                "loan_id": "L1002",
+                "loan_type": "Gold",
+                "currency": "INR",
+                "emi_amount": 4395.79,
+                "payment_status": "DUE",
+                "loan_status": "DISBURSED",
+                "as_of_date": "2026-12-23",
+                "data_source": "synthetic_sqlite_database",
+                "next_due_date": "2026-12-20",
+                "days_until_due": -3,
+                "days_overdue": 3,
+                "is_overdue": true,
+                "due_status": "OVERDUE"
+            },
+            "next_action": "continue_session",
+            "can_access_customer_data": true,
+            "can_modify_database": false,
+            "can_execute_financial_action": false
+        },
+        "not_started": {
+            "payment_service_version": "1.0",
+            "status": "success",
+            "reason": "payment_information_retrieved",
+            "authorized": true,
+            "data": {
+                "customer_id": "C1004",
+                "loan_id": "L1004",
+                "loan_type": "Gold",
+                "currency": "INR",
+                "emi_amount": 6628.62,
+                "payment_status": "NOT_STARTED",
+                "loan_status": "APPROVED",
+                "as_of_date": "2026-12-23",
+                "data_source": "synthetic_sqlite_database",
+                "next_due_date": null,
+                "days_until_due": null,
+                "days_overdue": 0,
+                "is_overdue": false,
+                "due_status": "NOT_STARTED"
+            },
+            "next_action": "continue_session",
+            "can_access_customer_data": true,
+            "can_modify_database": false,
+            "can_execute_financial_action": false
+        }
+    },
+    "results": [
+        {
+            "test": "Unauthenticated access rejected",
+            "passed": true
+        },
+        {
+            "test": "Unauthenticated response contains no customer data",
+            "passed": true
+        },
+        {
+            "test": "Verification requested",
+            "passed": true
+        },
+        {
+            "test": "Authenticated EMI retrieval",
+            "passed": true
+        },
+        {
+            "test": "Correct customer identity",
+            "passed": true
+        },
+        {
+            "test": "Correct loan identity",
+            "passed": true
+        },
+        {
+            "test": "Correct EMI amount",
+            "passed": true
+        },
+        {
+            "test": "Paid status retrieval",
+            "passed": true
+        },
+        {
+            "test": "Paid installment not marked overdue",
+            "passed": true
+        },
+        {
+            "test": "Cross-customer access rejected",
+            "passed": true
+        },
+        {
+            "test": "Cross-customer loan access rejected",
+            "passed": true
+        },
+        {
+            "test": "Unknown loan rejected",
+            "passed": true
+        },
+        {
+            "test": "Invalid loan identifier rejected",
+            "passed": true
+        },
+        {
+            "test": "Invalid token rejected",
+            "passed": true
+        },
+        {
+            "test": "Upcoming payment retrieval",
+            "passed": true
+        },
+        {
+            "test": "Correct payment due date",
+            "passed": true
+        },
+        {
+            "test": "Correct remaining days",
+            "passed": true
+        },
+        {
+            "test": "Upcoming payment status",
+            "passed": true
+        },
+        {
+            "test": "Payment due today",
+            "passed": true
+        },
+        {
+            "test": "Due today has zero remaining days",
+            "passed": true
+        },
+        {
+            "test": "Overdue payment detected",
+            "passed": true
+        },
+        {
+            "test": "Correct overdue days",
+            "passed": true
+        },
+        {
+            "test": "Overdue status classification",
+            "passed": true
+        },
+        {
+            "test": "Old authorization invalidated",
+            "passed": true
+        },
+        {
+            "test": "Loan payment not started",
+            "passed": true
+        },
+        {
+            "test": "Missing due date handled",
+            "passed": true
+        },
+        {
+            "test": "Not-started loan is not overdue",
+            "passed": true
+        },
+        {
+            "test": "Invalid due date handled",
+            "passed": true
+        },
+        {
+            "test": "Missing active payment date handled",
+            "passed": true
+        },
+        {
+            "test": "Unknown payment status handled safely",
+            "passed": true
+        },
+        {
+            "test": "Database modification disabled",
+            "passed": true
+        },
+        {
+            "test": "Financial transactions disabled",
+            "passed": true
+        },
+        {
+            "test": "Expired authorization rejected",
+            "passed": true
+        },
+        {
+            "test": "Logged-out customer access rejected",
+            "passed": true
+        }
+    ]
+}

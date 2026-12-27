@@ -1,0 +1,91 @@
+﻿text,intent,language,V1.0_prediction,V1.0_correct,V2.0 Raw_prediction,V2.0 Raw_correct,V2.0 Calibrated_prediction,V2.0 Calibrated_correct,V2.1_prediction,V2.1_correct,V2.1_confidence,V2.1_accepted,V2.2_prediction,V2.2_correct,V2.2_confidence,V2.2_accepted
+hello am i connected to the help centre,greeting,en,greeting,True,human_agent,False,complaint,False,human_agent,False,0.4385592487101536,False,greeting,True,0.981363865318944,True
+a pleasant morning to the person answering,greeting,en,human_agent,False,human_agent,False,human_agent,False,human_agent,False,0.5062445640583482,True,goodbye,False,0.6915171347972096,False
+राम राम जी मेरी बात सुन रहे हैं,greeting,hi,human_agent,False,greeting,True,greeting,True,greeting,True,0.4122238374865705,False,greeting,True,0.9709123883590453,True
+प्रणाम क्या संपर्क हो गया है,greeting,hi,human_agent,False,human_agent,False,greeting,True,human_agent,False,0.29676658898379843,False,greeting,True,0.5027020901003972,False
+নমস্কার আমি কি ঠিক জায়গায় ফোন করেছি,greeting,bn,greeting,True,greeting,True,greeting,True,greeting,True,0.37600085726808746,False,greeting,True,0.8058962189752482,True
+সুপ্রভাত আমার কথা শোনা যাচ্ছে তো,greeting,bn,human_agent,False,human_agent,False,human_agent,False,human_agent,False,0.5126993605069113,True,complaint,False,0.26965546908869764,False
+i have to attend a meeting now farewell,goodbye,en,complaint,False,complaint,False,complaint,False,complaint,False,0.46290834320499014,False,goodbye,True,0.6901926735081042,False
+let us conclude here and reconnect tomorrow,goodbye,en,human_agent,False,human_agent,False,human_agent,False,human_agent,False,0.6019263543541192,True,human_agent,False,0.40380684395132066,False
+अब अनुमति दीजिए फिर मिलेंगे,goodbye,hi,goodbye,True,goodbye,True,greeting,False,goodbye,True,0.48098875670923613,False,goodbye,True,0.9992882984201285,True
+आज की चर्चा यहीं समाप्त करते हैं,goodbye,hi,goodbye,True,goodbye,True,goodbye,True,goodbye,True,0.4566414828588533,False,goodbye,True,0.6528445023668376,False
+এবার আসি আবার দেখা হবে,goodbye,bn,goodbye,True,goodbye,True,goodbye,True,goodbye,True,0.9829733722370255,True,goodbye,True,0.9992935885353162,True
+আজকের আলোচনা এখানেই শেষ করি,goodbye,bn,out_of_scope,False,out_of_scope,False,goodbye,True,out_of_scope,False,0.6132044927691894,True,goodbye,True,0.6840106585852926,False
+my car needs urgent repairs and i need unsecured funds,personal_loan,en,loan_foreclosure,False,personal_loan,True,personal_loan,True,personal_loan,True,0.8429235577652567,True,personal_loan,True,0.9836712049032148,True
+can i obtain credit to cover relocation costs,personal_loan,en,loan_foreclosure,False,gold_loan,False,human_agent,False,gold_loan,False,0.3656110192214899,False,loan_foreclosure,False,0.7919677632258793,True
+गाड़ी ठीक कराने के लिए बिना गिरवी पैसे चाहिए,personal_loan,hi,gold_loan,False,gold_loan,False,gold_loan,False,gold_loan,False,0.7601257294707396,True,personal_loan,True,0.95185116528978,True
+बच्चे की शादी के खर्च के लिए कर्ज लेना है,personal_loan,hi,personal_loan,True,personal_loan,True,personal_loan,True,personal_loan,True,0.6094868081474356,True,personal_loan,True,0.9138343631777766,True
+গাড়ি সারানোর জন্য বন্ধক ছাড়া টাকা চাই,personal_loan,bn,gold_loan,False,gold_loan,False,gold_loan,False,gold_loan,False,0.6444066982190833,True,personal_loan,True,0.9532210117334694,True
+সন্তানের বিয়ের খরচ মেটাতে ঋণ নিতে চাই,personal_loan,bn,loan_foreclosure,False,loan_foreclosure,False,personal_loan,True,loan_foreclosure,False,0.5000112980675815,True,loan_foreclosure,False,0.5320871754659063,False
+would my mother's gold anklets serve as security,gold_loan,en,gold_loan,True,gold_loan,True,gold_loan,True,gold_loan,True,0.6504377140659073,True,gold_loan,True,0.9843333544171841,True
+i wish to raise money using my precious metal ornaments,gold_loan,en,human_agent,False,complaint,False,complaint,False,complaint,False,0.322797120351152,False,gold_loan,True,0.7299288132945839,True
+मां के सोने के आभूषणों के बदले रकम मिलेगी,gold_loan,hi,gold_loan,True,gold_loan,True,gold_loan,True,gold_loan,True,0.8994098450786132,True,gold_loan,True,0.9992990519791543,True
+स्वर्ण हार को सुरक्षा में देकर धन चाहिए,gold_loan,hi,personal_loan,False,gold_loan,True,greeting,False,gold_loan,True,0.4523882567213758,False,personal_loan,False,0.8398142799536871,True
+মায়ের সোনার অলংকারের বিনিময়ে টাকা পাব কি,gold_loan,bn,gold_loan,True,gold_loan,True,gold_loan,True,gold_loan,True,0.8776042284643563,True,gold_loan,True,0.9986202598554355,True
+স্বর্ণের হার জামানত রেখে অর্থ চাই,gold_loan,bn,gold_loan,True,interest_rate,False,interest_rate,False,interest_rate,False,0.3892304613670841,False,gold_loan,True,0.6525430027178489,False
+would irregular freelance earnings disqualify me,loan_eligibility,en,human_agent,False,emi_calculation,False,human_agent,False,emi_calculation,False,0.41369446311018504,False,emi_calculation,False,0.5220549975035498,False
+am i eligible if i already have two active loans,loan_eligibility,en,complaint,False,complaint,False,complaint,False,complaint,False,0.5390339691364041,True,loan_eligibility,True,0.45002807089807323,False
+अनियमित कमाई वाले व्यक्ति को पात्र माना जाएगा,loan_eligibility,hi,loan_eligibility,True,loan_eligibility,True,loan_eligibility,True,loan_eligibility,True,0.73093381161197,True,loan_eligibility,True,0.965472718809647,True
+दो कर्ज पहले से होने पर नया ऋण मिल सकता है,loan_eligibility,hi,gold_loan,False,loan_foreclosure,False,loan_foreclosure,False,loan_foreclosure,False,0.5932862523780202,True,loan_foreclosure,False,0.758859861722809,True
+অনিয়মিত উপার্জন থাকলে কি ঋণের যোগ্য হব,loan_eligibility,bn,loan_eligibility,True,loan_eligibility,True,loan_status,False,loan_eligibility,True,0.8968483874446417,True,loan_eligibility,True,0.9972065178065194,True
+আগে থেকে দুটি ঋণ থাকলে নতুন ঋণ পাব কি,loan_eligibility,bn,gold_loan,False,loan_foreclosure,False,complaint,False,loan_foreclosure,False,0.41472921712850125,False,loan_foreclosure,False,0.6179261855184008,False
+what annual percentage would apply to my borrowing,interest_rate,en,interest_rate,True,interest_rate,True,interest_rate,True,interest_rate,True,0.73547294381441,True,interest_rate,True,0.959375486426724,True
+is the lending rate revised when market rates change,interest_rate,en,interest_rate,True,interest_rate,True,interest_rate,True,interest_rate,True,0.7211881789288358,True,interest_rate,True,0.9680125960358728,True
+मेरे कर्ज पर वार्षिक प्रतिशत कितना लगेगा,interest_rate,hi,interest_rate,True,interest_rate,True,interest_rate,True,interest_rate,True,0.7150901261900098,True,interest_rate,True,0.9801461563284215,True
+बाजार की दर बदलने पर ऋण का ब्याज बदलेगा क्या,interest_rate,hi,interest_rate,True,interest_rate,True,interest_rate,True,interest_rate,True,0.8651895093603501,True,interest_rate,True,0.9893448848061129,True
+আমার ঋণে বার্ষিক কত শতাংশ প্রযোজ্য হবে,interest_rate,bn,interest_rate,True,interest_rate,True,complaint,False,interest_rate,True,0.6224808109394717,True,interest_rate,True,0.9788801883600897,True
+বাজারের হার বদলালে ঋণের সুদ পরিবর্তিত হবে কি,interest_rate,bn,interest_rate,True,interest_rate,True,loan_status,False,interest_rate,True,0.9280126171090249,True,interest_rate,True,0.9837436224554899,True
+work out the monthly repayment on ninety thousand for thirty months,emi_calculation,en,emi_calculation,True,emi_calculation,True,emi_calculation,True,emi_calculation,True,0.7518623134320133,True,emi_calculation,True,0.9977336933315868,True
+how much per month for a two lakh borrowing at eleven percent,emi_calculation,en,emi_calculation,True,emi_calculation,True,loan_eligibility,False,emi_calculation,True,0.6876909195371664,True,emi_calculation,True,0.9896816513537601,True
+नब्बे हजार की तीस महीने वाली किस्त निकालें,emi_calculation,hi,emi_calculation,True,emi_calculation,True,emi_calculation,True,emi_calculation,True,0.8409092736218152,True,emi_calculation,True,0.9076387042733182,True
+ग्यारह प्रतिशत पर दो लाख की मासिक अदायगी कितनी बनेगी,emi_calculation,hi,emi_calculation,True,emi_calculation,True,emi_calculation,True,emi_calculation,True,0.8753933173422936,True,emi_calculation,True,0.9810455359713656,True
+নব্বই হাজারের ত্রিশ মাসের কিস্তি বের করুন,emi_calculation,bn,emi_calculation,True,emi_calculation,True,emi_status,False,emi_calculation,True,0.650896293310766,True,emi_calculation,True,0.992068504960679,True
+এগারো শতাংশে দুই লাখের মাসিক পরিশোধ কত হবে,emi_calculation,bn,emi_calculation,True,emi_calculation,True,goodbye,False,emi_calculation,True,0.5765070715907216,True,emi_calculation,True,0.9876305204509876,True
+my account was debited this morning has your ledger updated,emi_status,en,greeting,False,complaint,False,goodbye,False,complaint,False,0.7029267147281735,True,complaint,False,0.8659070474514924,True
+can you establish whether my last repayment reached you,emi_status,en,emi_status,True,payment_due,False,payment_due,False,payment_due,False,0.4511987038980714,False,emi_status,True,0.9040163154492246,True
+आज सुबह खाते से पैसे कटे क्या किस्त जमा दिख रही है,emi_status,hi,emi_status,True,complaint,False,emi_status,True,complaint,False,0.45184807172189984,False,emi_status,True,0.6572046925309916,False
+पिछली अदायगी आपके पास पहुंची या नहीं जांचें,emi_status,hi,complaint,False,emi_status,True,emi_status,True,emi_status,True,0.8824005150453255,True,emi_status,True,0.9891958624306177,True
+আজ সকালে টাকা কেটেছে কিস্তি জমা দেখাচ্ছে কি,emi_status,bn,emi_status,True,emi_status,True,loan_documents,False,emi_status,True,0.7167487549892116,True,emi_status,True,0.9834869164100789,True
+শেষ পরিশোধ আপনাদের কাছে পৌঁছেছে কি না দেখুন,emi_status,bn,emi_status,True,emi_status,True,human_agent,False,emi_status,True,0.37457193350461965,False,emi_status,True,0.3312933921783652,False
+by which day must this month's obligation be settled,payment_due,en,goodbye,False,goodbye,False,loan_documents,False,goodbye,False,0.3909749357741292,False,goodbye,False,0.3901312524926433,False
+am i late with any scheduled monthly repayment,payment_due,en,emi_calculation,False,emi_calculation,False,complaint,False,emi_calculation,False,0.5913429851711266,True,emi_calculation,False,0.5836813100467827,False
+इस महीने की देनदारी किस दिन तक चुकानी है,payment_due,hi,payment_due,True,emi_calculation,False,payment_due,True,emi_calculation,False,0.757282183119968,True,loan_foreclosure,False,0.3575384613081704,False
+क्या निर्धारित मासिक किस्त चुकाने में देर हो गई है,payment_due,hi,emi_calculation,False,emi_calculation,False,emi_calculation,False,emi_calculation,False,0.8328395923768359,True,emi_calculation,False,0.6867353437832395,False
+এই মাসের দেনা কোন দিনের মধ্যে মেটাতে হবে,payment_due,bn,emi_calculation,False,loan_documents,False,goodbye,False,loan_documents,False,0.6073863639581744,True,emi_calculation,False,0.43010747492192564,False
+নির্ধারিত মাসিক কিস্তি দিতে কি দেরি হয়ে গেছে,payment_due,bn,emi_calculation,False,emi_calculation,False,payment_due,True,emi_calculation,False,0.6632724923149487,True,emi_calculation,False,0.7588477961636433,True
+has the credit committee reached a decision on my request,loan_status,en,emi_status,False,loan_status,True,loan_status,True,loan_status,True,0.3583537438500367,False,loan_status,True,0.9850200120966521,True
+is disbursement pending after my approval,loan_status,en,loan_status,True,loan_status,True,loan_status,True,loan_status,True,0.6822442293016682,True,loan_status,True,0.7993570819361786,True
+ऋण समिति ने मेरे अनुरोध पर फैसला लिया क्या,loan_status,hi,gold_loan,False,loan_status,True,loan_status,True,loan_status,True,0.6268237919564424,True,loan_status,True,0.8367841318824645,True
+मंजूरी मिलने के बाद राशि जारी होना बाकी है क्या,loan_status,hi,payment_due,False,loan_status,True,payment_due,False,loan_status,True,0.7245588149093755,True,loan_status,True,0.8693454288628885,True
+ঋণ কমিটি আমার অনুরোধে সিদ্ধান্ত নিয়েছে কি,loan_status,bn,loan_status,True,loan_status,True,loan_status,True,loan_status,True,0.6408422663001838,True,loan_status,True,0.9576978160721904,True
+অনুমোদনের পরে টাকা ছাড়া এখনও বাকি আছে কি,loan_status,bn,loan_foreclosure,False,loan_status,True,loan_status,True,loan_status,True,0.5592181981922354,True,loan_status,True,0.9741489973643871,True
+would a driving licence suffice as proof of identity,loan_documents,en,loan_documents,True,loan_documents,True,loan_documents,True,loan_documents,True,0.8619505639168862,True,loan_documents,True,0.8890707110187074,True
+must i bring original salary certificates to the office,loan_documents,en,human_agent,False,loan_foreclosure,False,complaint,False,loan_foreclosure,False,0.3489763651726379,False,loan_documents,True,0.7785769710792786,True
+पहचान प्रमाण के लिए ड्राइविंग लाइसेंस चलेगा,loan_documents,hi,loan_documents,True,loan_documents,True,loan_documents,True,loan_documents,True,0.536357906606142,True,loan_documents,True,0.8487696164567077,True
+कार्यालय में मूल वेतन प्रमाणपत्र लाना जरूरी है,loan_documents,hi,loan_documents,True,loan_documents,True,loan_documents,True,loan_documents,True,0.8989454076719006,True,loan_documents,True,0.9942835279011968,True
+পরিচয়ের প্রমাণ হিসেবে ড্রাইভিং লাইসেন্স চলবে কি,loan_documents,bn,loan_documents,True,loan_documents,True,loan_documents,True,loan_documents,True,0.9395029456699585,True,loan_documents,True,0.9684113003805236,True
+অফিসে আসল বেতনের শংসাপত্র আনতে হবে কি,loan_documents,bn,loan_documents,True,loan_documents,True,goodbye,False,loan_documents,True,0.3331450210603921,False,loan_documents,True,0.9865168415920218,True
+i received a bonus and wish to extinguish my debt in full,loan_foreclosure,en,complaint,False,loan_foreclosure,True,complaint,False,loan_foreclosure,True,0.3836571685067785,False,loan_foreclosure,True,0.7043740385295386,False
+can the remaining credit contract be settled immediately,loan_foreclosure,en,loan_foreclosure,True,loan_eligibility,False,loan_foreclosure,True,loan_eligibility,False,0.36674926877780406,False,loan_foreclosure,True,0.90440256664073,True
+बोनस मिला है इसलिए पूरा कर्ज एकमुश्त समाप्त करना है,loan_foreclosure,hi,loan_foreclosure,True,loan_foreclosure,True,goodbye,False,loan_foreclosure,True,0.6015096986026898,True,loan_foreclosure,True,0.993928319793353,True
+शेष ऋण अनुबंध का तुरंत निपटारा हो सकता है,loan_foreclosure,hi,goodbye,False,loan_foreclosure,True,loan_foreclosure,True,loan_foreclosure,True,0.6341635218432905,True,loan_foreclosure,True,0.8600267775855556,True
+বোনাস পেয়েছি তাই পুরো ঋণ এককালীন মেটাতে চাই,loan_foreclosure,bn,loan_foreclosure,True,loan_foreclosure,True,loan_foreclosure,True,loan_foreclosure,True,0.8089517886435041,True,loan_foreclosure,True,0.9165218225504721,True
+অবশিষ্ট ঋণ চুক্তি এখনই নিষ্পত্তি করা যাবে কি,loan_foreclosure,bn,loan_eligibility,False,loan_foreclosure,True,loan_foreclosure,True,loan_foreclosure,True,0.3998153415035324,False,loan_foreclosure,True,0.5946995227356576,False
+your collection officer threatened me over the telephone,complaint,en,goodbye,False,goodbye,False,goodbye,False,goodbye,False,0.6619961056244202,True,complaint,True,0.36944506235468505,False
+i was charged for a service i never requested,complaint,en,complaint,True,complaint,True,complaint,True,complaint,True,0.9585382390716518,True,complaint,True,0.9677688176209605,True
+आपके वसूली अधिकारी ने फोन पर धमकी दी,complaint,hi,human_agent,False,human_agent,False,greeting,False,human_agent,False,0.48449464538456094,False,complaint,True,0.9053870760159823,True
+जिस सेवा की मांग नहीं की उसका शुल्क लगाया गया,complaint,hi,complaint,True,complaint,True,complaint,True,complaint,True,0.8531797820578618,True,complaint,True,0.9250438387130421,True
+আপনাদের আদায় কর্মকর্তা ফোনে হুমকি দিয়েছেন,complaint,bn,goodbye,False,complaint,True,goodbye,False,complaint,True,0.38818589899074757,False,complaint,True,0.9678379665533693,True
+যে পরিষেবা চাইনি তার জন্য চার্জ নেওয়া হয়েছে,complaint,bn,complaint,True,complaint,True,complaint,True,complaint,True,0.7797949594272219,True,complaint,True,0.8718225477162034,True
+may i discuss this with an actual branch employee,human_agent,en,complaint,False,complaint,False,complaint,False,complaint,False,0.606429897211463,True,human_agent,True,0.9331840206710524,True
+i would rather have a live support specialist,human_agent,en,goodbye,False,complaint,False,complaint,False,complaint,False,0.3911924620092343,False,goodbye,False,0.49683904057218786,False
+शाखा के किसी वास्तविक कर्मचारी से चर्चा कराइए,human_agent,hi,human_agent,True,human_agent,True,human_agent,True,human_agent,True,0.962113110878596,True,human_agent,True,0.998503033299304,True
+मुझे सीधे सहायता विशेषज्ञ से बात करनी है,human_agent,hi,human_agent,True,human_agent,True,human_agent,True,human_agent,True,0.9313137677161121,True,human_agent,True,0.9957786800357458,True
+শাখার কোনো প্রকৃত কর্মীর সঙ্গে আলোচনা করাতে পারবেন,human_agent,bn,human_agent,True,human_agent,True,human_agent,True,human_agent,True,0.6489602999577508,True,human_agent,True,0.9965477245894654,True
+সরাসরি একজন সহায়তা বিশেষজ্ঞের সঙ্গে কথা বলতে চাই,human_agent,bn,human_agent,True,human_agent,True,human_agent,True,human_agent,True,0.9800166889427567,True,human_agent,True,0.9986834947806974,True
+why does the moon appear larger near the horizon,out_of_scope,en,loan_foreclosure,False,loan_foreclosure,False,interest_rate,False,loan_foreclosure,False,0.338550612266256,False,payment_due,False,0.397953780444801,False
+how do i prepare chocolate cake without an oven,out_of_scope,en,loan_foreclosure,False,loan_foreclosure,False,complaint,False,loan_foreclosure,False,0.6100633935958883,True,loan_foreclosure,False,0.5307596479716833,False
+क्षितिज के पास चांद बड़ा क्यों दिखाई देता है,out_of_scope,hi,loan_eligibility,False,loan_eligibility,False,interest_rate,False,loan_eligibility,False,0.3917815066621994,False,loan_eligibility,False,0.2321723167621302,False
+बिना ओवन के चॉकलेट केक कैसे बनाएं,out_of_scope,hi,greeting,False,greeting,False,greeting,False,greeting,False,0.3112263132966869,False,personal_loan,False,0.4160505149225375,False
+দিগন্তের কাছে চাঁদ বড় দেখায় কেন,out_of_scope,bn,goodbye,False,human_agent,False,human_agent,False,human_agent,False,0.4274353640647906,False,human_agent,False,0.4691353710848351,False
+ওভেন ছাড়া চকোলেট কেক কীভাবে বানাব,out_of_scope,bn,loan_foreclosure,False,gold_loan,False,gold_loan,False,gold_loan,False,0.44975707094147016,False,out_of_scope,True,0.5489192687942167,False

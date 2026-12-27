@@ -1,0 +1,70 @@
+{
+    "project": "FinVoice AI",
+    "task": "07.1-07.2",
+    "version": "1.1",
+    "engine": "edge-neural",
+    "engine_version": "7.4.2",
+    "configuration": {
+        "offline_synthesis": false,
+        "private_text_only": true,
+        "fallback_engine": null,
+        "audio_format": "mp3",
+        "languages": [
+            "en",
+            "hi",
+            "bn"
+        ],
+        "cloud_api_required": true
+    },
+    "summary": {
+        "total_tests": 3,
+        "passed": 3,
+        "failed": 0,
+        "success_rate": 100.0,
+        "approved": true
+    },
+    "results": [
+        {
+            "language": "en",
+            "voice": "en-IN-NeerjaNeural",
+            "engine": "edge-neural",
+            "status": "success",
+            "reason": null,
+            "sample_rate": 24000,
+            "duration_seconds": 5.64,
+            "file": "audio\\tts_demo\\demo_en.mp3",
+            "file_size_bytes": 33840,
+            "nonempty_audio": true,
+            "synthesis_time_seconds": 1.49,
+            "passed": true
+        },
+        {
+            "language": "hi",
+            "voice": "hi-IN-SwaraNeural",
+            "engine": "edge-neural",
+            "status": "success",
+            "reason": null,
+            "sample_rate": 24000,
+            "duration_seconds": 7.488,
+            "file": "audio\\tts_demo\\demo_hi.mp3",
+            "file_size_bytes": 44928,
+            "nonempty_audio": true,
+            "synthesis_time_seconds": 3.2555,
+            "passed": true
+        },
+        {
+            "language": "bn",
+            "voice": "bn-IN-TanishaaNeural",
+            "engine": "edge-neural",
+            "status": "success",
+            "reason": null,
+            "sample_rate": 24000,
+            "duration_seconds": 6.768,
+            "file": "audio\\tts_demo\\demo_bn.mp3",
+            "file_size_bytes": 40608,
+            "nonempty_audio": true,
+            "synthesis_time_seconds": 2.0963,
+            "passed": true
+        }
+    ]
+}

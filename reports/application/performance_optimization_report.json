@@ -1,0 +1,144 @@
+{
+    "project": "FinVoice AI",
+    "task": "08.5",
+    "component": "Performance Optimization",
+    "version": "1.0",
+    "evaluation_mode": "muted",
+    "summary": {
+        "total_tests": 12,
+        "passed": 12,
+        "failed": 0,
+        "success_rate": 100.0,
+        "approved": true,
+        "execution_time_seconds": 9.090648
+    },
+    "results": [
+        {
+            "test": "en: grounded response",
+            "passed": true
+        },
+        {
+            "test": "en: financial safety",
+            "passed": true
+        },
+        {
+            "test": "en: muted mode respected",
+            "passed": true
+        },
+        {
+            "test": "hi: grounded response",
+            "passed": true
+        },
+        {
+            "test": "hi: financial safety",
+            "passed": true
+        },
+        {
+            "test": "hi: confirmation preserved",
+            "passed": true
+        },
+        {
+            "test": "hi: muted mode respected",
+            "passed": true
+        },
+        {
+            "test": "bn: grounded response",
+            "passed": true
+        },
+        {
+            "test": "bn: financial safety",
+            "passed": true
+        },
+        {
+            "test": "bn: confirmation preserved",
+            "passed": true
+        },
+        {
+            "test": "bn: muted mode respected",
+            "passed": true
+        },
+        {
+            "test": "Logout and exit language consistency",
+            "passed": true
+        }
+    ],
+    "benchmarks": [
+        {
+            "language": "en",
+            "cold": {
+                "language": "en",
+                "expected_source": "KB004",
+                "source_match": true,
+                "correct_language": true,
+                "response_generated": true,
+                "next_action": "continue_session",
+                "database_modified": false,
+                "financial_safety": true,
+                "speech_status": "skipped",
+                "speech_engine": null,
+                "cache_hit": null,
+                "initialization_seconds": 2.19311,
+                "synthesis_seconds": null,
+                "playback_seconds": null,
+                "non_speech_seconds": 0.227346,
+                "total_processing_seconds": 0.227346
+            }
+        },
+        {
+            "language": "hi",
+            "cold": {
+                "language": "hi",
+                "expected_source": "KB001",
+                "source_match": true,
+                "correct_language": true,
+                "response_generated": true,
+                "next_action": "request_confirmation",
+                "database_modified": false,
+                "financial_safety": true,
+                "speech_status": "skipped",
+                "speech_engine": null,
+                "cache_hit": null,
+                "initialization_seconds": 2.193189,
+                "synthesis_seconds": null,
+                "playback_seconds": null,
+                "non_speech_seconds": 0.046773,
+                "total_processing_seconds": 0.046773
+            }
+        },
+        {
+            "language": "bn",
+            "cold": {
+                "language": "bn",
+                "expected_source": "KB002",
+                "source_match": true,
+                "correct_language": true,
+                "response_generated": true,
+                "next_action": "request_confirmation",
+                "database_modified": false,
+                "financial_safety": true,
+                "speech_status": "skipped",
+                "speech_engine": null,
+                "cache_hit": null,
+                "initialization_seconds": 2.167683,
+                "synthesis_seconds": null,
+                "playback_seconds": null,
+                "non_speech_seconds": 0.045425,
+                "total_processing_seconds": 0.045425
+            }
+        }
+    ],
+    "language_control": {
+        "expected_language": "en",
+        "logout_language": "en",
+        "exit_language": "en",
+        "session_terminated": true,
+        "passed": true
+    },
+    "limitations": [
+        "Non-speech time is an aggregate measurement.",
+        "Audio playback duration cannot be eliminated.",
+        "Only approved public text is cached.",
+        "Live performance depends on connectivity.",
+        "No production deployment approval."
+    ]
+}

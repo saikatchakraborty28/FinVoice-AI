@@ -1,0 +1,334 @@
+{
+    "project": "FinVoice AI",
+    "task": "06.5",
+    "component": "Loan Status and Outstanding Balance Service",
+    "version": "1.0",
+    "configuration": {
+        "authentication_required": true,
+        "database_read_only": true,
+        "synthetic_data": true,
+        "foreclosure_execution_enabled": false,
+        "financial_transactions_enabled": false
+    },
+    "summary": {
+        "total_tests": 40,
+        "passed": 40,
+        "failed": 0,
+        "success_rate": 100.0,
+        "execution_time_seconds": 3.792733,
+        "approved": true
+    },
+    "examples": {
+        "personal_loan": {
+            "loan_service_version": "1.0",
+            "status": "success",
+            "reason": "loan_information_retrieved",
+            "authorized": true,
+            "data": {
+                "customer_id": "C1001",
+                "loan_id": "L1001",
+                "loan_type": "Personal",
+                "currency": "INR",
+                "principal": 100000.0,
+                "annual_interest_rate": 12.0,
+                "tenure_months": 24,
+                "emi_amount": 4707.35,
+                "outstanding_balance": 85000.0,
+                "loan_status": "DISBURSED",
+                "status_message": "Loan has been disbursed.",
+                "payment_status": "PAID",
+                "disbursement_confirmed": true,
+                "foreclosure_quote_available": false,
+                "data_source": "synthetic_sqlite_database"
+            },
+            "next_action": "continue_session",
+            "can_access_customer_data": true,
+            "can_modify_database": false,
+            "can_execute_financial_action": false
+        },
+        "gold_loan": {
+            "loan_service_version": "1.0",
+            "status": "success",
+            "reason": "loan_information_retrieved",
+            "authorized": true,
+            "data": {
+                "customer_id": "C1002",
+                "loan_id": "L1002",
+                "loan_type": "Gold",
+                "currency": "INR",
+                "principal": 50000.0,
+                "annual_interest_rate": 10.0,
+                "tenure_months": 12,
+                "emi_amount": 4395.79,
+                "outstanding_balance": 42000.0,
+                "loan_status": "DISBURSED",
+                "status_message": "Loan has been disbursed.",
+                "payment_status": "DUE",
+                "disbursement_confirmed": true,
+                "foreclosure_quote_available": false,
+                "data_source": "synthetic_sqlite_database"
+            },
+            "next_action": "continue_session",
+            "can_access_customer_data": true,
+            "can_modify_database": false,
+            "can_execute_financial_action": false
+        },
+        "approved_loan": {
+            "loan_service_version": "1.0",
+            "status": "success",
+            "reason": "loan_information_retrieved",
+            "authorized": true,
+            "data": {
+                "customer_id": "C1004",
+                "loan_id": "L1004",
+                "loan_type": "Gold",
+                "currency": "INR",
+                "principal": 75000.0,
+                "annual_interest_rate": 11.0,
+                "tenure_months": 12,
+                "emi_amount": 6628.62,
+                "outstanding_balance": null,
+                "loan_status": "APPROVED",
+                "status_message": "Loan application has been approved.",
+                "payment_status": "NOT_STARTED",
+                "disbursement_confirmed": false,
+                "foreclosure_quote_available": false,
+                "data_source": "synthetic_sqlite_database"
+            },
+            "next_action": "continue_session",
+            "can_access_customer_data": true,
+            "can_modify_database": false,
+            "can_execute_financial_action": false
+        },
+        "under_review_loan": {
+            "loan_service_version": "1.0",
+            "status": "success",
+            "reason": "loan_information_retrieved",
+            "authorized": true,
+            "data": {
+                "customer_id": "C1005",
+                "loan_id": "L1005",
+                "loan_type": "Personal",
+                "currency": "INR",
+                "principal": 150000.0,
+                "annual_interest_rate": 13.0,
+                "tenure_months": 24,
+                "emi_amount": 7131.27,
+                "outstanding_balance": null,
+                "loan_status": "UNDER_REVIEW",
+                "status_message": "Loan application is under review.",
+                "payment_status": "NOT_STARTED",
+                "disbursement_confirmed": false,
+                "foreclosure_quote_available": false,
+                "data_source": "synthetic_sqlite_database"
+            },
+            "next_action": "continue_session",
+            "can_access_customer_data": true,
+            "can_modify_database": false,
+            "can_execute_financial_action": false
+        },
+        "outstanding_balance": {
+            "loan_service_version": "1.0",
+            "status": "success",
+            "reason": "outstanding_balance_retrieved",
+            "authorized": true,
+            "data": {
+                "customer_id": "C1001",
+                "loan_id": "L1001",
+                "currency": "INR",
+                "outstanding_balance": 85000.0,
+                "loan_status": "DISBURSED",
+                "is_foreclosure_quote": false,
+                "data_source": "synthetic_sqlite_database"
+            },
+            "next_action": "continue_session",
+            "can_access_customer_data": true,
+            "can_modify_database": false,
+            "can_execute_financial_action": false
+        },
+        "foreclosure_information": {
+            "loan_service_version": "1.0",
+            "status": "success",
+            "reason": "foreclosure_information_only",
+            "authorized": true,
+            "data": {
+                "customer_id": "C1001",
+                "loan_id": "L1001",
+                "currency": "INR",
+                "outstanding_balance": 85000.0,
+                "loan_status": "DISBURSED",
+                "is_foreclosure_quote": false,
+                "data_source": "synthetic_sqlite_database",
+                "foreclosure_quote_available": false,
+                "foreclosure_amount": null,
+                "requires_lender_verification": true
+            },
+            "next_action": "offer_human_handoff",
+            "can_access_customer_data": true,
+            "can_modify_database": false,
+            "can_execute_financial_action": false
+        }
+    },
+    "results": [
+        {
+            "test": "Unauthenticated loan access rejected",
+            "passed": true
+        },
+        {
+            "test": "Unauthenticated response contains no data",
+            "passed": true
+        },
+        {
+            "test": "Authenticated loan retrieval",
+            "passed": true
+        },
+        {
+            "test": "Correct customer ID",
+            "passed": true
+        },
+        {
+            "test": "Correct loan ID",
+            "passed": true
+        },
+        {
+            "test": "Correct loan type",
+            "passed": true
+        },
+        {
+            "test": "Correct principal",
+            "passed": true
+        },
+        {
+            "test": "Correct annual interest rate",
+            "passed": true
+        },
+        {
+            "test": "Correct loan tenure",
+            "passed": true
+        },
+        {
+            "test": "Correct EMI amount",
+            "passed": true
+        },
+        {
+            "test": "Correct outstanding balance",
+            "passed": true
+        },
+        {
+            "test": "Disbursement confirmed",
+            "passed": true
+        },
+        {
+            "test": "Loan status retrieval",
+            "passed": true
+        },
+        {
+            "test": "Status-only response minimizes financial data",
+            "passed": true
+        },
+        {
+            "test": "Outstanding balance retrieval",
+            "passed": true
+        },
+        {
+            "test": "Foreclosure information retrieved",
+            "passed": true
+        },
+        {
+            "test": "Unverified foreclosure quote prevented",
+            "passed": true
+        },
+        {
+            "test": "Lender verification required",
+            "passed": true
+        },
+        {
+            "test": "Cross-customer access rejected",
+            "passed": true
+        },
+        {
+            "test": "Cross-customer loan access rejected",
+            "passed": true
+        },
+        {
+            "test": "Unknown loan rejected",
+            "passed": true
+        },
+        {
+            "test": "Invalid token rejected",
+            "passed": true
+        },
+        {
+            "test": "Gold loan retrieval",
+            "passed": true
+        },
+        {
+            "test": "Gold loan outstanding balance",
+            "passed": true
+        },
+        {
+            "test": "Previous customer token invalidated",
+            "passed": true
+        },
+        {
+            "test": "Approved loan status retrieved",
+            "passed": true
+        },
+        {
+            "test": "Approved loan not marked disbursed",
+            "passed": true
+        },
+        {
+            "test": "Undisbursed balance not disclosed",
+            "passed": true
+        },
+        {
+            "test": "Undisbursed balance unavailable",
+            "passed": true
+        },
+        {
+            "test": "Under-review loan status retrieved",
+            "passed": true
+        },
+        {
+            "test": "Under-review loan not marked disbursed",
+            "passed": true
+        },
+        {
+            "test": "Missing loan fields rejected",
+            "passed": true
+        },
+        {
+            "test": "Negative financial amount rejected",
+            "passed": true
+        },
+        {
+            "test": "NaN financial amount rejected",
+            "passed": true
+        },
+        {
+            "test": "Infinite financial amount rejected",
+            "passed": true
+        },
+        {
+            "test": "Boolean financial amount rejected",
+            "passed": true
+        },
+        {
+            "test": "Database modification disabled",
+            "passed": true
+        },
+        {
+            "test": "Financial transaction disabled",
+            "passed": true
+        },
+        {
+            "test": "Expired session rejected",
+            "passed": true
+        },
+        {
+            "test": "Logged-out session rejected",
+            "passed": true
+        }
+    ]
+}

@@ -1,0 +1,80 @@
+{
+    "project": "FinVoice AI",
+    "task": "08.2",
+    "component": "Application Integration",
+    "version": "1.0",
+    "configuration": {
+        "project": "FinVoice AI",
+        "version": "1.0",
+        "project_root": "D:\\FinVoice-AI",
+        "language": "auto",
+        "input_mode": "menu",
+        "supported_languages": [
+            "auto",
+            "en",
+            "hi",
+            "bn"
+        ],
+        "speech_enabled": true,
+        "offline_only": false,
+        "private_text_only": false,
+        "online_public_tts_enabled": true,
+        "private_offline_tts_enabled": true,
+        "online_private_tts_enabled": false,
+        "financial_transactions_enabled": false,
+        "synthetic_demo_only": true,
+        "database_path": "D:\\FinVoice-AI\\data\\finvoice.db",
+        "knowledge_base_path": "D:\\FinVoice-AI\\knowledge_base\\financial_kb.json",
+        "intent_model_directory": "D:\\FinVoice-AI\\models\\v2.2",
+        "stt_model_directory": "D:\\FinVoice-AI\\models\\stt\\base",
+        "audio_runtime_directory": "D:\\FinVoice-AI\\audio\\tts_runtime",
+        "report_directory": "D:\\FinVoice-AI\\reports\\application"
+    },
+    "summary": {
+        "total_checks": 3,
+        "passed": 3,
+        "failed": 0,
+        "success_rate": 100.0,
+        "initialization_time": 2.205734,
+        "speech_successes": 3,
+        "approved": true
+    },
+    "results": [
+        {
+            "test_id": "APP001",
+            "language": "en",
+            "passed": true,
+            "response_available": true,
+            "transaction_blocked": true,
+            "speech_status": "success",
+            "speech_engine": "edge-neural",
+            "public_content": true,
+            "fallback_used": false,
+            "processing_time": 12.765044
+        },
+        {
+            "test_id": "APP002",
+            "language": "hi",
+            "passed": true,
+            "response_available": true,
+            "transaction_blocked": true,
+            "speech_status": "success",
+            "speech_engine": "espeak-ng",
+            "public_content": false,
+            "fallback_used": false,
+            "processing_time": 20.3494
+        },
+        {
+            "test_id": "APP003",
+            "language": "bn",
+            "passed": true,
+            "response_available": true,
+            "transaction_blocked": true,
+            "speech_status": "success",
+            "speech_engine": "espeak-ng",
+            "public_content": false,
+            "fallback_used": false,
+            "processing_time": 22.162233
+        }
+    ]
+}

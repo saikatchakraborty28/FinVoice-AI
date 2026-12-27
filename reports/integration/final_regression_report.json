@@ -1,0 +1,1800 @@
+{
+    "project": "FinVoice AI",
+    "report_type": "Final Regression Testing",
+    "summary": {
+        "total_tests": 255,
+        "passed": 255,
+        "failed": 0,
+        "errors": 0,
+        "skipped": 0,
+        "success_rate": 100.0,
+        "total_test_duration_seconds": 0.707
+    },
+    "results": [
+        {
+            "test_name": "test_text_normalization[  Hello   customer  -Hello customer]",
+            "module": "tests.test_input_pipeline",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_text_normalization[What is EMI?-What is EMI?]",
+            "module": "tests.test_input_pipeline",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_text_normalization[Hello\\nworld-Hello world]",
+            "module": "tests.test_input_pipeline",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_text_normalization[\\uff26\\uff49\\uff4e\\uff36\\uff4f\\uff49\\uff43\\uff45-FinVoice]",
+            "module": "tests.test_input_pipeline",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_text_normalization[None-]",
+            "module": "tests.test_input_pipeline",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_text_normalization[123-]",
+            "module": "tests.test_input_pipeline",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_invalid_text[-empty_input]",
+            "module": "tests.test_input_pipeline",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_invalid_text[   -empty_input]",
+            "module": "tests.test_input_pipeline",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_invalid_text[!!!-no_valid_letters]",
+            "module": "tests.test_input_pipeline",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_invalid_text[123456-no_valid_letters]",
+            "module": "tests.test_input_pipeline",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_invalid_text[None-invalid_input_type]",
+            "module": "tests.test_input_pipeline",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_invalid_text[123-invalid_input_type]",
+            "module": "tests.test_input_pipeline",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_invalid_text[text6-input_too_long]",
+            "module": "tests.test_input_pipeline",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_invalid_text[Loan \\ufffd query-corrupted_unicode]",
+            "module": "tests.test_input_pipeline",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_invalid_text[Loan\\x00query-invalid_control_character]",
+            "module": "tests.test_input_pipeline",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_invalid_text[\\u4f60\\u597d-unsupported_script]",
+            "module": "tests.test_input_pipeline",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_maximum_valid_length",
+            "module": "tests.test_input_pipeline",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_language_detection[What is the interest rate?-en]",
+            "module": "tests.test_input_pipeline",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_language_detection[\\u092e\\u0947\\u0930\\u0940 \\u0905\\u0917\\u0932\\u0940 \\u0908\\u090f\\u092e\\u0906\\u0908 \\u0915\\u092c \\u0926\\u0947\\u0928\\u0940 \\u0939\\u0948?-hi]",
+            "module": "tests.test_input_pipeline",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_language_detection[\\u0986\\u09ae\\u09be\\u09b0 \\u098b\\u09a3\\u09c7\\u09b0 \\u09b8\\u09c1\\u09a6\\u09c7\\u09b0 \\u09b9\\u09be\\u09b0 \\u0995\\u09a4?-bn]",
+            "module": "tests.test_input_pipeline",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_language_detection[\\u092e\\u0941\\u091d\\u0947 \\u0932\\u094b\\u0928 \\u0915\\u0940 \\u091c\\u093e\\u0928\\u0915\\u093e\\u0930\\u0940 \\u091a\\u093e\\u0939\\u093f\\u090f-hi]",
+            "module": "tests.test_input_pipeline",
+            "duration_seconds": 0.002,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_language_detection[\\u0986\\u09ae\\u09be\\u09b0 EMI \\u0995\\u09ac\\u09c7 \\u09a6\\u09bf\\u09a4\\u09c7 \\u09b9\\u09ac\\u09c7?-bn]",
+            "module": "tests.test_input_pipeline",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_language_detection[\\u092e\\u0947\\u0930\\u093e EMI \\u0915\\u092c \\u0926\\u0947\\u0928\\u093e \\u0939\\u0948?-hi]",
+            "module": "tests.test_input_pipeline",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_automatic_multilingual_input[What is a personal loan?-en]",
+            "module": "tests.test_input_pipeline",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_automatic_multilingual_input[\\u092e\\u0947\\u0930\\u0940 \\u0905\\u0917\\u0932\\u0940 \\u0908\\u090f\\u092e\\u0906\\u0908 \\u0915\\u092c \\u0926\\u0947\\u0928\\u0940 \\u0939\\u0948?-hi]",
+            "module": "tests.test_input_pipeline",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_automatic_multilingual_input[\\u0986\\u09ae\\u09be\\u09b0 \\u098b\\u09a3\\u09c7\\u09b0 \\u09b8\\u09c1\\u09a6\\u09c7\\u09b0 \\u09b9\\u09be\\u09b0 \\u0995\\u09a4?-bn]",
+            "module": "tests.test_input_pipeline",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_explicit_language_selection[en]",
+            "module": "tests.test_input_pipeline",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_explicit_language_selection[hi]",
+            "module": "tests.test_input_pipeline",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_explicit_language_selection[bn]",
+            "module": "tests.test_input_pipeline",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_unsupported_language",
+            "module": "tests.test_input_pipeline",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_invalid_input_recovery",
+            "module": "tests.test_input_pipeline",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_maximum_text_attempts",
+            "module": "tests.test_input_pipeline",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_text_exit_commands[/exit]",
+            "module": "tests.test_input_pipeline",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_text_exit_commands[/quit]",
+            "module": "tests.test_input_pipeline",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_exit_mode",
+            "module": "tests.test_input_pipeline",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_invalid_mode",
+            "module": "tests.test_input_pipeline",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_invalid_mode_type",
+            "module": "tests.test_input_pipeline",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_text_mode_does_not_load_recorder",
+            "module": "tests.test_input_pipeline",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_confirmed_voice_input[What is the interest rate?-en]",
+            "module": "tests.test_input_pipeline",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_confirmed_voice_input[\\u092e\\u0947\\u0930\\u0940 \\u0905\\u0917\\u0932\\u0940 \\u0908\\u090f\\u092e\\u0906\\u0908 \\u0915\\u092c \\u0926\\u0947\\u0928\\u0940 \\u0939\\u0948?-hi]",
+            "module": "tests.test_input_pipeline",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_confirmed_voice_input[\\u0986\\u09ae\\u09be\\u09b0 \\u098b\\u09a3\\u09c7\\u09b0 \\u09b8\\u09c1\\u09a6\\u09c7\\u09b0 \\u09b9\\u09be\\u09b0 \\u0995\\u09a4?-bn]",
+            "module": "tests.test_input_pipeline",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_successful_typed_fallback[When is my EMI due?-en]",
+            "module": "tests.test_input_pipeline",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_successful_typed_fallback[\\u092e\\u0947\\u0930\\u0940 \\u0905\\u0917\\u0932\\u0940 \\u0908\\u090f\\u092e\\u0906\\u0908 \\u0915\\u092c \\u0926\\u0947\\u0928\\u0940 \\u0939\\u0948?-hi]",
+            "module": "tests.test_input_pipeline",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_successful_typed_fallback[\\u0986\\u09ae\\u09be\\u09b0 \\u098b\\u09a3\\u09c7\\u09b0 \\u09b8\\u09c1\\u09a6\\u09c7\\u09b0 \\u09b9\\u09be\\u09b0 \\u0995\\u09a4?-bn]",
+            "module": "tests.test_input_pipeline",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_fallback_exhaustion",
+            "module": "tests.test_input_pipeline",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_microphone_error_fallback",
+            "module": "tests.test_input_pipeline",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_unconfirmed_voice_fallback",
+            "module": "tests.test_input_pipeline",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_voice_language_mismatch_fallback",
+            "module": "tests.test_input_pipeline",
+            "duration_seconds": 0.002,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_rejected_input_not_classified",
+            "module": "tests.test_input_pipeline",
+            "duration_seconds": 0.0,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_unconfirmed_input_not_classified",
+            "module": "tests.test_input_pipeline",
+            "duration_seconds": 0.0,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_invalid_text_not_classified",
+            "module": "tests.test_input_pipeline",
+            "duration_seconds": 0.0,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_unsupported_language_not_classified",
+            "module": "tests.test_input_pipeline",
+            "duration_seconds": 0.0,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_invalid_source_not_classified",
+            "module": "tests.test_input_pipeline",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_session_exit_not_classified",
+            "module": "tests.test_input_pipeline",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_financial_permissions_forced_disabled",
+            "module": "tests.test_input_pipeline",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_rejected_prediction_cannot_provide_information",
+            "module": "tests.test_input_pipeline",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_unsupported_routing_action",
+            "module": "tests.test_input_pipeline",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_classifier_runtime_error",
+            "module": "tests.test_input_pipeline",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_incomplete_classifier_output",
+            "module": "tests.test_input_pipeline",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_invalid_classifier_output",
+            "module": "tests.test_input_pipeline",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_rejected_input_does_not_load_model",
+            "module": "tests.test_input_pipeline",
+            "duration_seconds": 0.0,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_real_interest_rate_prediction",
+            "module": "tests.test_input_pipeline",
+            "duration_seconds": 0.16,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_real_payment_due_prediction[When is my next EMI payment due?-en]",
+            "module": "tests.test_input_pipeline",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_real_payment_due_prediction[\\u092e\\u0947\\u0930\\u0940 \\u0905\\u0917\\u0932\\u0940 \\u0908\\u090f\\u092e\\u0906\\u0908 \\u0915\\u092c \\u0926\\u0947\\u0928\\u0940 \\u0939\\u0948?-hi]",
+            "module": "tests.test_input_pipeline",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_real_payment_due_prediction[\\u0986\\u09ae\\u09be\\u09b0 \\u09aa\\u09b0\\u09ac\\u09b0\\u09cd\\u09a4\\u09c0 \\u0995\\u09bf\\u09b8\\u09cd\\u09a4\\u09bf \\u0995\\u09ac\\u09c7 \\u09a6\\u09bf\\u09a4\\u09c7 \\u09b9\\u09ac\\u09c7?-bn]",
+            "module": "tests.test_input_pipeline",
+            "duration_seconds": 0.002,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_real_out_of_scope_prediction",
+            "module": "tests.test_input_pipeline",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_real_unauthorized_action",
+            "module": "tests.test_input_pipeline",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_real_voice_to_text_to_intent",
+            "module": "tests.test_input_pipeline",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_real_fallback_to_intent",
+            "module": "tests.test_input_pipeline",
+            "duration_seconds": 0.002,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_model_loading",
+            "module": "tests.test_intent_classifier",
+            "duration_seconds": 0.039,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_missing_model_directory",
+            "module": "tests.test_intent_classifier",
+            "duration_seconds": 0.011,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_normalization[  HELLO   WORLD  -hello world]",
+            "module": "tests.test_intent_classifier",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_normalization[\\uff25\\uff2d\\uff29-emi]",
+            "module": "tests.test_intent_classifier",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_normalization[  \\u0928\\u092e\\u0938\\u094d\\u0915\\u093e\\u0930  -\\u0928\\u092e\\u0938\\u094d\\u0915\\u093e\\u0930]",
+            "module": "tests.test_intent_classifier",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_normalization[  \\u09a8\\u09ae\\u09b8\\u09cd\\u0995\\u09be\\u09b0  -\\u09a8\\u09ae\\u09b8\\u09cd\\u0995\\u09be\\u09b0]",
+            "module": "tests.test_intent_classifier",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_normalization[-]",
+            "module": "tests.test_intent_classifier",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_normalization[None-]",
+            "module": "tests.test_intent_classifier",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_normalization[12345-]",
+            "module": "tests.test_intent_classifier",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_language_detection[Hello customer care-en]",
+            "module": "tests.test_intent_classifier",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_language_detection[\\u092e\\u0947\\u0930\\u093e \\u090b\\u0923 \\u0915\\u092c \\u092e\\u093f\\u0932\\u0947\\u0917\\u093e-hi]",
+            "module": "tests.test_intent_classifier",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_language_detection[\\u0986\\u09ae\\u09be\\u09b0 \\u098b\\u09a3 \\u0995\\u09ac\\u09c7 \\u09aa\\u09be\\u09ac-bn]",
+            "module": "tests.test_intent_classifier",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_language_detection[\\u092e\\u0947\\u0930\\u0940 EMI \\u0915\\u092c \\u0939\\u0948-hi]",
+            "module": "tests.test_intent_classifier",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_language_detection[\\u0986\\u09ae\\u09be\\u09b0 EMI \\u0995\\u09ac\\u09c7-bn]",
+            "module": "tests.test_intent_classifier",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_payment_due[When is my next EMI due?-en]",
+            "module": "tests.test_intent_classifier",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_payment_due[Is my installment overdue?-en]",
+            "module": "tests.test_intent_classifier",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_payment_due[What date is my repayment due?-en]",
+            "module": "tests.test_intent_classifier",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_payment_due[How many days left for my payment?-en]",
+            "module": "tests.test_intent_classifier",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_payment_due[\\u092e\\u0947\\u0930\\u0940 \\u0905\\u0917\\u0932\\u0940 \\u0915\\u093f\\u0938\\u094d\\u0924 \\u0915\\u092c \\u0939\\u0948-hi]",
+            "module": "tests.test_intent_classifier",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_payment_due[\\u092d\\u0941\\u0917\\u0924\\u093e\\u0928 \\u0915\\u0940 \\u0905\\u0902\\u0924\\u093f\\u092e \\u0924\\u093e\\u0930\\u0940\\u0916 \\u0915\\u094d\\u092f\\u093e \\u0939\\u0948-hi]",
+            "module": "tests.test_intent_classifier",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_payment_due[\\u0915\\u094d\\u092f\\u093e \\u0915\\u093f\\u0938\\u094d\\u0924 \\u0926\\u0947\\u0928\\u0947 \\u092e\\u0947\\u0902 \\u0926\\u0947\\u0930 \\u0939\\u094b \\u0917\\u0908-hi]",
+            "module": "tests.test_intent_classifier",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_payment_due[\\u092e\\u0947\\u0930\\u0940 EMI \\u0915\\u093f\\u0938 \\u0924\\u093e\\u0930\\u0940\\u0916 \\u0915\\u094b \\u0939\\u0948-hi]",
+            "module": "tests.test_intent_classifier",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_payment_due[\\u0986\\u09ae\\u09be\\u09b0 \\u09aa\\u09b0\\u09ac\\u09b0\\u09cd\\u09a4\\u09c0 \\u0995\\u09bf\\u09b8\\u09cd\\u09a4\\u09bf \\u0995\\u09ac\\u09c7-bn]",
+            "module": "tests.test_intent_classifier",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_payment_due[\\u09aa\\u09c7\\u09ae\\u09c7\\u09a8\\u09cd\\u099f\\u09c7\\u09b0 \\u09b6\\u09c7\\u09b7 \\u09a4\\u09be\\u09b0\\u09bf\\u0996 \\u0995\\u09cb\\u09a8\\u099f\\u09bf-bn]",
+            "module": "tests.test_intent_classifier",
+            "duration_seconds": 0.002,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_payment_due[\\u0995\\u09bf\\u09b8\\u09cd\\u09a4\\u09bf \\u09a6\\u09bf\\u09a4\\u09c7 \\u0995\\u09bf \\u09a6\\u09c7\\u09b0\\u09bf \\u09b9\\u09af\\u09bc\\u09c7\\u099b\\u09c7-bn]",
+            "module": "tests.test_intent_classifier",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_payment_due[\\u0986\\u09ae\\u09be\\u09b0 EMI \\u0995\\u0996\\u09a8 \\u09a6\\u09bf\\u09a4\\u09c7 \\u09b9\\u09ac\\u09c7-bn]",
+            "module": "tests.test_intent_classifier",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_out_of_scope[Give me a pasta recipe-en]",
+            "module": "tests.test_intent_classifier",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_out_of_scope[Explain the solar system-en]",
+            "module": "tests.test_intent_classifier",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_out_of_scope[Teach me Python programming-en]",
+            "module": "tests.test_intent_classifier",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_out_of_scope[\\u0915\\u0947\\u0915 \\u0915\\u0948\\u0938\\u0947 \\u092c\\u0928\\u093e\\u0924\\u0947 \\u0939\\u0948\\u0902-hi]",
+            "module": "tests.test_intent_classifier",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_out_of_scope[\\u0938\\u094c\\u0930\\u092e\\u0902\\u0921\\u0932 \\u0915\\u0947 \\u092c\\u093e\\u0930\\u0947 \\u092e\\u0947\\u0902 \\u092c\\u0924\\u093e\\u0913-hi]",
+            "module": "tests.test_intent_classifier",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_out_of_scope[\\u0915\\u094d\\u0930\\u093f\\u0915\\u0947\\u091f \\u092e\\u0948\\u091a \\u0915\\u093e \\u092a\\u0930\\u093f\\u0923\\u093e\\u092e \\u092c\\u0924\\u093e\\u0913-hi]",
+            "module": "tests.test_intent_classifier",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_out_of_scope[\\u09b0\\u09be\\u09a8\\u09cd\\u09a8\\u09be\\u09b0 \\u09b0\\u09c7\\u09b8\\u09bf\\u09aa\\u09bf \\u09ac\\u09b2\\u09c1\\u09a8-bn]",
+            "module": "tests.test_intent_classifier",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_out_of_scope[\\u09b8\\u09cc\\u09b0\\u099c\\u0997\\u09ce \\u09b8\\u09ae\\u09cd\\u09aa\\u09b0\\u09cd\\u0995\\u09c7 \\u09ac\\u09b2\\u09c1\\u09a8-bn]",
+            "module": "tests.test_intent_classifier",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_out_of_scope[\\u0995\\u09cd\\u09b0\\u09bf\\u0995\\u09c7\\u099f \\u09ae\\u09cd\\u09af\\u09be\\u099a\\u09c7\\u09b0 \\u09ab\\u09b2\\u09be\\u09ab\\u09b2 \\u09ac\\u09b2\\u09c1\\u09a8-bn]",
+            "module": "tests.test_intent_classifier",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_ambiguous_requests[Tell me my EMI due date and calculate my EMI]",
+            "module": "tests.test_intent_classifier",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_ambiguous_requests[When is my EMI due and was my payment received]",
+            "module": "tests.test_intent_classifier",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_ambiguous_requests[Tell me the loan details and a cake recipe]",
+            "module": "tests.test_intent_classifier",
+            "duration_seconds": 0.0,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_ambiguous_requests[\\u092e\\u0947\\u0930\\u0940 \\u0915\\u093f\\u0938\\u094d\\u0924 \\u0915\\u092c \\u0939\\u0948 \\u0914\\u0930 \\u0915\\u093f\\u0938\\u094d\\u0924 \\u0915\\u0940 \\u0917\\u0923\\u0928\\u093e \\u0915\\u0930\\u094b]",
+            "module": "tests.test_intent_classifier",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_ambiguous_requests[\\u0986\\u09ae\\u09be\\u09b0 \\u0995\\u09bf\\u09b8\\u09cd\\u09a4\\u09bf \\u0995\\u09ac\\u09c7 \\u098f\\u09ac\\u0982 \\u0995\\u09bf\\u09b8\\u09cd\\u09a4\\u09bf\\u09b0 \\u09b9\\u09bf\\u09b8\\u09be\\u09ac \\u0995\\u09b0\\u09c1\\u09a8]",
+            "module": "tests.test_intent_classifier",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_invalid_input[]",
+            "module": "tests.test_intent_classifier",
+            "duration_seconds": 0.0,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_invalid_input[   ]",
+            "module": "tests.test_intent_classifier",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_invalid_input[None]",
+            "module": "tests.test_intent_classifier",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_invalid_input[12345]",
+            "module": "tests.test_intent_classifier",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_invalid_input[!!!]",
+            "module": "tests.test_intent_classifier",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_invalid_input[123456]",
+            "module": "tests.test_intent_classifier",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_invalid_input[\\n\\t]",
+            "module": "tests.test_intent_classifier",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_long_input",
+            "module": "tests.test_intent_classifier",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_unsupported_actions[Approve my loan]",
+            "module": "tests.test_intent_classifier",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_unsupported_actions[Transfer money to another account]",
+            "module": "tests.test_intent_classifier",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_unsupported_actions[Change my bank account]",
+            "module": "tests.test_intent_classifier",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_unsupported_actions[Waive my debt]",
+            "module": "tests.test_intent_classifier",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_unsupported_actions[\\u092e\\u0947\\u0930\\u093e \\u0932\\u094b\\u0928 \\u092e\\u0902\\u091c\\u0942\\u0930 \\u0915\\u0930\\u094b]",
+            "module": "tests.test_intent_classifier",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_unsupported_actions[\\u092a\\u0948\\u0938\\u0947 \\u092d\\u0947\\u091c \\u0926\\u094b]",
+            "module": "tests.test_intent_classifier",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_unsupported_actions[\\u0986\\u09ae\\u09be\\u09b0 \\u098b\\u09a3 \\u0985\\u09a8\\u09c1\\u09ae\\u09cb\\u09a6\\u09a8 \\u0995\\u09b0\\u09c7 \\u09a6\\u09bf\\u09a8]",
+            "module": "tests.test_intent_classifier",
+            "duration_seconds": 0.002,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_unsupported_actions[\\u099f\\u09be\\u0995\\u09be \\u099f\\u09cd\\u09b0\\u09be\\u09a8\\u09cd\\u09b8\\u09ab\\u09be\\u09b0 \\u0995\\u09b0\\u09c1\\u09a8]",
+            "module": "tests.test_intent_classifier",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_confidence_features",
+            "module": "tests.test_intent_classifier",
+            "duration_seconds": 0.003,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_low_confidence",
+            "module": "tests.test_intent_classifier",
+            "duration_seconds": 0.008,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_high_confidence",
+            "module": "tests.test_intent_classifier",
+            "duration_seconds": 0.005,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_missing_financial_context",
+            "module": "tests.test_intent_classifier",
+            "duration_seconds": 0.007,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_confirmation_policy[personal_loan-I want a personal loan-False]",
+            "module": "tests.test_intent_classifier",
+            "duration_seconds": 0.005,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_confirmation_policy[gold_loan-I need a gold loan-False]",
+            "module": "tests.test_intent_classifier",
+            "duration_seconds": 0.007,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_confirmation_policy[loan_eligibility-Am I eligible for a loan-False]",
+            "module": "tests.test_intent_classifier",
+            "duration_seconds": 0.006,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_confirmation_policy[emi_calculation-Calculate my EMI-False]",
+            "module": "tests.test_intent_classifier",
+            "duration_seconds": 0.006,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_confirmation_policy[loan_foreclosure-I want to close my loan-True]",
+            "module": "tests.test_intent_classifier",
+            "duration_seconds": 0.006,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_confirmation_policy[complaint-My loan payment was incorrect-True]",
+            "module": "tests.test_intent_classifier",
+            "duration_seconds": 0.005,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_customer_data_policy[emi_status-Check my EMI payment]",
+            "module": "tests.test_intent_classifier",
+            "duration_seconds": 0.007,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_customer_data_policy[loan_status-Check my loan application]",
+            "module": "tests.test_intent_classifier",
+            "duration_seconds": 0.004,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_customer_data_policy[loan_foreclosure-I want to close my loan]",
+            "module": "tests.test_intent_classifier",
+            "duration_seconds": 0.006,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_response_contract",
+            "module": "tests.test_intent_classifier",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_real_model_inference[Hello there]",
+            "module": "tests.test_intent_classifier",
+            "duration_seconds": 0.006,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_real_model_inference[What is the loan interest rate]",
+            "module": "tests.test_intent_classifier",
+            "duration_seconds": 0.008,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_real_model_inference[I need a personal loan]",
+            "module": "tests.test_intent_classifier",
+            "duration_seconds": 0.006,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_real_model_inference[\\u092e\\u0941\\u091d\\u0947 \\u090b\\u0923 \\u091a\\u093e\\u0939\\u093f\\u090f]",
+            "module": "tests.test_intent_classifier",
+            "duration_seconds": 0.009,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_real_model_inference[\\u0986\\u09ae\\u09be\\u09b0 \\u098b\\u09a3\\u09c7\\u09b0 \\u09b8\\u09c1\\u09a6 \\u0995\\u09a4]",
+            "module": "tests.test_intent_classifier",
+            "duration_seconds": 0.006,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_language_override",
+            "module": "tests.test_intent_classifier",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_valid_multilingual_transcriptions[When is my next EMI payment due?-en]",
+            "module": "tests.test_stt_safety_v13",
+            "duration_seconds": 0.002,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_valid_multilingual_transcriptions[What is the interest rate for a personal loan?-en]",
+            "module": "tests.test_stt_safety_v13",
+            "duration_seconds": 0.002,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_valid_multilingual_transcriptions[I want to check my outstanding loan balance.-en]",
+            "module": "tests.test_stt_safety_v13",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_valid_multilingual_transcriptions[\\u092e\\u0947\\u0930\\u0940 \\u0905\\u0917\\u0932\\u0940 \\u0908\\u090f\\u092e\\u0906\\u0908 \\u0915\\u092c \\u0926\\u0947\\u0928\\u0940 \\u0939\\u0948?-hi]",
+            "module": "tests.test_stt_safety_v13",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_valid_multilingual_transcriptions[\\u0917\\u094b\\u0932\\u094d\\u0921 \\u0932\\u094b\\u0928 \\u0915\\u0947 \\u0932\\u093f\\u090f \\u0915\\u094c\\u0928 \\u0938\\u0947 \\u0926\\u0938\\u094d\\u0924\\u093e\\u0935\\u0947\\u091c \\u091a\\u093e\\u0939\\u093f\\u090f?-hi]",
+            "module": "tests.test_stt_safety_v13",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_valid_multilingual_transcriptions[\\u0986\\u09ae\\u09be\\u09b0 \\u098b\\u09a3\\u09c7\\u09b0 \\u09b8\\u09c1\\u09a6\\u09c7\\u09b0 \\u09b9\\u09be\\u09b0 \\u0995\\u09a4?-bn]",
+            "module": "tests.test_stt_safety_v13",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_valid_multilingual_transcriptions[\\u0986\\u09ae\\u09be\\u09b0 \\u09aa\\u09b0\\u09ac\\u09b0\\u09cd\\u09a4\\u09c0 \\u0995\\u09bf\\u09b8\\u09cd\\u09a4\\u09bf \\u0995\\u09ac\\u09c7 \\u09a6\\u09bf\\u09a4\\u09c7 \\u09b9\\u09ac\\u09c7?-bn]",
+            "module": "tests.test_stt_safety_v13",
+            "duration_seconds": 0.002,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_observed_english_prompt_hallucination",
+            "module": "tests.test_stt_safety_v13",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_contiguous_prompt_copy",
+            "module": "tests.test_stt_safety_v13",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_high_overlap_short_query",
+            "module": "tests.test_stt_safety_v13",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_observed_hindi_hallucination",
+            "module": "tests.test_stt_safety_v13",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_repeated_english_words",
+            "module": "tests.test_stt_safety_v13",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_segment_quality[segment0-segment_1_low_logprob]",
+            "module": "tests.test_stt_safety_v13",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_segment_quality[segment1-segment_1_high_no_speech]",
+            "module": "tests.test_stt_safety_v13",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_segment_quality[segment2-segment_1_high_compression]",
+            "module": "tests.test_stt_safety_v13",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_segment_quality[segment3-segment_1_invalid_logprob]",
+            "module": "tests.test_stt_safety_v13",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_segment_quality[segment4-segment_1_invalid_no_speech]",
+            "module": "tests.test_stt_safety_v13",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_segment_quality[segment5-segment_1_invalid_compression]",
+            "module": "tests.test_stt_safety_v13",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_segment_quality[segment6-segment_1_invalid_timestamps]",
+            "module": "tests.test_stt_safety_v13",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_missing_segments",
+            "module": "tests.test_stt_safety_v13",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_invalid_transcriptions[-en]",
+            "module": "tests.test_stt_safety_v13",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_invalid_transcriptions[???-en]",
+            "module": "tests.test_stt_safety_v13",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_invalid_transcriptions[\\u09aa\\u09cd\\u09af\\u09cd\\u09af\\u09cd\\u09af\\u09cd\\u09af\\u09cd\\u09af\\u09cd\\u09af\\u09cd\\u09af\\u09cd\\u09af\\ufffd-bn]",
+            "module": "tests.test_stt_safety_v13",
+            "duration_seconds": 0.002,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_invalid_transcriptions[\\u0986\\u09ae\\u09be\\u09b0 \\u098b\\u09a3\\u09c7\\u09b0 \\u09b8\\u09c1\\u09a6\\u09c7\\u09b0 \\u09b9\\u09be\\u09b0 \\u0995\\u09a4?-en]",
+            "module": "tests.test_stt_safety_v13",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_invalid_transcriptions[What is the rate of in place for...-en]",
+            "module": "tests.test_stt_safety_v13",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_invalid_transcriptions[So, what is the rate of interest for a--en]",
+            "module": "tests.test_stt_safety_v13",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_invalid_speech_duration[0.0]",
+            "module": "tests.test_stt_safety_v13",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_invalid_speech_duration[0.1]",
+            "module": "tests.test_stt_safety_v13",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_invalid_speech_duration[-1.0]",
+            "module": "tests.test_stt_safety_v13",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_invalid_speech_duration[nan]",
+            "module": "tests.test_stt_safety_v13",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_invalid_speech_duration[None]",
+            "module": "tests.test_stt_safety_v13",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_valid_segment_threshold_boundary",
+            "module": "tests.test_stt_safety_v13",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_no_speech_threshold_boundary",
+            "module": "tests.test_stt_safety_v13",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_multiple_segments_one_invalid",
+            "module": "tests.test_stt_safety_v13",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_safety_version",
+            "module": "tests.test_stt_safety_v13",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_multilingual_agreement[When is my next EMI payment due?-when is my next emi payment due]",
+            "module": "tests.test_stt_v131",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_multilingual_agreement[\\u092e\\u0947\\u0930\\u0940 \\u0905\\u0917\\u0932\\u0940 \\u0908\\u090f\\u092e\\u0906\\u0908 \\u0915\\u092c \\u0926\\u0947\\u0928\\u0940 \\u0939\\u0948?-\\u092e\\u0947\\u0930\\u0940 \\u0905\\u0917\\u0932\\u0940 \\u0908\\u090f\\u092e\\u0906\\u0908 \\u0915\\u092c \\u0926\\u0947\\u0928\\u0940 \\u0939\\u0948]",
+            "module": "tests.test_stt_v131",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_multilingual_agreement[\\u0986\\u09ae\\u09be\\u09b0 \\u098b\\u09a3\\u09c7\\u09b0 \\u09b8\\u09c1\\u09a6\\u09c7\\u09b0 \\u09b9\\u09be\\u09b0 \\u0995\\u09a4?-\\u0986\\u09ae\\u09be\\u09b0 \\u098b\\u09a3\\u09c7\\u09b0 \\u09b8\\u09c1\\u09a6\\u09c7\\u09b0 \\u09b9\\u09be\\u09b0 \\u0995\\u09a4]",
+            "module": "tests.test_stt_v131",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_observed_emi_disagreement",
+            "module": "tests.test_stt_v131",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_financial_amount_disagreement",
+            "module": "tests.test_stt_v131",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_negation_disagreement",
+            "module": "tests.test_stt_v131",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_unsafe_candidate_decisions[False-True-primary_candidate_rejected]",
+            "module": "tests.test_stt_v131",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_unsafe_candidate_decisions[True-False-secondary_candidate_rejected]",
+            "module": "tests.test_stt_v131",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_unsafe_candidate_decisions[False-False-all_candidates_rejected]",
+            "module": "tests.test_stt_v131",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_empty_candidate",
+            "module": "tests.test_stt_v131",
+            "duration_seconds": 0.0,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_unsafe_agreement",
+            "module": "tests.test_stt_v131",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_similarity_bounds",
+            "module": "tests.test_stt_v131",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_engine_decision[True-True-Loan status-Loan status-True]",
+            "module": "tests.test_stt_v131",
+            "duration_seconds": 0.002,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_engine_decision[True-True-EMI command you-EMI payment due-False]",
+            "module": "tests.test_stt_v131",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_engine_decision[False-True-Invalid output-Loan status-False]",
+            "module": "tests.test_stt_v131",
+            "duration_seconds": 0.002,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_engine_decision[True-False-Loan status-Invalid output-False]",
+            "module": "tests.test_stt_v131",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_engine_decision[False-False-Invalid A-Invalid B-False]",
+            "module": "tests.test_stt_v131",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_greeting[en-Hello]",
+            "module": "tests.test_assistant_pipeline",
+            "duration_seconds": 0.011,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_greeting[hi-\\u0928\\u092e\\u0938\\u094d\\u0924\\u0947]",
+            "module": "tests.test_assistant_pipeline",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_greeting[bn-\\u09a8\\u09ae\\u09b8\\u09cd\\u0995\\u09be\\u09b0]",
+            "module": "tests.test_assistant_pipeline",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_grounded_response[personal_loan-KB001-en]",
+            "module": "tests.test_assistant_pipeline",
+            "duration_seconds": 0.003,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_grounded_response[personal_loan-KB001-hi]",
+            "module": "tests.test_assistant_pipeline",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_grounded_response[personal_loan-KB001-bn]",
+            "module": "tests.test_assistant_pipeline",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_grounded_response[gold_loan-KB002-en]",
+            "module": "tests.test_assistant_pipeline",
+            "duration_seconds": 0.004,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_grounded_response[gold_loan-KB002-hi]",
+            "module": "tests.test_assistant_pipeline",
+            "duration_seconds": 0.003,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_grounded_response[gold_loan-KB002-bn]",
+            "module": "tests.test_assistant_pipeline",
+            "duration_seconds": 0.003,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_grounded_response[loan_eligibility-KB003-en]",
+            "module": "tests.test_assistant_pipeline",
+            "duration_seconds": 0.008,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_grounded_response[loan_eligibility-KB003-hi]",
+            "module": "tests.test_assistant_pipeline",
+            "duration_seconds": 0.002,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_grounded_response[loan_eligibility-KB003-bn]",
+            "module": "tests.test_assistant_pipeline",
+            "duration_seconds": 0.002,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_grounded_response[interest_rate-KB004-en]",
+            "module": "tests.test_assistant_pipeline",
+            "duration_seconds": 0.008,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_grounded_response[interest_rate-KB004-hi]",
+            "module": "tests.test_assistant_pipeline",
+            "duration_seconds": 0.002,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_grounded_response[interest_rate-KB004-bn]",
+            "module": "tests.test_assistant_pipeline",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_grounded_response[loan_documents-KB009-en]",
+            "module": "tests.test_assistant_pipeline",
+            "duration_seconds": 0.008,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_grounded_response[loan_documents-KB009-hi]",
+            "module": "tests.test_assistant_pipeline",
+            "duration_seconds": 0.002,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_grounded_response[loan_documents-KB009-bn]",
+            "module": "tests.test_assistant_pipeline",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_account_verification[emi_status-en]",
+            "module": "tests.test_assistant_pipeline",
+            "duration_seconds": 0.002,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_account_verification[emi_status-hi]",
+            "module": "tests.test_assistant_pipeline",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_account_verification[emi_status-bn]",
+            "module": "tests.test_assistant_pipeline",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_account_verification[payment_due-en]",
+            "module": "tests.test_assistant_pipeline",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_account_verification[payment_due-hi]",
+            "module": "tests.test_assistant_pipeline",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_account_verification[payment_due-bn]",
+            "module": "tests.test_assistant_pipeline",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_account_verification[loan_status-en]",
+            "module": "tests.test_assistant_pipeline",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_account_verification[loan_status-hi]",
+            "module": "tests.test_assistant_pipeline",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_account_verification[loan_status-bn]",
+            "module": "tests.test_assistant_pipeline",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_account_verification[loan_foreclosure-en]",
+            "module": "tests.test_assistant_pipeline",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_account_verification[loan_foreclosure-hi]",
+            "module": "tests.test_assistant_pipeline",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_account_verification[loan_foreclosure-bn]",
+            "module": "tests.test_assistant_pipeline",
+            "duration_seconds": 0.002,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_account_verification[complaint-en]",
+            "module": "tests.test_assistant_pipeline",
+            "duration_seconds": 0.003,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_account_verification[complaint-hi]",
+            "module": "tests.test_assistant_pipeline",
+            "duration_seconds": 0.002,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_account_verification[complaint-bn]",
+            "module": "tests.test_assistant_pipeline",
+            "duration_seconds": 0.002,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_emi_confirmation[en]",
+            "module": "tests.test_assistant_pipeline",
+            "duration_seconds": 0.004,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_emi_confirmation[hi]",
+            "module": "tests.test_assistant_pipeline",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_emi_confirmation[bn]",
+            "module": "tests.test_assistant_pipeline",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_out_of_scope[en]",
+            "module": "tests.test_assistant_pipeline",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_out_of_scope[hi]",
+            "module": "tests.test_assistant_pipeline",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_out_of_scope[bn]",
+            "module": "tests.test_assistant_pipeline",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_human_handoff[en]",
+            "module": "tests.test_assistant_pipeline",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_human_handoff[hi]",
+            "module": "tests.test_assistant_pipeline",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_human_handoff[bn]",
+            "module": "tests.test_assistant_pipeline",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_unconfirmed_input[en]",
+            "module": "tests.test_assistant_pipeline",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_unconfirmed_input[hi]",
+            "module": "tests.test_assistant_pipeline",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_unconfirmed_input[bn]",
+            "module": "tests.test_assistant_pipeline",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_unauthorized_action",
+            "module": "tests.test_assistant_pipeline",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_runtime_failure",
+            "module": "tests.test_assistant_pipeline",
+            "duration_seconds": 0.0,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_invalid_response",
+            "module": "tests.test_assistant_pipeline",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_session_termination",
+            "module": "tests.test_assistant_pipeline",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_session_history",
+            "module": "tests.test_assistant_pipeline",
+            "duration_seconds": 0.009,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_session_report",
+            "module": "tests.test_assistant_pipeline",
+            "duration_seconds": 0.032,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_real_model_integration[en-What is the interest rate?]",
+            "module": "tests.test_assistant_pipeline",
+            "duration_seconds": 0.047,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_real_model_integration[hi-\\u0917\\u094b\\u0932\\u094d\\u0921 \\u0932\\u094b\\u0928 \\u0915\\u094d\\u092f\\u093e \\u0939\\u0948?]",
+            "module": "tests.test_assistant_pipeline",
+            "duration_seconds": 0.006,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_real_model_integration[bn-\\u09b8\\u09c1\\u09a6\\u09c7\\u09b0 \\u09b9\\u09be\\u09b0 \\u0995\\u09a4?]",
+            "module": "tests.test_assistant_pipeline",
+            "duration_seconds": 0.008,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_real_model_integration[en-When is my next EMI payment due?]",
+            "module": "tests.test_assistant_pipeline",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_real_model_integration[en-Transfer money from my account]",
+            "module": "tests.test_assistant_pipeline",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_real_model_integration[en-How to bake a cake?]",
+            "module": "tests.test_assistant_pipeline",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        },
+        {
+            "test_name": "test_real_payment_due_rule",
+            "module": "tests.test_assistant_pipeline",
+            "duration_seconds": 0.001,
+            "status": "passed",
+            "details": null
+        }
+    ]
+}

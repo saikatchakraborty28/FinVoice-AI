@@ -1,0 +1,16 @@
+,complaint,emi_calculation,emi_status,gold_loan,goodbye,greeting,human_agent,interest_rate,loan_documents,loan_eligibility,loan_foreclosure,loan_status,out_of_scope,payment_due,personal_loan
+complaint,2,0,1,0,1,0,1,0,0,0,0,1,0,0,0
+emi_calculation,0,2,2,0,0,0,0,0,0,0,0,0,1,1,0
+emi_status,0,1,5,0,0,0,0,0,0,0,0,0,0,0,0
+gold_loan,0,0,0,4,0,1,0,0,0,0,0,0,0,0,1
+goodbye,0,0,0,0,2,4,0,0,0,0,0,0,0,0,0
+greeting,0,0,0,0,2,3,0,0,0,0,0,0,1,0,0
+human_agent,1,0,0,0,1,0,3,0,1,0,0,0,0,0,0
+interest_rate,0,0,0,0,0,0,0,5,0,0,0,0,1,0,0
+loan_documents,0,0,0,0,0,0,0,1,3,0,0,1,1,0,0
+loan_eligibility,1,0,1,1,0,1,0,0,0,1,0,0,0,0,1
+loan_foreclosure,1,0,0,1,0,0,0,0,0,1,3,0,0,0,0
+loan_status,0,0,0,0,0,0,0,0,0,0,0,6,0,0,0
+out_of_scope,0,0,0,0,0,1,0,1,0,0,0,1,3,0,0
+payment_due,1,1,0,1,0,0,0,0,0,0,0,0,0,3,0
+personal_loan,0,0,0,2,0,1,0,0,0,0,0,0,0,0,3

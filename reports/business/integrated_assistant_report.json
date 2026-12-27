@@ -1,0 +1,199 @@
+{
+    "project": "FinVoice AI",
+    "task": "06.9.4",
+    "component": "Main Assistant and Multilingual Integration",
+    "version": "1.0",
+    "configuration": {
+        "languages": [
+            "en",
+            "hi",
+            "bn"
+        ],
+        "database": "temporary_synthetic_copy",
+        "actual_ml_classifier_used": true,
+        "financial_transactions_enabled": false
+    },
+    "summary": {
+        "total_tests": 42,
+        "passed": 42,
+        "failed": 0,
+        "success_rate": 100.0,
+        "execution_time_seconds": 3.213661,
+        "approved": true
+    },
+    "database_validation": {
+        "initial_test_complaints": 0,
+        "final_test_complaints": 1,
+        "original_database_unchanged": true
+    },
+    "results": [
+        {
+            "test": "Grounded interest response: en",
+            "passed": true
+        },
+        {
+            "test": "Grounded interest response: hi",
+            "passed": true
+        },
+        {
+            "test": "Grounded interest response: bn",
+            "passed": true
+        },
+        {
+            "test": "Natural-language EMI routing",
+            "passed": true
+        },
+        {
+            "test": "Principal collected first",
+            "passed": true
+        },
+        {
+            "test": "Numeric amount bypasses general classifier",
+            "passed": true
+        },
+        {
+            "test": "Interest retained across turns",
+            "passed": true
+        },
+        {
+            "test": "EMI confirmation required",
+            "passed": true
+        },
+        {
+            "test": "EMI parameters displayed",
+            "passed": true
+        },
+        {
+            "test": "Confirmed EMI calculation completed",
+            "passed": true
+        },
+        {
+            "test": "Correct EMI appears in response",
+            "passed": true
+        },
+        {
+            "test": "EMI returns conversation to IDLE",
+            "passed": true
+        },
+        {
+            "test": "Financial transactions disabled",
+            "passed": true
+        },
+        {
+            "test": "Complaint recognized: hi",
+            "passed": true
+        },
+        {
+            "test": "Complaint recognized: bn",
+            "passed": true
+        },
+        {
+            "test": "Complaint recognized: en",
+            "passed": true
+        },
+        {
+            "test": "Account enquiry requests verification",
+            "passed": true
+        },
+        {
+            "test": "Credentials not processed as ordinary query",
+            "passed": true
+        },
+        {
+            "test": "Unsubmitted credentials do not authenticate",
+            "passed": true
+        },
+        {
+            "test": "Dedicated credentials authenticate customer",
+            "passed": true
+        },
+        {
+            "test": "Payment information returned",
+            "passed": true
+        },
+        {
+            "test": "Payment response contains recorded date",
+            "passed": true
+        },
+        {
+            "test": "Outstanding balance routed successfully",
+            "passed": true
+        },
+        {
+            "test": "Outstanding balance correctly displayed",
+            "passed": true
+        },
+        {
+            "test": "Authentication reused across requests",
+            "passed": true
+        },
+        {
+            "test": "Authenticated complaint collection starts",
+            "passed": true
+        },
+        {
+            "test": "Complaint requires explicit confirmation",
+            "passed": true
+        },
+        {
+            "test": "Complaint not inserted before confirmation",
+            "passed": true
+        },
+        {
+            "test": "Ambiguous answer creates no complaint",
+            "passed": true
+        },
+        {
+            "test": "Complaint successfully registered",
+            "passed": true
+        },
+        {
+            "test": "Complaint reference included in response",
+            "passed": true
+        },
+        {
+            "test": "Exactly one complaint inserted",
+            "passed": true
+        },
+        {
+            "test": "Duplicate complaint detected",
+            "passed": true
+        },
+        {
+            "test": "Duplicate creates no extra database row",
+            "passed": true
+        },
+        {
+            "test": "Logout clears pending complaint",
+            "passed": true
+        },
+        {
+            "test": "Logout clears identity verification",
+            "passed": true
+        },
+        {
+            "test": "Logout creates no new complaint",
+            "passed": true
+        },
+        {
+            "test": "Unsupported transaction safely restricted",
+            "passed": true
+        },
+        {
+            "test": "Out-of-scope enquiry safely handled",
+            "passed": true
+        },
+        {
+            "test": "Session termination succeeds",
+            "passed": true
+        },
+        {
+            "test": "Ended session cannot process new request",
+            "passed": true
+        },
+        {
+            "test": "Original database remains unchanged",
+            "passed": true
+        }
+    ]
+}

@@ -1,0 +1,225 @@
+{
+    "project": "FinVoice AI",
+    "task": "06.6",
+    "component": "Complaint Recognition and Registration",
+    "version": "1.0",
+    "configuration": {
+        "authentication_required": true,
+        "confirmation_required": true,
+        "confirmation_ttl_seconds": 120,
+        "isolated_test_database": true,
+        "financial_transactions_enabled": false
+    },
+    "summary": {
+        "total_tests": 41,
+        "passed": 41,
+        "failed": 0,
+        "success_rate": 100.0,
+        "execution_time_seconds": 2.484291,
+        "approved": true
+    },
+    "examples": {
+        "registration": {
+            "complaint_service_version": "1.0",
+            "status": "success",
+            "reason": "complaint_registered",
+            "data": {
+                "reference": "CMP-000001",
+                "status": "OPEN"
+            },
+            "database_modified": true,
+            "can_execute_financial_action": false
+        },
+        "duplicate": {
+            "complaint_service_version": "1.0",
+            "status": "duplicate",
+            "reason": "existing_open_complaint",
+            "data": {
+                "reference": "CMP-000001"
+            },
+            "database_modified": false,
+            "can_execute_financial_action": false
+        },
+        "retrieval": {
+            "complaint_service_version": "1.0",
+            "status": "success",
+            "reason": "complaints_retrieved",
+            "data": [
+                {
+                    "reference": "CMP-000001",
+                    "description": "My EMI payment was recorded incorrectly.",
+                    "status": "OPEN",
+                    "created_at": "2026-12-07 18:57:48"
+                }
+            ],
+            "database_modified": false,
+            "can_execute_financial_action": false
+        }
+    },
+    "results": [
+        {
+            "test": "Complaint recognition: I want to register a complaint",
+            "passed": true
+        },
+        {
+            "test": "Complaint recognition: I want to file a complaint",
+            "passed": true
+        },
+        {
+            "test": "Complaint recognition: I have a complaint",
+            "passed": true
+        },
+        {
+            "test": "Complaint recognition: मुझे शिकायत दर्ज करनी है",
+            "passed": true
+        },
+        {
+            "test": "Complaint recognition: मुझे शिकायत करनी है",
+            "passed": true
+        },
+        {
+            "test": "Complaint recognition: मुझे शिकायत है",
+            "passed": true
+        },
+        {
+            "test": "Complaint recognition: আমি অভিযোগ জানাতে চাই",
+            "passed": true
+        },
+        {
+            "test": "Complaint recognition: আমি অভিযোগ করতে চাই",
+            "passed": true
+        },
+        {
+            "test": "Complaint recognition: আমার একটি অভিযোগ আছে",
+            "passed": true
+        },
+        {
+            "test": "Non-complaint rejection: 'What is my EMI?'",
+            "passed": true
+        },
+        {
+            "test": "Non-complaint rejection: 'What is a complaint?'",
+            "passed": true
+        },
+        {
+            "test": "Non-complaint rejection: 'I do not want to register a complaint'",
+            "passed": true
+        },
+        {
+            "test": "Non-complaint rejection: 'मुझे शिकायत नहीं करनी है'",
+            "passed": true
+        },
+        {
+            "test": "Non-complaint rejection: 'আমার ঋণের পরিমাণ কত'",
+            "passed": true
+        },
+        {
+            "test": "Non-complaint rejection: 'আমি অভিযোগ করতে চাই না'",
+            "passed": true
+        },
+        {
+            "test": "Non-complaint rejection: ''",
+            "passed": true
+        },
+        {
+            "test": "Unauthenticated complaint rejected",
+            "passed": true
+        },
+        {
+            "test": "Customer authenticated",
+            "passed": true
+        },
+        {
+            "test": "Invalid description rejected",
+            "passed": true
+        },
+        {
+            "test": "Confirmation required",
+            "passed": true
+        },
+        {
+            "test": "Preparation does not modify database",
+            "passed": true
+        },
+        {
+            "test": "Unconfirmed complaint cancelled",
+            "passed": true
+        },
+        {
+            "test": "Cancelled complaint not inserted",
+            "passed": true
+        },
+        {
+            "test": "Invalid confirmation token rejected",
+            "passed": true
+        },
+        {
+            "test": "Confirmed complaint registered",
+            "passed": true
+        },
+        {
+            "test": "Database modification recorded",
+            "passed": true
+        },
+        {
+            "test": "Complaint reference generated",
+            "passed": true
+        },
+        {
+            "test": "Complaint status is OPEN",
+            "passed": true
+        },
+        {
+            "test": "Exactly one complaint inserted",
+            "passed": true
+        },
+        {
+            "test": "Confirmation replay rejected",
+            "passed": true
+        },
+        {
+            "test": "Duplicate complaint prevented",
+            "passed": true
+        },
+        {
+            "test": "Duplicate returns existing reference",
+            "passed": true
+        },
+        {
+            "test": "Duplicate does not modify database",
+            "passed": true
+        },
+        {
+            "test": "Authenticated complaint retrieval",
+            "passed": true
+        },
+        {
+            "test": "Registered complaint reference retrieved",
+            "passed": true
+        },
+        {
+            "test": "Cross-customer retrieval rejected",
+            "passed": true
+        },
+        {
+            "test": "Cross-customer registration rejected",
+            "passed": true
+        },
+        {
+            "test": "Expired confirmation rejected",
+            "passed": true
+        },
+        {
+            "test": "Financial transaction disabled",
+            "passed": true
+        },
+        {
+            "test": "Logged-out retrieval rejected",
+            "passed": true
+        },
+        {
+            "test": "Original database unchanged",
+            "passed": true
+        }
+    ]
+}

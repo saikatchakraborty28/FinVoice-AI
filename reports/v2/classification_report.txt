@@ -1,0 +1,21 @@
+                  precision    recall  f1-score   support
+
+       complaint       0.33      0.33      0.33         6
+ emi_calculation       0.50      0.33      0.40         6
+      emi_status       0.56      0.83      0.67         6
+       gold_loan       0.44      0.67      0.53         6
+         goodbye       0.33      0.33      0.33         6
+        greeting       0.27      0.50      0.35         6
+     human_agent       0.75      0.50      0.60         6
+   interest_rate       0.71      0.83      0.77         6
+  loan_documents       0.75      0.50      0.60         6
+loan_eligibility       0.50      0.17      0.25         6
+loan_foreclosure       1.00      0.50      0.67         6
+     loan_status       0.67      1.00      0.80         6
+    out_of_scope       0.43      0.50      0.46         6
+     payment_due       0.75      0.50      0.60         6
+   personal_loan       0.60      0.50      0.55         6
+
+        accuracy                           0.53        90
+       macro avg       0.57      0.53      0.53        90
+    weighted avg       0.57      0.53      0.53        90

@@ -1,0 +1,382 @@
+{
+    "project": "FinVoice AI",
+    "task": "06.9.2",
+    "component": "Account Intent Routing",
+    "version": "1.0",
+    "configuration": {
+        "database_type": "synthetic",
+        "authentication_required": true,
+        "financial_transactions_enabled": false,
+        "multiple_loan_test": "temporary_database",
+        "test_date": "2026-12-08",
+        "test_clock": "simulated"
+    },
+    "summary": {
+        "total_tests": 61,
+        "passed": 61,
+        "failed": 0,
+        "success_rate": 100.0,
+        "execution_time_seconds": 7.563023,
+        "approved": true
+    },
+    "examples": {
+        "emi_status": {
+            "router_version": "1.0",
+            "status": "success",
+            "reason": "emi_status_retrieved",
+            "next_action": "continue_session",
+            "data": {
+                "customer_id": "C1001",
+                "loan_id": "L1001",
+                "loan_type": "Personal",
+                "currency": "INR",
+                "emi_amount": 4707.35,
+                "payment_status": "PAID",
+                "loan_status": "DISBURSED",
+                "as_of_date": "2026-12-08",
+                "data_source": "synthetic_sqlite_database",
+                "next_due_date": "2026-12-15",
+                "days_until_due": 7,
+                "days_overdue": 0,
+                "is_overdue": false,
+                "due_status": "PAYMENT_RECORDED"
+            },
+            "authorized": true,
+            "can_access_customer_data": true,
+            "can_modify_database": false,
+            "can_execute_financial_action": false
+        },
+        "payment_due": {
+            "router_version": "1.0",
+            "status": "success",
+            "reason": "payment_due_retrieved",
+            "next_action": "continue_session",
+            "data": {
+                "customer_id": "C1001",
+                "loan_id": "L1001",
+                "loan_type": "Personal",
+                "currency": "INR",
+                "emi_amount": 4707.35,
+                "payment_status": "PAID",
+                "loan_status": "DISBURSED",
+                "as_of_date": "2026-12-08",
+                "data_source": "synthetic_sqlite_database",
+                "next_due_date": "2026-12-15",
+                "days_until_due": 7,
+                "days_overdue": 0,
+                "is_overdue": false,
+                "due_status": "PAYMENT_RECORDED"
+            },
+            "authorized": true,
+            "can_access_customer_data": true,
+            "can_modify_database": false,
+            "can_execute_financial_action": false
+        },
+        "loan_status": {
+            "router_version": "1.0",
+            "status": "success",
+            "reason": "loan_status_retrieved",
+            "next_action": "continue_session",
+            "data": {
+                "customer_id": "C1001",
+                "loan_id": "L1001",
+                "loan_type": "Personal",
+                "loan_status": "DISBURSED",
+                "status_message": "Loan has been disbursed.",
+                "disbursement_confirmed": true,
+                "data_source": "synthetic_sqlite_database"
+            },
+            "authorized": true,
+            "can_access_customer_data": true,
+            "can_modify_database": false,
+            "can_execute_financial_action": false
+        },
+        "outstanding_balance": {
+            "router_version": "1.0",
+            "status": "success",
+            "reason": "outstanding_balance_retrieved",
+            "next_action": "continue_session",
+            "data": {
+                "customer_id": "C1001",
+                "loan_id": "L1001",
+                "currency": "INR",
+                "outstanding_balance": 85000.0,
+                "loan_status": "DISBURSED",
+                "is_foreclosure_quote": false,
+                "data_source": "synthetic_sqlite_database"
+            },
+            "authorized": true,
+            "can_access_customer_data": true,
+            "can_modify_database": false,
+            "can_execute_financial_action": false
+        },
+        "foreclosure_information": {
+            "router_version": "1.0",
+            "status": "success",
+            "reason": "foreclosure_information_only",
+            "next_action": "offer_human_handoff",
+            "data": {
+                "customer_id": "C1001",
+                "loan_id": "L1001",
+                "currency": "INR",
+                "outstanding_balance": 85000.0,
+                "loan_status": "DISBURSED",
+                "is_foreclosure_quote": false,
+                "data_source": "synthetic_sqlite_database",
+                "foreclosure_quote_available": false,
+                "foreclosure_amount": null,
+                "requires_lender_verification": true
+            },
+            "authorized": true,
+            "can_access_customer_data": true,
+            "can_modify_database": false,
+            "can_execute_financial_action": false
+        }
+    },
+    "results": [
+        {
+            "test": "Initial session unauthenticated",
+            "passed": true
+        },
+        {
+            "test": "Direct execution without request rejected",
+            "passed": true
+        },
+        {
+            "test": "Unrequested credentials rejected",
+            "passed": true
+        },
+        {
+            "test": "Unsupported intent rejected",
+            "passed": true
+        },
+        {
+            "test": "Unsupported language rejected",
+            "passed": true
+        },
+        {
+            "test": "Authentication required: emi_status",
+            "passed": true
+        },
+        {
+            "test": "Authentication required: payment_due",
+            "passed": true
+        },
+        {
+            "test": "Authentication required: loan_status",
+            "passed": true
+        },
+        {
+            "test": "Authentication required: outstanding_balance",
+            "passed": true
+        },
+        {
+            "test": "Authentication required: loan_foreclosure",
+            "passed": true
+        },
+        {
+            "test": "Incorrect PIN rejected",
+            "passed": true
+        },
+        {
+            "test": "Incorrect PIN exposes no account information",
+            "passed": true
+        },
+        {
+            "test": "Remaining verification attempts correct",
+            "passed": true
+        },
+        {
+            "test": "Successful verification resumes request",
+            "passed": true
+        },
+        {
+            "test": "Correct customer EMI retrieved",
+            "passed": true
+        },
+        {
+            "test": "Correct payment status retrieved",
+            "passed": true
+        },
+        {
+            "test": "Authentication retained after response",
+            "passed": true
+        },
+        {
+            "test": "Completed request returns to IDLE",
+            "passed": true
+        },
+        {
+            "test": "Completed request clears pending operation",
+            "passed": true
+        },
+        {
+            "test": "Authenticated payment request succeeds",
+            "passed": true
+        },
+        {
+            "test": "Correct payment date retrieved",
+            "passed": true
+        },
+        {
+            "test": "Correct days until due",
+            "passed": true
+        },
+        {
+            "test": "Hindi session language retained",
+            "passed": true
+        },
+        {
+            "test": "Loan status retrieval succeeds",
+            "passed": true
+        },
+        {
+            "test": "Correct loan status",
+            "passed": true
+        },
+        {
+            "test": "Bengali session language retained",
+            "passed": true
+        },
+        {
+            "test": "Outstanding balance retrieved",
+            "passed": true
+        },
+        {
+            "test": "Correct outstanding balance",
+            "passed": true
+        },
+        {
+            "test": "Foreclosure information retrieved",
+            "passed": true
+        },
+        {
+            "test": "No fabricated foreclosure quotation",
+            "passed": true
+        },
+        {
+            "test": "Foreclosure requires lender verification",
+            "passed": true
+        },
+        {
+            "test": "Foreclosure routed to human assistance",
+            "passed": true
+        },
+        {
+            "test": "Unrequested loan selection rejected",
+            "passed": true
+        },
+        {
+            "test": "Financial transactions disabled",
+            "passed": true
+        },
+        {
+            "test": "Database modifications disabled",
+            "passed": true
+        },
+        {
+            "test": "Authentication token absent from response",
+            "passed": true
+        },
+        {
+            "test": "Authentication token absent from context",
+            "passed": true
+        },
+        {
+            "test": "Logout clears authentication",
+            "passed": true
+        },
+        {
+            "test": "Account access after logout requires verification",
+            "passed": true
+        },
+        {
+            "test": "Approved loan status correctly retrieved",
+            "passed": true
+        },
+        {
+            "test": "Undisbursed balance not disclosed as payable",
+            "passed": true
+        },
+        {
+            "test": "Under-review loan correctly retrieved",
+            "passed": true
+        },
+        {
+            "test": "Expired authentication requires reverification",
+            "passed": true
+        },
+        {
+            "test": "Expired authentication exposes no account data",
+            "passed": true
+        },
+        {
+            "test": "Cancellation clears pending account request",
+            "passed": true
+        },
+        {
+            "test": "Cancelled verification cannot resume",
+            "passed": true
+        },
+        {
+            "test": "Three failed attempts lock verification",
+            "passed": true
+        },
+        {
+            "test": "Locked verification offers human assistance",
+            "passed": true
+        },
+        {
+            "test": "Correct PIN cannot bypass lockout",
+            "passed": true
+        },
+        {
+            "test": "Session reset cannot bypass lockout",
+            "passed": true
+        },
+        {
+            "test": "Ended session rejects new account request",
+            "passed": true
+        },
+        {
+            "test": "Multiple loans require customer selection",
+            "passed": true
+        },
+        {
+            "test": "Two eligible loans returned",
+            "passed": true
+        },
+        {
+            "test": "Other customer's loan selection rejected",
+            "passed": true
+        },
+        {
+            "test": "Unknown loan selection rejected",
+            "passed": true
+        },
+        {
+            "test": "Owned loan selection succeeds",
+            "passed": true
+        },
+        {
+            "test": "Selected loan information returned",
+            "passed": true
+        },
+        {
+            "test": "Selected loan retained across requests",
+            "passed": true
+        },
+        {
+            "test": "Logout clears selected loan",
+            "passed": true
+        },
+        {
+            "test": "Expired authentication blocks loan selection",
+            "passed": true
+        },
+        {
+            "test": "Original database contains no temporary loan",
+            "passed": true
+        }
+    ]
+}

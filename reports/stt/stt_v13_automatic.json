@@ -1,0 +1,147 @@
+{
+    "version": "1.3",
+    "model": "faster-whisper-base",
+    "device": "cpu",
+    "compute_type": "int8",
+    "beam_size": 5,
+    "text": "When is my next EMI command you?",
+    "diagnostic_text": "When is my next EMI command you?",
+    "preliminary_text": "When is my next EMI command you?",
+    "language": "en",
+    "language_name": "English",
+    "language_detection_mode": "automatic",
+    "language_probability": 0.6746342182159424,
+    "language_probability_measured": true,
+    "accepted": true,
+    "reason": "transcription_safety_passed",
+    "next_action": "classify_intent",
+    "selected_mode": "prompt_free",
+    "fallback_used": false,
+    "decoding_attempt_count": 1,
+    "max_decoding_attempts": 2,
+    "safety": {
+        "safety_version": "1.3",
+        "passed": true,
+        "reason": "enhanced_transcription_safety_passed",
+        "issues": [],
+        "warnings": [],
+        "next_action": "classify_intent",
+        "baseline_safety": {
+            "passed": true,
+            "reason": "transcription_safety_passed",
+            "script_distribution": {
+                "en": 1.0
+            }
+        },
+        "prompt_analysis": {
+            "word_count": 7,
+            "vocabulary_overlap": 0.1429,
+            "longest_matching_sequence": 1,
+            "sequence_ratio": 0.1429,
+            "prompt_copy_detected": false
+        },
+        "keyword_analysis": {
+            "total_items": 1,
+            "matched_items": [],
+            "match_ratio": 0.0,
+            "keyword_list_detected": false
+        },
+        "segment_analysis": {
+            "passed": true,
+            "issues": [],
+            "warnings": [],
+            "segment_count": 1,
+            "average_logprob": -0.5179,
+            "minimum_logprob": -0.5178774346907934,
+            "maximum_no_speech_probability": 0.02323680743575096,
+            "maximum_compression_ratio": 0.8
+        },
+        "duration_after_vad": 3.512
+    },
+    "audio": {
+        "sample_rate": 16000,
+        "channels": 1,
+        "duration": 5.0,
+        "samples": 80000,
+        "rms_amplitude": 0.022542
+    },
+    "duration_after_vad": 3.512,
+    "model_load_time": 0.7914190999872517,
+    "language_detection_time": 2.0928,
+    "decoding_time": 1.007,
+    "processing_time": 3.1023,
+    "real_time_factor": 0.6205,
+    "faster_than_real_time": true,
+    "segment_count": 1,
+    "segments": [
+        {
+            "start": 1.49,
+            "end": 4.69,
+            "text": "When is my next EMI command you?",
+            "avg_logprob": -0.5178774346907934,
+            "no_speech_probability": 0.02323680743575096,
+            "compression_ratio": 0.8
+        }
+    ],
+    "attempts": [
+        {
+            "mode": "prompt_free",
+            "text": "When is my next EMI command you?",
+            "language": "en",
+            "accepted": true,
+            "reason": "enhanced_transcription_safety_passed",
+            "safety": {
+                "safety_version": "1.3",
+                "passed": true,
+                "reason": "enhanced_transcription_safety_passed",
+                "issues": [],
+                "warnings": [],
+                "next_action": "classify_intent",
+                "baseline_safety": {
+                    "passed": true,
+                    "reason": "transcription_safety_passed",
+                    "script_distribution": {
+                        "en": 1.0
+                    }
+                },
+                "prompt_analysis": {
+                    "word_count": 7,
+                    "vocabulary_overlap": 0.1429,
+                    "longest_matching_sequence": 1,
+                    "sequence_ratio": 0.1429,
+                    "prompt_copy_detected": false
+                },
+                "keyword_analysis": {
+                    "total_items": 1,
+                    "matched_items": [],
+                    "match_ratio": 0.0,
+                    "keyword_list_detected": false
+                },
+                "segment_analysis": {
+                    "passed": true,
+                    "issues": [],
+                    "warnings": [],
+                    "segment_count": 1,
+                    "average_logprob": -0.5179,
+                    "minimum_logprob": -0.5178774346907934,
+                    "maximum_no_speech_probability": 0.02323680743575096,
+                    "maximum_compression_ratio": 0.8
+                },
+                "duration_after_vad": 3.512
+            },
+            "segments": [
+                {
+                    "start": 1.49,
+                    "end": 4.69,
+                    "text": "When is my next EMI command you?",
+                    "avg_logprob": -0.5178774346907934,
+                    "no_speech_probability": 0.02323680743575096,
+                    "compression_ratio": 0.8
+                }
+            ],
+            "segment_count": 1,
+            "duration_after_vad": 3.512,
+            "processing_time": 1.007
+        }
+    ]
+}

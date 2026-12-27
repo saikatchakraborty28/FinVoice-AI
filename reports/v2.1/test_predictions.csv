@@ -1,0 +1,91 @@
+﻿text,intent,language,group_id,is_augmented,stratum,prediction,confidence,accepted,correct
+সোনার বিপরীতে ঋণ সম্পর্কে বলুন,gold_loan,bn,G0137,False,gold_loan_bn,gold_loan,0.5826880078910381,True,True
+i want a gold loan,gold_loan,en,G0014,False,gold_loan_en,gold_loan,0.8971432662275877,True,True
+tell me a joke,out_of_scope,en,G0202,False,out_of_scope_en,interest_rate,0.35189502707556247,False,False
+ঋণের সুদের শতাংশ বলুন,interest_rate,bn,G0272,False,interest_rate_bn,interest_rate,0.8282446865567552,True,True
+register a grievance about your service,complaint,en,G0339,False,complaint_en,complaint,0.7980159344030042,True,True
+বিলিংয়ের ভুলের অভিযোগ করতে চাই,complaint,bn,G0335,False,complaint_bn,complaint,0.7340385813031173,True,True
+hello,greeting,en,G0097,False,greeting_en,greeting,0.618311531099407,True,True
+tell me the loan document checklist,loan_documents,en,G0122,False,loan_documents_en,interest_rate,0.4856866525584723,False,False
+my payment was incorrectly recorded,complaint,en,G0022,False,complaint_en,emi_status,0.8463272694981453,True,False
+good morning,greeting,en,G0203,False,greeting_en,greeting,0.8333983499147742,True,True
+how much interest do you charge,interest_rate,en,G0112,False,interest_rate_en,interest_rate,0.8121852835447956,True,True
+কত শতাংশ সুদ লাগবে,interest_rate,bn,G0213,False,interest_rate_bn,interest_rate,0.8337670372802167,True,True
+আমার কত ইএমআই বকেয়া রয়েছে,payment_due,bn,G0302,False,payment_due_bn,payment_due,0.4391334698390171,False,True
+व्यक्तिगत ऋण के बारे में बताइए,personal_loan,hi,G0113,False,personal_loan_hi,personal_loan,0.4635602374187633,False,True
+how much overdue emi do i owe,payment_due,en,G0300,False,payment_due_en,emi_calculation,0.6079045167040249,True,False
+আমি পরিষেবায় সন্তুষ্ট নই,complaint,bn,G0223,False,complaint_bn,human_agent,0.44001289724780834,False,False
+thank you,goodbye,en,G0178,False,goodbye_en,greeting,0.3881111690456216,False,False
+কলটি শেষ করুন,goodbye,bn,G0242,False,goodbye_bn,goodbye,0.3590129622475913,False,True
+মাসিক কিস্তি কত হবে,emi_calculation,bn,G0007,False,emi_calculation_bn,emi_calculation,0.8042784935187198,True,True
+क्या लोन जल्दी बंद कर सकता हूं,loan_foreclosure,hi,G0152,False,loan_foreclosure_hi,loan_eligibility,0.49266306027479617,False,False
+একজন মানুষের সঙ্গে কথা বলতে চাই,human_agent,bn,G0173,False,human_agent_bn,human_agent,0.9840851184700472,True,True
+मेरा लोन कब स्वीकृत होगा,loan_status,hi,G0131,False,loan_status_hi,loan_status,0.5862330304605189,True,True
+मेरे लोन में समस्या है,complaint,hi,G0149,False,complaint_hi,loan_status,0.9178004734063686,True,False
+আমার আবেদন কি এখনও পর্যালোচনাধীন,loan_status,bn,G0311,False,loan_status_bn,loan_status,0.9268164349186743,True,True
+क्या आवेदन के लिए पैन कार्ड चाहिए,loan_documents,hi,G0316,False,loan_documents_hi,loan_status,0.588584271871955,True,False
+do i have any overdue payments,payment_due,en,G0184,False,payment_due_en,loan_documents,0.474977332142544,False,False
+বেকার ব্যক্তি কি ঋণ পাওয়ার যোগ্য,loan_eligibility,bn,G0266,False,loan_eligibility_bn,personal_loan,0.473508309034678,False,False
+what is the interest rate,interest_rate,en,G0016,False,interest_rate_en,interest_rate,0.9917771590328636,True,True
+check whether my payment has cleared,emi_status,en,G0294,False,emi_status_en,emi_status,0.7589470163799472,True,True
+मेरी किस्त मिलने की पुष्टि करें,emi_status,hi,G0292,False,emi_status_hi,emi_status,0.6068707469243807,True,True
+শুভ সন্ধ্যা,greeting,bn,G0221,False,greeting_bn,greeting,0.8247063421119627,True,True
+एक लाख की ईएमआई निकालिए,emi_calculation,hi,G0025,False,emi_calculation_hi,emi_calculation,0.6863336085532162,True,True
+জরুরি ব্যক্তিগত ঋণ নিতে চাই,personal_loan,bn,G0248,False,personal_loan_bn,personal_loan,0.9906131426595113,True,True
+कस्टमर केयर से जोड़िए,human_agent,hi,G0158,False,human_agent_hi,loan_documents,0.4032543947748745,False,False
+আবেদনের জন্য প্যান কার্ড লাগবে কি,loan_documents,bn,G0317,False,loan_documents_bn,loan_documents,0.7121753583577576,True,True
+लोन पर कितना ब्याज लगेगा,interest_rate,hi,G0065,False,interest_rate_hi,interest_rate,0.7744533478505508,True,True
+which papers are needed for a loan,loan_documents,en,G0070,False,loan_documents_en,loan_eligibility,0.5405021998015662,True,False
+क्या पहचान पत्र जरूरी है,loan_documents,hi,G0040,False,loan_documents_hi,loan_documents,0.8862576335011909,True,True
+transfer this call to your staff,human_agent,en,G0345,False,human_agent_en,human_agent,0.5580961302065953,True,True
+i need to speak with a customer service officer,human_agent,en,G0342,False,human_agent_en,human_agent,0.6424188201617287,True,True
+पूरा लोन चुकाना चाहता हूं,loan_foreclosure,hi,G0115,False,loan_foreclosure_hi,loan_foreclosure,0.5869261994850022,True,True
+has my loan been approved,loan_status,en,G0215,False,loan_status_en,loan_status,0.7161944537070171,True,True
+আমার ঋণ অ্যাকাউন্ট পুরোপুরি বন্ধ করতে চাই,loan_foreclosure,bn,G0326,False,loan_foreclosure_bn,loan_foreclosure,0.8342313369003127,True,True
+आगामी भुगतान की तारीख दिखाएं,payment_due,hi,G0304,False,payment_due_hi,payment_due,0.776978885680548,True,True
+ধন্যবাদ,goodbye,bn,G0181,False,goodbye_bn,goodbye,0.25256769581405986,False,True
+am i eligible for a loan,loan_eligibility,en,G0015,False,loan_eligibility_en,loan_eligibility,0.4626227328474031,False,True
+हाय जी,greeting,hi,G0226,False,greeting_hi,goodbye,0.30591254519475536,False,False
+मुझे शिकायत दर्ज करनी है,complaint,hi,G0133,False,complaint_hi,complaint,0.917381372560737,True,True
+did you receive my last payment,emi_status,en,G0222,False,emi_status_en,emi_status,0.8904578340647259,True,True
+क्या कम ब्याज दर उपलब्ध है,interest_rate,hi,G0277,False,interest_rate_hi,interest_rate,0.9898543779851858,True,True
+tell me about unsecured loans,personal_loan,en,G0175,False,personal_loan_en,personal_loan,0.4565999694201567,False,True
+আপনাকে প্রণাম,greeting,bn,G0230,False,greeting_bn,goodbye,0.2075275067832136,False,False
+আমার মাসিক কিস্তি সফল হয়েছে কি,emi_status,bn,G0029,False,emi_status_bn,emi_status,0.9148904559736524,True,True
+please disconnect the call,goodbye,en,G0240,False,goodbye_en,human_agent,0.24357327363551806,False,False
+पर्सनल लोन कैसे मिलेगा,personal_loan,hi,G0193,False,personal_loan_hi,personal_loan,0.8351260729432135,True,True
+calculate emi for one lakh rupees,emi_calculation,en,G0099,False,emi_calculation_en,emi_calculation,0.9643935371510984,True,True
+क्या नौकरी करने वाले को लोन मिलेगा,loan_eligibility,hi,G0155,False,loan_eligibility_hi,gold_loan,0.6225473547474464,True,False
+can i settle the remaining balance,loan_foreclosure,en,G0125,False,loan_foreclosure_en,loan_foreclosure,0.591350203935937,True,True
+सपोर्ट एजेंट से बात करनी है,human_agent,hi,G0218,False,human_agent_hi,human_agent,0.9720373920663805,True,True
+क्या मेरा ऋण आवेदन अस्वीकार हुआ,loan_status,hi,G0307,False,loan_status_hi,loan_status,0.9795704913789021,True,True
+मेरे लिए पिज्जा ऑर्डर करो,out_of_scope,hi,G0358,False,out_of_scope_hi,loan_status,0.44621770980018644,False,False
+आज मौसम कैसा है,out_of_scope,hi,G0196,False,out_of_scope_hi,payment_due,0.3233572188775578,False,False
+সোনা বন্ধক রেখে ঋণ পাব কি,gold_loan,bn,G0088,False,gold_loan_bn,gold_loan,0.7938410204153292,True,True
+मेरी ऋण पात्रता जांचिए,loan_eligibility,hi,G0268,False,loan_eligibility_hi,loan_eligibility,0.49316136957585377,False,True
+has my application been rejected,loan_status,en,G0306,False,loan_status_en,loan_status,0.9181081970728016,True,True
+সিনেমার টিকিট বুক করুন,out_of_scope,bn,G0075,False,out_of_scope_bn,human_agent,0.2796486056792274,False,False
+क्या मेरी ईएमआई जमा हो गई,emi_status,hi,G0089,False,emi_status_hi,emi_status,0.5747562576563738,True,True
+फिर मिलेंगे,goodbye,hi,G0212,False,goodbye_hi,gold_loan,0.2189235426493273,False,False
+i want to borrow money for personal expenses,personal_loan,en,G0021,False,personal_loan_en,personal_loan,0.8030908155620403,True,True
+কিস্তির পেমেন্ট ইতিহাস দেখান,emi_status,bn,G0208,False,emi_status_bn,emi_status,0.9099202212941934,True,True
+ঋণের যোগ্যতার শর্ত কী,loan_eligibility,bn,G0068,False,loan_eligibility_bn,loan_eligibility,0.8196543400448008,True,True
+ईएमआई कैलकुलेटर दिखाइए,emi_calculation,hi,G0051,False,emi_calculation_hi,emi_status,0.7151142412070732,True,False
+আমাকে কর্মকর্তার সঙ্গে যুক্ত করুন,human_agent,bn,G0059,False,human_agent_bn,human_agent,0.7883767420649352,True,True
+ঋণ ফোরক্লোজার কীভাবে করব,loan_foreclosure,bn,G0129,False,loan_foreclosure_bn,gold_loan,0.511318371469596,True,False
+सोने पर लोन कैसे मिलेगा,gold_loan,hi,G0110,False,gold_loan_hi,gold_loan,0.7806145952242863,True,True
+আমার বকেয়া কিস্তি কত,payment_due,bn,G0030,False,payment_due_bn,payment_due,0.648435722390606,True,True
+मेरी बकाया किस्त कितनी है,payment_due,hi,G0082,False,payment_due_hi,payment_due,0.6886438862383042,True,True
+ঋণের জন্য কী কী নথি দরকার,loan_documents,bn,G0151,False,loan_documents_bn,loan_eligibility,0.7531771044384673,True,False
+can i close my loan early,loan_foreclosure,en,G0108,False,loan_foreclosure_en,loan_foreclosure,0.9386478015201617,True,True
+सोने के बदले ऋण चाहिए,gold_loan,hi,G0145,False,gold_loan_hi,gold_loan,0.746578261739206,True,True
+একটি কৌতুক বলুন,out_of_scope,bn,G0187,False,out_of_scope_bn,out_of_scope,0.769987562472976,True,True
+how much will my installment be,emi_calculation,en,G0087,False,emi_calculation_en,emi_status,0.6362635438892273,True,False
+পার্সোনাল লোন কীভাবে পাব,personal_loan,bn,G0093,False,personal_loan_bn,personal_loan,0.7648645758767881,True,True
+can i get cash against my ornaments,gold_loan,en,G0252,False,gold_loan_en,gold_loan,0.8717538721071826,True,True
+हेलो कस्टमर सपोर्ट,greeting,hi,G0232,False,greeting_hi,greeting,0.5270054273993703,True,True
+आपका दिन शुभ हो,goodbye,hi,G0157,False,goodbye_hi,greeting,0.31077272687731017,False,False
+play a song,out_of_scope,en,G0005,False,out_of_scope_en,out_of_scope,0.26919317825596295,False,True
+what are the eligibility criteria,loan_eligibility,en,G0100,False,loan_eligibility_en,loan_foreclosure,0.7200572558833239,True,False
+ঋণের আবেদন ট্র্যাক করুন,loan_status,bn,G0111,False,loan_status_bn,loan_status,0.8510079275115461,True,True
+দুই বছরের মাসিক ইএমআই হিসাব করুন,emi_calculation,bn,G0284,False,emi_calculation_bn,emi_calculation,0.9968196591184841,True,True

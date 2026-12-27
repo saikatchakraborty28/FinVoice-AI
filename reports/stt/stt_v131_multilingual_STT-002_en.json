@@ -1,0 +1,281 @@
+{
+    "version": "1.3.1",
+    "model": "faster-whisper-base",
+    "device": "cpu",
+    "compute_type": "int8",
+    "beam_size": 5,
+    "text": "I want to check my Outstanding",
+    "diagnostic_text": "I want to check my Outstanding",
+    "unconfirmed_suggestion": null,
+    "preliminary_text": "",
+    "language": "en",
+    "language_name": "English",
+    "language_detection_mode": "specified",
+    "language_probability": null,
+    "language_probability_measured": false,
+    "accepted": true,
+    "reason": "safe_candidate_agreement",
+    "next_action": "classify_intent",
+    "selected_mode": "prompt_free",
+    "dual_pass_used": true,
+    "fallback_used": false,
+    "decoding_attempt_count": 2,
+    "max_decoding_attempts": 2,
+    "candidate_comparison": {
+        "selector_version": "1.0",
+        "accepted": true,
+        "reason": "safe_candidate_agreement",
+        "selected_candidate": {
+            "mode": "prompt_free",
+            "text": "I want to check my Outstanding",
+            "language": "en",
+            "accepted": true,
+            "reason": "enhanced_transcription_safety_passed",
+            "safety": {
+                "safety_version": "1.3",
+                "passed": true,
+                "reason": "enhanced_transcription_safety_passed",
+                "issues": [],
+                "warnings": [],
+                "next_action": "classify_intent",
+                "baseline_safety": {
+                    "passed": true,
+                    "reason": "transcription_safety_passed",
+                    "script_distribution": {
+                        "en": 1.0
+                    }
+                },
+                "prompt_analysis": {
+                    "word_count": 6,
+                    "vocabulary_overlap": 0.1667,
+                    "longest_matching_sequence": 1,
+                    "sequence_ratio": 0.1667,
+                    "prompt_copy_detected": false
+                },
+                "keyword_analysis": {
+                    "total_items": 1,
+                    "matched_items": [],
+                    "match_ratio": 0.0,
+                    "keyword_list_detected": false
+                },
+                "segment_analysis": {
+                    "passed": true,
+                    "issues": [],
+                    "warnings": [],
+                    "segment_count": 1,
+                    "average_logprob": -0.4552,
+                    "minimum_logprob": -0.4551861047744751,
+                    "maximum_no_speech_probability": 0.20671288669109344,
+                    "maximum_compression_ratio": 0.7894736842105263
+                },
+                "duration_after_vad": 2.256
+            },
+            "segments": [
+                {
+                    "start": 5.74,
+                    "end": 7.74,
+                    "text": "I want to check my Outstanding",
+                    "avg_logprob": -0.4551861047744751,
+                    "no_speech_probability": 0.20671288669109344,
+                    "compression_ratio": 0.7894736842105263
+                }
+            ],
+            "segment_count": 1,
+            "duration_after_vad": 2.256,
+            "processing_time": 1.0877
+        },
+        "unconfirmed_suggestion": null,
+        "candidate_a_safe": true,
+        "candidate_b_safe": true,
+        "agreement": {
+            "exact_agreement": true,
+            "word_similarity": 1.0,
+            "character_similarity": 1.0
+        },
+        "next_action": "classify_intent"
+    },
+    "safety": {
+        "safety_version": "1.3",
+        "passed": true,
+        "reason": "enhanced_transcription_safety_passed",
+        "issues": [],
+        "warnings": [],
+        "next_action": "classify_intent",
+        "baseline_safety": {
+            "passed": true,
+            "reason": "transcription_safety_passed",
+            "script_distribution": {
+                "en": 1.0
+            }
+        },
+        "prompt_analysis": {
+            "word_count": 6,
+            "vocabulary_overlap": 0.1667,
+            "longest_matching_sequence": 1,
+            "sequence_ratio": 0.1667,
+            "prompt_copy_detected": false
+        },
+        "keyword_analysis": {
+            "total_items": 1,
+            "matched_items": [],
+            "match_ratio": 0.0,
+            "keyword_list_detected": false
+        },
+        "segment_analysis": {
+            "passed": true,
+            "issues": [],
+            "warnings": [],
+            "segment_count": 1,
+            "average_logprob": -0.4552,
+            "minimum_logprob": -0.4551861047744751,
+            "maximum_no_speech_probability": 0.20671288669109344,
+            "maximum_compression_ratio": 0.7894736842105263
+        },
+        "duration_after_vad": 2.256
+    },
+    "audio": {
+        "sample_rate": 16000,
+        "channels": 1,
+        "duration": 8.0,
+        "samples": 128000,
+        "rms_amplitude": 0.008007
+    },
+    "duration_after_vad": 2.256,
+    "model_load_time": 0.7249688000010792,
+    "language_detection_time": 0.0,
+    "decoding_time": 2.2993,
+    "processing_time": 2.3014,
+    "real_time_factor": 0.2877,
+    "faster_than_real_time": true,
+    "segment_count": 1,
+    "segments": [
+        {
+            "start": 5.74,
+            "end": 7.74,
+            "text": "I want to check my Outstanding",
+            "avg_logprob": -0.4551861047744751,
+            "no_speech_probability": 0.20671288669109344,
+            "compression_ratio": 0.7894736842105263
+        }
+    ],
+    "attempts": [
+        {
+            "mode": "prompt_free",
+            "text": "I want to check my Outstanding",
+            "language": "en",
+            "accepted": true,
+            "reason": "enhanced_transcription_safety_passed",
+            "safety": {
+                "safety_version": "1.3",
+                "passed": true,
+                "reason": "enhanced_transcription_safety_passed",
+                "issues": [],
+                "warnings": [],
+                "next_action": "classify_intent",
+                "baseline_safety": {
+                    "passed": true,
+                    "reason": "transcription_safety_passed",
+                    "script_distribution": {
+                        "en": 1.0
+                    }
+                },
+                "prompt_analysis": {
+                    "word_count": 6,
+                    "vocabulary_overlap": 0.1667,
+                    "longest_matching_sequence": 1,
+                    "sequence_ratio": 0.1667,
+                    "prompt_copy_detected": false
+                },
+                "keyword_analysis": {
+                    "total_items": 1,
+                    "matched_items": [],
+                    "match_ratio": 0.0,
+                    "keyword_list_detected": false
+                },
+                "segment_analysis": {
+                    "passed": true,
+                    "issues": [],
+                    "warnings": [],
+                    "segment_count": 1,
+                    "average_logprob": -0.4552,
+                    "minimum_logprob": -0.4551861047744751,
+                    "maximum_no_speech_probability": 0.20671288669109344,
+                    "maximum_compression_ratio": 0.7894736842105263
+                },
+                "duration_after_vad": 2.256
+            },
+            "segments": [
+                {
+                    "start": 5.74,
+                    "end": 7.74,
+                    "text": "I want to check my Outstanding",
+                    "avg_logprob": -0.4551861047744751,
+                    "no_speech_probability": 0.20671288669109344,
+                    "compression_ratio": 0.7894736842105263
+                }
+            ],
+            "segment_count": 1,
+            "duration_after_vad": 2.256,
+            "processing_time": 1.0877
+        },
+        {
+            "mode": "hotwords_only",
+            "text": "I want to check my outstanding",
+            "language": "en",
+            "accepted": true,
+            "reason": "enhanced_transcription_safety_passed",
+            "safety": {
+                "safety_version": "1.3",
+                "passed": true,
+                "reason": "enhanced_transcription_safety_passed",
+                "issues": [],
+                "warnings": [],
+                "next_action": "classify_intent",
+                "baseline_safety": {
+                    "passed": true,
+                    "reason": "transcription_safety_passed",
+                    "script_distribution": {
+                        "en": 1.0
+                    }
+                },
+                "prompt_analysis": {
+                    "word_count": 6,
+                    "vocabulary_overlap": 0.1667,
+                    "longest_matching_sequence": 1,
+                    "sequence_ratio": 0.1667,
+                    "prompt_copy_detected": false
+                },
+                "keyword_analysis": {
+                    "total_items": 1,
+                    "matched_items": [],
+                    "match_ratio": 0.0,
+                    "keyword_list_detected": false
+                },
+                "segment_analysis": {
+                    "passed": true,
+                    "issues": [],
+                    "warnings": [],
+                    "segment_count": 1,
+                    "average_logprob": -0.5497,
+                    "minimum_logprob": -0.5497385660807291,
+                    "maximum_no_speech_probability": 0.10581605136394501,
+                    "maximum_compression_ratio": 0.7894736842105263
+                },
+                "duration_after_vad": 2.256
+            },
+            "segments": [
+                {
+                    "start": 5.74,
+                    "end": 7.74,
+                    "text": "I want to check my outstanding",
+                    "avg_logprob": -0.5497385660807291,
+                    "no_speech_probability": 0.10581605136394501,
+                    "compression_ratio": 0.7894736842105263
+                }
+            ],
+            "segment_count": 1,
+            "duration_after_vad": 2.256,
+            "processing_time": 1.2116
+        }
+    ]
+}

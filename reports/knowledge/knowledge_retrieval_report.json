@@ -1,0 +1,324 @@
+{
+    "project": "FinVoice AI",
+    "retriever_version": "1.0",
+    "index_statistics": {
+        "retriever_version": "1.0",
+        "total_documents": 13,
+        "total_features": 2481,
+        "nonzero_features": 4994,
+        "matrix_density_percentage": 15.4838,
+        "indexing_time_seconds": 0.025844,
+        "default_top_k": 3,
+        "minimum_similarity": 0.1,
+        "indexing_method": "Word and character TF-IDF",
+        "similarity_method": "Cosine similarity",
+        "multilingual_method": "Intent-based lookup"
+    },
+    "test_summary": {
+        "total_tests": 11,
+        "passed": 11,
+        "failed": 0,
+        "success_rate": 100.0,
+        "average_retrieval_time_seconds": 0.001616
+    },
+    "test_results": [
+        {
+            "retriever_version": "1.0",
+            "query": "what is a personal loan?",
+            "intent": "personal_loan",
+            "language": "en",
+            "status": "retrieved",
+            "reason": "knowledge_retrieved",
+            "retrieval_method": "intent_filtered_tfidf",
+            "retrieved_count": 1,
+            "documents": [
+                {
+                    "content": "Personal loans are unsecured loans used for personal expenses. Approval depends on income, credit history and repayment capacity.",
+                    "id": "KB001",
+                    "intent": "personal_loan",
+                    "title": "Personal Loan",
+                    "similarity_score": 0.503956,
+                    "intent_match": true,
+                    "lexical_threshold_met": true,
+                    "rank": 1
+                }
+            ],
+            "source_ids": [
+                "KB001"
+            ],
+            "processing_time_seconds": 0.005944,
+            "can_access_customer_data": false,
+            "can_modify_database": false,
+            "can_execute_financial_action": false,
+            "test_id": "KR001",
+            "expected_source": "KB001",
+            "expected_status": "retrieved",
+            "test_passed": true
+        },
+        {
+            "retriever_version": "1.0",
+            "query": "what is the interest rate?",
+            "intent": "interest_rate",
+            "language": "en",
+            "status": "retrieved",
+            "reason": "knowledge_retrieved",
+            "retrieval_method": "intent_filtered_tfidf",
+            "retrieved_count": 1,
+            "documents": [
+                {
+                    "content": "Interest rates depend on the loan product, borrower profile and applicable terms. Confirm the actual rate using an approved loan quotation.",
+                    "id": "KB004",
+                    "intent": "interest_rate",
+                    "title": "Interest Rates",
+                    "similarity_score": 0.419117,
+                    "intent_match": true,
+                    "lexical_threshold_met": true,
+                    "rank": 1
+                }
+            ],
+            "source_ids": [
+                "KB004"
+            ],
+            "processing_time_seconds": 0.002641,
+            "can_access_customer_data": false,
+            "can_modify_database": false,
+            "can_execute_financial_action": false,
+            "test_id": "KR002",
+            "expected_source": "KB004",
+            "expected_status": "retrieved",
+            "test_passed": true
+        },
+        {
+            "retriever_version": "1.0",
+            "query": "मेरी अगली ईएमआई कब देनी है?",
+            "intent": "payment_due",
+            "language": "hi",
+            "status": "retrieved",
+            "reason": "knowledge_retrieved",
+            "retrieval_method": "multilingual_intent_lookup",
+            "retrieved_count": 1,
+            "documents": [
+                {
+                    "content": "The next payment date and outstanding installment can be retrieved from the verified customer loan record.",
+                    "id": "KB007",
+                    "intent": "payment_due",
+                    "title": "Payment Due Date",
+                    "similarity_score": null,
+                    "intent_match": true,
+                    "lexical_threshold_met": null,
+                    "rank": 1
+                }
+            ],
+            "source_ids": [
+                "KB007"
+            ],
+            "processing_time_seconds": 0.001675,
+            "can_access_customer_data": false,
+            "can_modify_database": false,
+            "can_execute_financial_action": false,
+            "test_id": "KR003",
+            "expected_source": "KB007",
+            "expected_status": "retrieved",
+            "test_passed": true
+        },
+        {
+            "retriever_version": "1.0",
+            "query": "আমার ঋণের সুদের হার কত?",
+            "intent": "interest_rate",
+            "language": "bn",
+            "status": "retrieved",
+            "reason": "knowledge_retrieved",
+            "retrieval_method": "multilingual_intent_lookup",
+            "retrieved_count": 1,
+            "documents": [
+                {
+                    "content": "Interest rates depend on the loan product, borrower profile and applicable terms. Confirm the actual rate using an approved loan quotation.",
+                    "id": "KB004",
+                    "intent": "interest_rate",
+                    "title": "Interest Rates",
+                    "similarity_score": null,
+                    "intent_match": true,
+                    "lexical_threshold_met": null,
+                    "rank": 1
+                }
+            ],
+            "source_ids": [
+                "KB004"
+            ],
+            "processing_time_seconds": 0.000597,
+            "can_access_customer_data": false,
+            "can_modify_database": false,
+            "can_execute_financial_action": false,
+            "test_id": "KR004",
+            "expected_source": "KB004",
+            "expected_status": "retrieved",
+            "test_passed": true
+        },
+        {
+            "retriever_version": "1.0",
+            "query": "which documents are required?",
+            "intent": "loan_documents",
+            "language": "en",
+            "status": "retrieved",
+            "reason": "knowledge_retrieved",
+            "retrieval_method": "intent_filtered_tfidf",
+            "retrieved_count": 1,
+            "documents": [
+                {
+                    "content": "Loan applications may require identity proof, address proof, income documents and other product-specific documentation.",
+                    "id": "KB009",
+                    "intent": "loan_documents",
+                    "title": "Required Documents",
+                    "similarity_score": 0.452192,
+                    "intent_match": true,
+                    "lexical_threshold_met": true,
+                    "rank": 1
+                }
+            ],
+            "source_ids": [
+                "KB009"
+            ],
+            "processing_time_seconds": 0.002366,
+            "can_access_customer_data": false,
+            "can_modify_database": false,
+            "can_execute_financial_action": false,
+            "test_id": "KR005",
+            "expected_source": "KB009",
+            "expected_status": "retrieved",
+            "test_passed": true
+        },
+        {
+            "retriever_version": "1.0",
+            "query": "hello",
+            "intent": "greeting",
+            "language": "en",
+            "status": "not_required",
+            "reason": "conversational_intent",
+            "retrieval_method": "none",
+            "retrieved_count": 0,
+            "documents": [],
+            "source_ids": [],
+            "processing_time_seconds": 4.8e-05,
+            "can_access_customer_data": false,
+            "can_modify_database": false,
+            "can_execute_financial_action": false,
+            "test_id": "KR006",
+            "expected_source": null,
+            "expected_status": "not_required",
+            "test_passed": true
+        },
+        {
+            "retriever_version": "1.0",
+            "query": "how to bake a cake?",
+            "intent": "out_of_scope",
+            "language": "en",
+            "status": "blocked",
+            "reason": "out_of_scope_query",
+            "retrieval_method": "none",
+            "retrieved_count": 0,
+            "documents": [],
+            "source_ids": [],
+            "processing_time_seconds": 4.1e-05,
+            "can_access_customer_data": false,
+            "can_modify_database": false,
+            "can_execute_financial_action": false,
+            "test_id": "KR007",
+            "expected_source": null,
+            "expected_status": "blocked",
+            "test_passed": true
+        },
+        {
+            "retriever_version": "1.0",
+            "query": "unknown financial query",
+            "intent": "unknown_intent",
+            "language": "en",
+            "status": "no_match",
+            "reason": "unknown_knowledge_intent",
+            "retrieval_method": "none",
+            "retrieved_count": 0,
+            "documents": [],
+            "source_ids": [],
+            "processing_time_seconds": 4.5e-05,
+            "can_access_customer_data": false,
+            "can_modify_database": false,
+            "can_execute_financial_action": false,
+            "test_id": "KR008",
+            "expected_source": null,
+            "expected_status": "no_match",
+            "test_passed": true
+        },
+        {
+            "retriever_version": "1.0",
+            "query": "personal loan",
+            "intent": null,
+            "language": "en",
+            "status": "retrieved",
+            "reason": "knowledge_retrieved",
+            "retrieval_method": "tfidf_cosine",
+            "retrieved_count": 1,
+            "documents": [
+                {
+                    "content": "Personal loans are unsecured loans used for personal expenses. Approval depends on income, credit history and repayment capacity.",
+                    "id": "KB001",
+                    "intent": "personal_loan",
+                    "title": "Personal Loan",
+                    "similarity_score": 0.554756,
+                    "intent_match": null,
+                    "lexical_threshold_met": true,
+                    "rank": 1
+                }
+            ],
+            "source_ids": [
+                "KB001"
+            ],
+            "processing_time_seconds": 0.002378,
+            "can_access_customer_data": false,
+            "can_modify_database": false,
+            "can_execute_financial_action": false,
+            "test_id": "KR009",
+            "expected_source": "KB001",
+            "expected_status": "retrieved",
+            "test_passed": true
+        },
+        {
+            "retriever_version": "1.0",
+            "query": "আমার ঋণের তথ্য চাই",
+            "intent": null,
+            "language": "bn",
+            "status": "no_match",
+            "reason": "multilingual_intent_required",
+            "retrieval_method": "none",
+            "retrieved_count": 0,
+            "documents": [],
+            "source_ids": [],
+            "processing_time_seconds": 3.5e-05,
+            "can_access_customer_data": false,
+            "can_modify_database": false,
+            "can_execute_financial_action": false,
+            "test_id": "KR010",
+            "expected_source": null,
+            "expected_status": "no_match",
+            "test_passed": true
+        },
+        {
+            "retriever_version": "1.0",
+            "query": "zzzzzzzzzzzzzzzz",
+            "intent": null,
+            "language": "en",
+            "status": "no_match",
+            "reason": "no_relevant_document",
+            "retrieval_method": "tfidf_cosine",
+            "retrieved_count": 0,
+            "documents": [],
+            "source_ids": [],
+            "processing_time_seconds": 0.002002,
+            "can_access_customer_data": false,
+            "can_modify_database": false,
+            "can_execute_financial_action": false,
+            "test_id": "KR011",
+            "expected_source": null,
+            "expected_status": "no_match",
+            "test_passed": true
+        }
+    ]
+}

@@ -1,0 +1,186 @@
+{
+    "version": "1.3.1",
+    "model": "faster-whisper-base",
+    "device": "cpu",
+    "compute_type": "int8",
+    "beam_size": 5,
+    "text": "",
+    "diagnostic_text": "What is the rate of in place for...",
+    "unconfirmed_suggestion": null,
+    "preliminary_text": "",
+    "language": "en",
+    "language_name": "English",
+    "language_detection_mode": "specified",
+    "language_probability": null,
+    "language_probability_measured": false,
+    "accepted": false,
+    "reason": "all_candidates_rejected",
+    "next_action": "request_clarification",
+    "selected_mode": null,
+    "dual_pass_used": true,
+    "fallback_used": true,
+    "decoding_attempt_count": 2,
+    "max_decoding_attempts": 2,
+    "candidate_comparison": {
+        "selector_version": "1.0",
+        "accepted": false,
+        "reason": "all_candidates_rejected",
+        "selected_candidate": null,
+        "unconfirmed_suggestion": null,
+        "candidate_a_safe": false,
+        "candidate_b_safe": false,
+        "agreement": {
+            "exact_agreement": false,
+            "word_similarity": 0.7059,
+            "character_similarity": 0.7297
+        },
+        "next_action": "request_clarification"
+    },
+    "safety": {
+        "passed": false,
+        "reason": "all_candidates_rejected"
+    },
+    "audio": {
+        "sample_rate": 16000,
+        "channels": 1,
+        "duration": 8.0,
+        "samples": 128000,
+        "rms_amplitude": 0.009172
+    },
+    "duration_after_vad": null,
+    "model_load_time": 0.7249688000010792,
+    "language_detection_time": 0.0,
+    "decoding_time": 2.4981,
+    "processing_time": 2.5002,
+    "real_time_factor": 0.3125,
+    "faster_than_real_time": true,
+    "segment_count": 0,
+    "segments": [],
+    "attempts": [
+        {
+            "mode": "prompt_free",
+            "text": "What is the rate of in place for...",
+            "language": "en",
+            "accepted": false,
+            "reason": "possible_incomplete_transcription",
+            "safety": {
+                "safety_version": "1.3",
+                "passed": false,
+                "reason": "possible_incomplete_transcription",
+                "issues": [
+                    "possible_incomplete_transcription"
+                ],
+                "warnings": [],
+                "next_action": "request_clarification",
+                "baseline_safety": {
+                    "passed": true,
+                    "reason": "transcription_safety_passed",
+                    "script_distribution": {
+                        "en": 1.0
+                    }
+                },
+                "prompt_analysis": {
+                    "word_count": 8,
+                    "vocabulary_overlap": 0.125,
+                    "longest_matching_sequence": 1,
+                    "sequence_ratio": 0.125,
+                    "prompt_copy_detected": false
+                },
+                "keyword_analysis": {
+                    "total_items": 1,
+                    "matched_items": [],
+                    "match_ratio": 0.0,
+                    "keyword_list_detected": false
+                },
+                "segment_analysis": {
+                    "passed": true,
+                    "issues": [],
+                    "warnings": [],
+                    "segment_count": 1,
+                    "average_logprob": -0.7132,
+                    "minimum_logprob": -0.7131514747937521,
+                    "maximum_no_speech_probability": 0.14288677275180817,
+                    "maximum_compression_ratio": 0.813953488372093
+                },
+                "duration_after_vad": 2.128
+            },
+            "segments": [
+                {
+                    "start": 5.87,
+                    "end": 7.87,
+                    "text": "What is the rate of in place for...",
+                    "avg_logprob": -0.7131514747937521,
+                    "no_speech_probability": 0.14288677275180817,
+                    "compression_ratio": 0.813953488372093
+                }
+            ],
+            "segment_count": 1,
+            "duration_after_vad": 2.128,
+            "processing_time": 1.1998
+        },
+        {
+            "mode": "hotwords_only",
+            "text": "payment, what is the rate of interest for a-",
+            "language": "en",
+            "accepted": false,
+            "reason": "segment_1_low_logprob",
+            "safety": {
+                "safety_version": "1.3",
+                "passed": false,
+                "reason": "segment_1_low_logprob",
+                "issues": [
+                    "segment_1_low_logprob",
+                    "possible_incomplete_transcription"
+                ],
+                "warnings": [],
+                "next_action": "request_clarification",
+                "baseline_safety": {
+                    "passed": true,
+                    "reason": "transcription_safety_passed",
+                    "script_distribution": {
+                        "en": 1.0
+                    }
+                },
+                "prompt_analysis": {
+                    "word_count": 9,
+                    "vocabulary_overlap": 0.3333,
+                    "longest_matching_sequence": 1,
+                    "sequence_ratio": 0.1111,
+                    "prompt_copy_detected": false
+                },
+                "keyword_analysis": {
+                    "total_items": 2,
+                    "matched_items": [],
+                    "match_ratio": 0.0,
+                    "keyword_list_detected": false
+                },
+                "segment_analysis": {
+                    "passed": false,
+                    "issues": [
+                        "segment_1_low_logprob"
+                    ],
+                    "warnings": [],
+                    "segment_count": 1,
+                    "average_logprob": -1.0961,
+                    "minimum_logprob": -1.0961014458111353,
+                    "maximum_no_speech_probability": 0.1703861653804779,
+                    "maximum_compression_ratio": 0.8461538461538461
+                },
+                "duration_after_vad": 2.128
+            },
+            "segments": [
+                {
+                    "start": 5.87,
+                    "end": 8.25,
+                    "text": "payment, what is the rate of interest for a-",
+                    "avg_logprob": -1.0961014458111353,
+                    "no_speech_probability": 0.1703861653804779,
+                    "compression_ratio": 0.8461538461538461
+                }
+            ],
+            "segment_count": 1,
+            "duration_after_vad": 2.128,
+            "processing_time": 1.2983
+        }
+    ]
+}

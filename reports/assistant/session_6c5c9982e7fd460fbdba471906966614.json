@@ -1,0 +1,112 @@
+{
+    "project": "FinVoice AI",
+    "assistant_version": "1.0",
+    "session_id": "6c5c9982e7fd460fbdba471906966614",
+    "session_started_at": "2026-12-07T17:35:55.882731+00:00",
+    "session_active": false,
+    "total_turns": 5,
+    "error_free_turns": 5,
+    "runtime_errors": 0,
+    "grounded_responses": 1,
+    "fallback_turns": 3,
+    "language_distribution": {
+        "en": 3,
+        "hi": 1,
+        "bn": 1
+    },
+    "initialization_time_seconds": 0.020667,
+    "average_turn_seconds": 73.515315,
+    "session_duration_seconds": 449.284157,
+    "history": [
+        {
+            "turn_id": 1,
+            "language": "en",
+            "intent": "greeting",
+            "input_mode": "voice",
+            "response_status": "completed",
+            "grounded": false,
+            "source_ids": [],
+            "next_action": "continue_session",
+            "fallback_used": false,
+            "error": null,
+            "performance": {
+                "input_pipeline_seconds": 99.769463,
+                "response_generation_seconds": 2e-05,
+                "total_turn_seconds": 99.769527
+            }
+        },
+        {
+            "turn_id": 2,
+            "language": "en",
+            "intent": "interest_rate",
+            "input_mode": "voice",
+            "response_status": "generated",
+            "grounded": true,
+            "source_ids": [
+                "KB004"
+            ],
+            "next_action": "continue_session",
+            "fallback_used": false,
+            "error": null,
+            "performance": {
+                "input_pipeline_seconds": 16.678066,
+                "response_generation_seconds": 0.002014,
+                "total_turn_seconds": 16.680119
+            }
+        },
+        {
+            "turn_id": 3,
+            "language": "hi",
+            "intent": null,
+            "input_mode": "voice",
+            "response_status": "controlled",
+            "grounded": false,
+            "source_ids": [],
+            "next_action": "request_clarification",
+            "fallback_used": true,
+            "error": null,
+            "performance": {
+                "input_pipeline_seconds": 97.634722,
+                "response_generation_seconds": 3e-05,
+                "total_turn_seconds": 97.634786
+            }
+        },
+        {
+            "turn_id": 4,
+            "language": "bn",
+            "intent": null,
+            "input_mode": "voice",
+            "response_status": "controlled",
+            "grounded": false,
+            "source_ids": [],
+            "next_action": "request_clarification",
+            "fallback_used": true,
+            "error": null,
+            "performance": {
+                "input_pipeline_seconds": 94.84737,
+                "response_generation_seconds": 1.3e-05,
+                "total_turn_seconds": 94.847418
+            }
+        },
+        {
+            "turn_id": 5,
+            "language": "en",
+            "intent": "payment_due",
+            "input_mode": "voice",
+            "response_status": "controlled",
+            "grounded": false,
+            "source_ids": [],
+            "next_action": "request_verification",
+            "fallback_used": true,
+            "error": null,
+            "performance": {
+                "input_pipeline_seconds": 58.644666,
+                "response_generation_seconds": 1.8e-05,
+                "total_turn_seconds": 58.644725
+            }
+        }
+    ],
+    "can_access_customer_data": false,
+    "can_modify_database": false,
+    "can_execute_financial_action": false
+}

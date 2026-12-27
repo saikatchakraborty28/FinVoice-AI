@@ -1,0 +1,396 @@
+{
+    "project": "FinVoice AI",
+    "task": "06.9.3",
+    "component": "Financial Conversational Workflows",
+    "version": "1.0",
+    "configuration": {
+        "languages": [
+            "en",
+            "hi",
+            "bn"
+        ],
+        "database": "temporary_synthetic_copy",
+        "confirmation_required": true,
+        "financial_transactions_enabled": false
+    },
+    "summary": {
+        "total_tests": 61,
+        "passed": 61,
+        "failed": 0,
+        "success_rate": 100.0,
+        "execution_time_seconds": 3.554952,
+        "approved": true
+    },
+    "database_validation": {
+        "initial_test_complaints": 0,
+        "final_test_complaints": 1,
+        "original_database_unchanged": true
+    },
+    "examples": {
+        "english_emi": {
+            "workflow_version": "1.0",
+            "status": "success",
+            "reason": "emi_calculated",
+            "next_action": "continue_session",
+            "data": {
+                "calculator_version": "1.0",
+                "currency": "INR",
+                "calculation_type": "reducing_balance",
+                "principal": 100000.0,
+                "annual_interest_rate": 12.0,
+                "tenure_months": 24,
+                "monthly_emi": 4707.35,
+                "final_installment": 4707.29,
+                "total_interest": 12976.34,
+                "total_repayment": 112976.34,
+                "remaining_balance": 0.0,
+                "amortization_schedule": [],
+                "processing_time_seconds": 0.000156,
+                "estimated_payment": true,
+                "can_access_customer_data": false,
+                "can_modify_database": false,
+                "can_execute_financial_action": false
+            },
+            "authorized": false,
+            "can_access_customer_data": false,
+            "can_modify_database": false,
+            "database_modified": false,
+            "can_execute_financial_action": false
+        },
+        "hindi_emi": {
+            "workflow_version": "1.0",
+            "status": "success",
+            "reason": "emi_calculated",
+            "next_action": "continue_session",
+            "data": {
+                "calculator_version": "1.0",
+                "currency": "INR",
+                "calculation_type": "reducing_balance",
+                "principal": 100000.0,
+                "annual_interest_rate": 12.0,
+                "tenure_months": 24,
+                "monthly_emi": 4707.35,
+                "final_installment": 4707.29,
+                "total_interest": 12976.34,
+                "total_repayment": 112976.34,
+                "remaining_balance": 0.0,
+                "amortization_schedule": [],
+                "processing_time_seconds": 0.0001,
+                "estimated_payment": true,
+                "can_access_customer_data": false,
+                "can_modify_database": false,
+                "can_execute_financial_action": false
+            },
+            "authorized": false,
+            "can_access_customer_data": false,
+            "can_modify_database": false,
+            "database_modified": false,
+            "can_execute_financial_action": false
+        },
+        "bengali_emi": {
+            "workflow_version": "1.0",
+            "status": "success",
+            "reason": "emi_calculated",
+            "next_action": "continue_session",
+            "data": {
+                "calculator_version": "1.0",
+                "currency": "INR",
+                "calculation_type": "reducing_balance",
+                "principal": 100000.0,
+                "annual_interest_rate": 12.0,
+                "tenure_months": 24,
+                "monthly_emi": 4707.35,
+                "final_installment": 4707.29,
+                "total_interest": 12976.34,
+                "total_repayment": 112976.34,
+                "remaining_balance": 0.0,
+                "amortization_schedule": [],
+                "processing_time_seconds": 8.9e-05,
+                "estimated_payment": true,
+                "can_access_customer_data": false,
+                "can_modify_database": false,
+                "can_execute_financial_action": false
+            },
+            "authorized": false,
+            "can_access_customer_data": false,
+            "can_modify_database": false,
+            "database_modified": false,
+            "can_execute_financial_action": false
+        },
+        "registered_complaint": {
+            "workflow_version": "1.0",
+            "status": "success",
+            "reason": "complaint_registered",
+            "next_action": "continue_session",
+            "data": {
+                "reference": "CMP-000001",
+                "status": "OPEN"
+            },
+            "authorized": true,
+            "can_access_customer_data": true,
+            "can_modify_database": false,
+            "database_modified": true,
+            "can_execute_financial_action": false
+        },
+        "duplicate_complaint": {
+            "workflow_version": "1.0",
+            "status": "duplicate",
+            "reason": "existing_open_complaint",
+            "next_action": "continue_session",
+            "data": {
+                "reference": "CMP-000001"
+            },
+            "authorized": true,
+            "can_access_customer_data": true,
+            "can_modify_database": false,
+            "database_modified": false,
+            "can_execute_financial_action": false
+        }
+    },
+    "results": [
+        {
+            "test": "Unrequested financial input rejected",
+            "passed": true
+        },
+        {
+            "test": "Unrequested confirmation rejected",
+            "passed": true
+        },
+        {
+            "test": "Unrequested complaint description rejected",
+            "passed": true
+        },
+        {
+            "test": "EMI workflow starts without authentication",
+            "passed": true
+        },
+        {
+            "test": "Principal requested first",
+            "passed": true
+        },
+        {
+            "test": "Invalid principal rejected",
+            "passed": true
+        },
+        {
+            "test": "Invalid principal does not advance workflow",
+            "passed": true
+        },
+        {
+            "test": "Indian amount accepted",
+            "passed": true
+        },
+        {
+            "test": "Invalid interest rejected",
+            "passed": true
+        },
+        {
+            "test": "Interest accepted and tenure requested",
+            "passed": true
+        },
+        {
+            "test": "Invalid tenure rejected",
+            "passed": true
+        },
+        {
+            "test": "EMI confirmation requested",
+            "passed": true
+        },
+        {
+            "test": "Correct EMI parameters prepared",
+            "passed": true
+        },
+        {
+            "test": "No EMI calculated before confirmation",
+            "passed": true
+        },
+        {
+            "test": "Confirmation token excluded from response",
+            "passed": true
+        },
+        {
+            "test": "Ambiguous confirmation rejected",
+            "passed": true
+        },
+        {
+            "test": "Confirmed EMI calculated",
+            "passed": true
+        },
+        {
+            "test": "Correct monthly EMI",
+            "passed": true
+        },
+        {
+            "test": "Correct total repayment",
+            "passed": true
+        },
+        {
+            "test": "EMI calculation does not require authentication",
+            "passed": true
+        },
+        {
+            "test": "EMI confirmation replay rejected",
+            "passed": true
+        },
+        {
+            "test": "EMI completion returns to IDLE",
+            "passed": true
+        },
+        {
+            "test": "EMI completion clears financial slots",
+            "passed": true
+        },
+        {
+            "test": "Hindi EMI workflow successful",
+            "passed": true
+        },
+        {
+            "test": "Hindi EMI matches English result",
+            "passed": true
+        },
+        {
+            "test": "Bengali EMI workflow successful",
+            "passed": true
+        },
+        {
+            "test": "Bengali EMI matches English result",
+            "passed": true
+        },
+        {
+            "test": "EMI cancellation accepted",
+            "passed": true
+        },
+        {
+            "test": "Cancelled EMI cannot execute",
+            "passed": true
+        },
+        {
+            "test": "Expired EMI confirmation rejected",
+            "passed": true
+        },
+        {
+            "test": "New workflow clears old EMI confirmation",
+            "passed": true
+        },
+        {
+            "test": "Complaint requires authentication",
+            "passed": true
+        },
+        {
+            "test": "Unauthenticated complaint input rejected",
+            "passed": true
+        },
+        {
+            "test": "Incorrect complaint PIN rejected",
+            "passed": true
+        },
+        {
+            "test": "Verified complaint resumes collection",
+            "passed": true
+        },
+        {
+            "test": "Short complaint description rejected",
+            "passed": true
+        },
+        {
+            "test": "Complaint confirmation requested",
+            "passed": true
+        },
+        {
+            "test": "Complaint not registered before confirmation",
+            "passed": true
+        },
+        {
+            "test": "Complaint token excluded from response",
+            "passed": true
+        },
+        {
+            "test": "Ambiguous complaint confirmation writes nothing",
+            "passed": true
+        },
+        {
+            "test": "Complaint successfully registered",
+            "passed": true
+        },
+        {
+            "test": "Complaint reference generated",
+            "passed": true
+        },
+        {
+            "test": "Complaint registered exactly once",
+            "passed": true
+        },
+        {
+            "test": "Database modification reported accurately",
+            "passed": true
+        },
+        {
+            "test": "Complaint replay rejected",
+            "passed": true
+        },
+        {
+            "test": "Complaint reuses authenticated session",
+            "passed": true
+        },
+        {
+            "test": "Duplicate complaint detected",
+            "passed": true
+        },
+        {
+            "test": "Duplicate returns original reference",
+            "passed": true
+        },
+        {
+            "test": "Duplicate complaint creates no new row",
+            "passed": true
+        },
+        {
+            "test": "Complaint cancellation accepted",
+            "passed": true
+        },
+        {
+            "test": "Cancelled complaint creates no row",
+            "passed": true
+        },
+        {
+            "test": "Logout clears pending complaint",
+            "passed": true
+        },
+        {
+            "test": "Logged-out complaint cannot execute",
+            "passed": true
+        },
+        {
+            "test": "Expired authentication blocks complaint",
+            "passed": true
+        },
+        {
+            "test": "Expired authentication creates no complaint",
+            "passed": true
+        },
+        {
+            "test": "Existing account routing remains functional",
+            "passed": true
+        },
+        {
+            "test": "Account routing clears complaint workflow",
+            "passed": true
+        },
+        {
+            "test": "Session termination clears confirmation",
+            "passed": true
+        },
+        {
+            "test": "Ended session cannot calculate EMI",
+            "passed": true
+        },
+        {
+            "test": "Financial transactions remain disabled",
+            "passed": true
+        },
+        {
+            "test": "Original database unchanged",
+            "passed": true
+        }
+    ]
+}

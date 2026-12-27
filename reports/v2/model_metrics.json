@@ -1,0 +1,29 @@
+{
+    "version": "2.0",
+    "best_model": "Linear SVM",
+    "total_samples": 2250,
+    "base_samples": 360,
+    "training_samples": 1686,
+    "test_samples": 90,
+    "best_cv_f1": 0.5991380950204479,
+    "metrics": {
+        "accuracy": 0.5333333333333333,
+        "precision_macro": 0.5732611832611832,
+        "recall_macro": 0.5333333333333333,
+        "f1_macro": 0.5274998857351798,
+        "raw_model_accuracy": 0.7,
+        "raw_model_f1_macro": 0.6806438006438006,
+        "coverage": 0.5777777777777777,
+        "accepted_accuracy": 0.6730769230769231,
+        "correct_and_accepted_rate": 0.3888888888888889,
+        "fallback_count": 38
+    },
+    "language_accuracy": {
+        "bn": 0.6666666666666666,
+        "en": 0.5666666666666667,
+        "hi": 0.36666666666666664
+    },
+    "confidence_threshold": 0.4,
+    "threshold_status": "target_not_met",
+    "execution_seconds": 25.615
+}

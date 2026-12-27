@@ -1,0 +1,46 @@
+﻿text,intent,language,predicted_intent,correct
+পুরো ঋণ পরিশোধ করতে চাই,loan_foreclosure,bn,loan_foreclosure,True
+calculate emi for one lakh rupees,emi_calculation,en,emi_calculation,True
+আমার ঋণের স্ট্যাটাস দেখুন,loan_status,bn,emi_status,False
+नमस्कार,greeting,hi,greeting,True
+लोन के लिए कौन से दस्तावेज चाहिए,loan_documents,hi,loan_documents,True
+কত শতাংশ সুদ লাগবে,interest_rate,bn,interest_rate,True
+i want to repay the full loan,loan_foreclosure,en,emi_calculation,False
+book a movie ticket,out_of_scope,en,out_of_scope,True
+can i pledge my jewellery,gold_loan,en,loan_foreclosure,False
+कस्टमर केयर से जोड़िए,human_agent,hi,human_agent,True
+আমার গোল্ড লোন দরকার,gold_loan,bn,gold_loan,True
+मेरी बकाया किस्त कितनी है,payment_due,hi,emi_calculation,False
+मुझसे गलत शुल्क लिया गया,complaint,hi,loan_foreclosure,False
+ईएमआई कैलकुलेटर दिखाइए,emi_calculation,hi,emi_status,False
+लोन के लिए कितनी आय चाहिए,loan_eligibility,hi,loan_eligibility,True
+ব্যক্তিগত খরচের জন্য ঋণ চাই,personal_loan,bn,personal_loan,True
+पर्सनल लोन कैसे मिलेगा,personal_loan,hi,personal_loan,True
+धन्यवाद,goodbye,hi,loan_eligibility,False
+একজন মানুষের সঙ্গে কথা বলতে চাই,human_agent,bn,human_agent,True
+गोल्ड लोन के बारे में बताइए,gold_loan,hi,gold_loan,True
+what percentage of interest applies,interest_rate,en,interest_rate,True
+আপনি কেমন আছেন,greeting,bn,out_of_scope,False
+thank you,goodbye,en,greeting,False
+check my installment payment status,emi_status,en,payment_due,False
+আমার পেমেন্ট ভুলভাবে নথিভুক্ত হয়েছে,complaint,bn,emi_status,False
+transfer me to a representative,human_agent,en,human_agent,True
+tell me my emi due date,payment_due,en,emi_status,False
+এক লক্ষ টাকার ইএমআই কত,emi_calculation,bn,emi_calculation,True
+क्या मेरा लोन मंजूर हुआ,loan_status,hi,loan_status,True
+কিস্তির পেমেন্ট ইতিহাস দেখান,emi_status,bn,emi_status,True
+সিনেমার টিকিট বুক করুন,out_of_scope,bn,human_agent,False
+আমি কি ঋণের জন্য যোগ্য,loan_eligibility,bn,loan_eligibility,True
+ধন্যবাদ,goodbye,bn,greeting,False
+ब्याज दर कितनी है,interest_rate,hi,interest_rate,True
+ঋণের নথির তালিকা দিন,loan_documents,bn,loan_eligibility,False
+track my loan application,loan_status,en,loan_status,True
+tell me about unsecured loans,personal_loan,en,gold_loan,False
+am i eligible for a loan,loan_eligibility,en,loan_eligibility,True
+गाना चलाओ,out_of_scope,hi,out_of_scope,True
+क्या मेरी ईएमआई जमा हो गई,emi_status,hi,emi_calculation,False
+क्या लोन जल्दी बंद कर सकता हूं,loan_foreclosure,hi,loan_eligibility,False
+পরবর্তী পেমেন্ট কবে করতে হবে,payment_due,bn,payment_due,True
+good evening,greeting,en,greeting,True
+do i need identity proof,loan_documents,en,loan_documents,True
+i am unhappy with the service,complaint,en,complaint,True

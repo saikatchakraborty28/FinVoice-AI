@@ -1,0 +1,34 @@
+{
+    "model": "faster-whisper-base",
+    "device": "cpu",
+    "compute_type": "int8",
+    "text": "When is my next EMI command you?",
+    "language": "en",
+    "language_name": "English",
+    "language_detection_mode": "automatic",
+    "language_probability": 0.6155,
+    "accepted": true,
+    "reason": "transcription_completed",
+    "audio": {
+        "sample_rate": 16000,
+        "channels": 1,
+        "duration": 5.0,
+        "samples": 80000,
+        "rms_amplitude": 0.022542
+    },
+    "duration_after_vad": 3.512,
+    "model_load_time": 0.5937,
+    "processing_time": 2.18,
+    "real_time_factor": 0.436,
+    "faster_than_real_time": true,
+    "segment_count": 1,
+    "segments": [
+        {
+            "start": 1.49,
+            "end": 4.49,
+            "text": "When is my next EMI command you?",
+            "avg_logprob": -0.4829,
+            "no_speech_probability": 0.0369
+        }
+    ]
+}

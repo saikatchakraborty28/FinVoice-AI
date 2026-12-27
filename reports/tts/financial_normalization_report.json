@@ -1,0 +1,16 @@
+﻿{
+    "summary":  {
+                    "errors":  0,
+                    "passed":  68,
+                    "approved":  true,
+                    "skipped":  0,
+                    "execution_time_seconds":  0.53,
+                    "success_rate":  100,
+                    "total_tests":  68,
+                    "failed":  0
+                },
+    "component":  "Financial Text Normalization",
+    "task":  "07.5",
+    "project":  "FinVoice AI",
+    "version":  "1.0"
+}

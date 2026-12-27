@@ -1,0 +1,179 @@
+{
+    "version": "1.3.1",
+    "model": "faster-whisper-base",
+    "device": "cpu",
+    "compute_type": "int8",
+    "beam_size": 5,
+    "text": "",
+    "diagnostic_text": "When is my next EMI command you?",
+    "unconfirmed_suggestion": null,
+    "preliminary_text": "",
+    "language": "en",
+    "language_name": "English",
+    "language_detection_mode": "specified",
+    "language_probability": null,
+    "language_probability_measured": false,
+    "accepted": false,
+    "reason": "transcription_disagreement",
+    "next_action": "request_clarification",
+    "selected_mode": null,
+    "dual_pass_used": true,
+    "fallback_used": false,
+    "decoding_attempt_count": 2,
+    "max_decoding_attempts": 2,
+    "candidate_comparison": {
+        "selector_version": "1.0",
+        "accepted": false,
+        "reason": "transcription_disagreement",
+        "selected_candidate": null,
+        "unconfirmed_suggestion": null,
+        "candidate_a_safe": true,
+        "candidate_b_safe": true,
+        "agreement": {
+            "exact_agreement": false,
+            "word_similarity": 0.7143,
+            "character_similarity": 0.7742
+        },
+        "next_action": "request_clarification"
+    },
+    "safety": {
+        "passed": false,
+        "reason": "transcription_disagreement"
+    },
+    "audio": {
+        "sample_rate": 16000,
+        "channels": 1,
+        "duration": 5.0,
+        "samples": 80000,
+        "rms_amplitude": 0.022542
+    },
+    "duration_after_vad": null,
+    "model_load_time": 0.7249688000010792,
+    "language_detection_time": 0.0,
+    "decoding_time": 2.2203,
+    "processing_time": 2.2223,
+    "real_time_factor": 0.4445,
+    "faster_than_real_time": true,
+    "segment_count": 0,
+    "segments": [],
+    "attempts": [
+        {
+            "mode": "prompt_free",
+            "text": "When is my next EMI command you?",
+            "language": "en",
+            "accepted": true,
+            "reason": "enhanced_transcription_safety_passed",
+            "safety": {
+                "safety_version": "1.3",
+                "passed": true,
+                "reason": "enhanced_transcription_safety_passed",
+                "issues": [],
+                "warnings": [],
+                "next_action": "classify_intent",
+                "baseline_safety": {
+                    "passed": true,
+                    "reason": "transcription_safety_passed",
+                    "script_distribution": {
+                        "en": 1.0
+                    }
+                },
+                "prompt_analysis": {
+                    "word_count": 7,
+                    "vocabulary_overlap": 0.1429,
+                    "longest_matching_sequence": 1,
+                    "sequence_ratio": 0.1429,
+                    "prompt_copy_detected": false
+                },
+                "keyword_analysis": {
+                    "total_items": 1,
+                    "matched_items": [],
+                    "match_ratio": 0.0,
+                    "keyword_list_detected": false
+                },
+                "segment_analysis": {
+                    "passed": true,
+                    "issues": [],
+                    "warnings": [],
+                    "segment_count": 1,
+                    "average_logprob": -0.5179,
+                    "minimum_logprob": -0.5178774346907934,
+                    "maximum_no_speech_probability": 0.02323680743575096,
+                    "maximum_compression_ratio": 0.8
+                },
+                "duration_after_vad": 3.512
+            },
+            "segments": [
+                {
+                    "start": 1.49,
+                    "end": 4.69,
+                    "text": "When is my next EMI command you?",
+                    "avg_logprob": -0.5178774346907934,
+                    "no_speech_probability": 0.02323680743575096,
+                    "compression_ratio": 0.8
+                }
+            ],
+            "segment_count": 1,
+            "duration_after_vad": 3.512,
+            "processing_time": 0.9714
+        },
+        {
+            "mode": "hotwords_only",
+            "text": "when is my next EMI payment due?",
+            "language": "en",
+            "accepted": true,
+            "reason": "enhanced_transcription_safety_passed",
+            "safety": {
+                "safety_version": "1.3",
+                "passed": true,
+                "reason": "enhanced_transcription_safety_passed",
+                "issues": [],
+                "warnings": [],
+                "next_action": "classify_intent",
+                "baseline_safety": {
+                    "passed": true,
+                    "reason": "transcription_safety_passed",
+                    "script_distribution": {
+                        "en": 1.0
+                    }
+                },
+                "prompt_analysis": {
+                    "word_count": 7,
+                    "vocabulary_overlap": 0.4286,
+                    "longest_matching_sequence": 3,
+                    "sequence_ratio": 0.4286,
+                    "prompt_copy_detected": false
+                },
+                "keyword_analysis": {
+                    "total_items": 1,
+                    "matched_items": [],
+                    "match_ratio": 0.0,
+                    "keyword_list_detected": false
+                },
+                "segment_analysis": {
+                    "passed": true,
+                    "issues": [],
+                    "warnings": [],
+                    "segment_count": 1,
+                    "average_logprob": -0.5899,
+                    "minimum_logprob": -0.5898541559775671,
+                    "maximum_no_speech_probability": 0.032543301582336426,
+                    "maximum_compression_ratio": 0.8
+                },
+                "duration_after_vad": 3.512
+            },
+            "segments": [
+                {
+                    "start": 1.49,
+                    "end": 4.53,
+                    "text": "when is my next EMI payment due?",
+                    "avg_logprob": -0.5898541559775671,
+                    "no_speech_probability": 0.032543301582336426,
+                    "compression_ratio": 0.8
+                }
+            ],
+            "segment_count": 1,
+            "duration_after_vad": 3.512,
+            "processing_time": 1.2489
+        }
+    ]
+}

@@ -1,0 +1,173 @@
+{
+    "project": "FinVoice AI",
+    "task": "07.7",
+    "component": "Final Integrated TTS",
+    "version": "1.2",
+    "configuration": {
+        "languages": [
+            "en",
+            "hi",
+            "bn"
+        ],
+        "primary_engine": "edge-neural",
+        "offline_engine": null,
+        "fallback_mode": "text_only",
+        "private_text_only": true,
+        "financial_normalization": true,
+        "original_text_allowlist": true,
+        "synthetic_data_only": true,
+        "model_retraining": false
+    },
+    "automated_regression": {
+        "total": 82,
+        "passed": 82,
+        "failed": 0,
+        "errors": 0,
+        "skipped": 0,
+        "approved": true
+    },
+    "live_evaluation": {
+        "total_checks": 18,
+        "passed": 18,
+        "failed": 0
+    },
+    "summary": {
+        "total_tests": 100,
+        "passed": 100,
+        "failed": 0,
+        "skipped": 0,
+        "success_rate": 100.0,
+        "execution_time_seconds": 357.8914,
+        "approved": true
+    },
+    "live_samples": [
+        {
+            "language": "en",
+            "sample_type": "public",
+            "engine": "edge-neural",
+            "expected_engine": "edge-neural",
+            "status": "success",
+            "human_confirmed": true,
+            "execution_time_seconds": 163.446
+        },
+        {
+            "language": "hi",
+            "sample_type": "public",
+            "engine": "edge-neural",
+            "expected_engine": "edge-neural",
+            "status": "success",
+            "human_confirmed": true,
+            "execution_time_seconds": 102.9232
+        },
+        {
+            "language": "bn",
+            "sample_type": "public",
+            "engine": "edge-neural",
+            "expected_engine": "edge-neural",
+            "status": "success",
+            "human_confirmed": true,
+            "execution_time_seconds": 91.4821
+        },
+        {
+            "language": "en",
+            "sample_type": "private",
+            "engine": null,
+            "expected_engine": null,
+            "status": "text_fallback",
+            "human_confirmed": null,
+            "execution_time_seconds": 0.002
+        },
+        {
+            "language": "hi",
+            "sample_type": "private",
+            "engine": null,
+            "expected_engine": null,
+            "status": "text_fallback",
+            "human_confirmed": null,
+            "execution_time_seconds": 0.0019
+        },
+        {
+            "language": "bn",
+            "sample_type": "private",
+            "engine": null,
+            "expected_engine": null,
+            "status": "text_fallback",
+            "human_confirmed": null,
+            "execution_time_seconds": 0.0028
+        }
+    ],
+    "results": [
+        {
+            "test": "public - en: Audio generation and playback",
+            "passed": true
+        },
+        {
+            "test": "public - en: Correct engine selection",
+            "passed": true
+        },
+        {
+            "test": "public - en: Human listening validation",
+            "passed": true
+        },
+        {
+            "test": "public - hi: Audio generation and playback",
+            "passed": true
+        },
+        {
+            "test": "public - hi: Correct engine selection",
+            "passed": true
+        },
+        {
+            "test": "public - hi: Human listening validation",
+            "passed": true
+        },
+        {
+            "test": "public - bn: Audio generation and playback",
+            "passed": true
+        },
+        {
+            "test": "public - bn: Correct engine selection",
+            "passed": true
+        },
+        {
+            "test": "public - bn: Human listening validation",
+            "passed": true
+        },
+        {
+            "test": "private - en: Text-only fallback",
+            "passed": true
+        },
+        {
+            "test": "private - en: No speech engine or playback",
+            "passed": true
+        },
+        {
+            "test": "private - en: Private text never sent to neural service",
+            "passed": true
+        },
+        {
+            "test": "private - hi: Text-only fallback",
+            "passed": true
+        },
+        {
+            "test": "private - hi: No speech engine or playback",
+            "passed": true
+        },
+        {
+            "test": "private - hi: Private text never sent to neural service",
+            "passed": true
+        },
+        {
+            "test": "private - bn: Text-only fallback",
+            "passed": true
+        },
+        {
+            "test": "private - bn: No speech engine or playback",
+            "passed": true
+        },
+        {
+            "test": "private - bn: Private text never sent to neural service",
+            "passed": true
+        }
+    ]
+}

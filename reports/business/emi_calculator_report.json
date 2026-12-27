@@ -1,0 +1,394 @@
+{
+    "project": "FinVoice AI",
+    "task": "06.3",
+    "component": "Financial EMI Calculation Engine",
+    "version": "1.0",
+    "configuration": {
+        "currency": "INR",
+        "precision": "Decimal",
+        "rounding": "ROUND_HALF_UP",
+        "minimum_principal": 1000.0,
+        "maximum_principal": 100000000.0,
+        "maximum_annual_interest": 60.0,
+        "minimum_tenure_months": 1,
+        "maximum_tenure_months": 360
+    },
+    "summary": {
+        "total_tests": 39,
+        "passed": 39,
+        "failed": 0,
+        "success_rate": 100.0,
+        "execution_time_seconds": 0.006349,
+        "approved": true
+    },
+    "example_calculation": {
+        "calculator_version": "1.0",
+        "currency": "INR",
+        "calculation_type": "reducing_balance",
+        "principal": 100000.0,
+        "annual_interest_rate": 12.0,
+        "tenure_months": 24,
+        "monthly_emi": 4707.35,
+        "final_installment": 4707.29,
+        "total_interest": 12976.34,
+        "total_repayment": 112976.34,
+        "remaining_balance": 0.0,
+        "amortization_schedule": [
+            {
+                "month": 1,
+                "opening_balance": 100000.0,
+                "payment": 4707.35,
+                "principal_component": 3707.35,
+                "interest_component": 1000.0,
+                "closing_balance": 96292.65
+            },
+            {
+                "month": 2,
+                "opening_balance": 96292.65,
+                "payment": 4707.35,
+                "principal_component": 3744.42,
+                "interest_component": 962.93,
+                "closing_balance": 92548.23
+            },
+            {
+                "month": 3,
+                "opening_balance": 92548.23,
+                "payment": 4707.35,
+                "principal_component": 3781.87,
+                "interest_component": 925.48,
+                "closing_balance": 88766.36
+            },
+            {
+                "month": 4,
+                "opening_balance": 88766.36,
+                "payment": 4707.35,
+                "principal_component": 3819.69,
+                "interest_component": 887.66,
+                "closing_balance": 84946.67
+            },
+            {
+                "month": 5,
+                "opening_balance": 84946.67,
+                "payment": 4707.35,
+                "principal_component": 3857.88,
+                "interest_component": 849.47,
+                "closing_balance": 81088.79
+            },
+            {
+                "month": 6,
+                "opening_balance": 81088.79,
+                "payment": 4707.35,
+                "principal_component": 3896.46,
+                "interest_component": 810.89,
+                "closing_balance": 77192.33
+            },
+            {
+                "month": 7,
+                "opening_balance": 77192.33,
+                "payment": 4707.35,
+                "principal_component": 3935.43,
+                "interest_component": 771.92,
+                "closing_balance": 73256.9
+            },
+            {
+                "month": 8,
+                "opening_balance": 73256.9,
+                "payment": 4707.35,
+                "principal_component": 3974.78,
+                "interest_component": 732.57,
+                "closing_balance": 69282.12
+            },
+            {
+                "month": 9,
+                "opening_balance": 69282.12,
+                "payment": 4707.35,
+                "principal_component": 4014.53,
+                "interest_component": 692.82,
+                "closing_balance": 65267.59
+            },
+            {
+                "month": 10,
+                "opening_balance": 65267.59,
+                "payment": 4707.35,
+                "principal_component": 4054.67,
+                "interest_component": 652.68,
+                "closing_balance": 61212.92
+            },
+            {
+                "month": 11,
+                "opening_balance": 61212.92,
+                "payment": 4707.35,
+                "principal_component": 4095.22,
+                "interest_component": 612.13,
+                "closing_balance": 57117.7
+            },
+            {
+                "month": 12,
+                "opening_balance": 57117.7,
+                "payment": 4707.35,
+                "principal_component": 4136.17,
+                "interest_component": 571.18,
+                "closing_balance": 52981.53
+            },
+            {
+                "month": 13,
+                "opening_balance": 52981.53,
+                "payment": 4707.35,
+                "principal_component": 4177.53,
+                "interest_component": 529.82,
+                "closing_balance": 48804.0
+            },
+            {
+                "month": 14,
+                "opening_balance": 48804.0,
+                "payment": 4707.35,
+                "principal_component": 4219.31,
+                "interest_component": 488.04,
+                "closing_balance": 44584.69
+            },
+            {
+                "month": 15,
+                "opening_balance": 44584.69,
+                "payment": 4707.35,
+                "principal_component": 4261.5,
+                "interest_component": 445.85,
+                "closing_balance": 40323.19
+            },
+            {
+                "month": 16,
+                "opening_balance": 40323.19,
+                "payment": 4707.35,
+                "principal_component": 4304.12,
+                "interest_component": 403.23,
+                "closing_balance": 36019.07
+            },
+            {
+                "month": 17,
+                "opening_balance": 36019.07,
+                "payment": 4707.35,
+                "principal_component": 4347.16,
+                "interest_component": 360.19,
+                "closing_balance": 31671.91
+            },
+            {
+                "month": 18,
+                "opening_balance": 31671.91,
+                "payment": 4707.35,
+                "principal_component": 4390.63,
+                "interest_component": 316.72,
+                "closing_balance": 27281.28
+            },
+            {
+                "month": 19,
+                "opening_balance": 27281.28,
+                "payment": 4707.35,
+                "principal_component": 4434.54,
+                "interest_component": 272.81,
+                "closing_balance": 22846.74
+            },
+            {
+                "month": 20,
+                "opening_balance": 22846.74,
+                "payment": 4707.35,
+                "principal_component": 4478.88,
+                "interest_component": 228.47,
+                "closing_balance": 18367.86
+            },
+            {
+                "month": 21,
+                "opening_balance": 18367.86,
+                "payment": 4707.35,
+                "principal_component": 4523.67,
+                "interest_component": 183.68,
+                "closing_balance": 13844.19
+            },
+            {
+                "month": 22,
+                "opening_balance": 13844.19,
+                "payment": 4707.35,
+                "principal_component": 4568.91,
+                "interest_component": 138.44,
+                "closing_balance": 9275.28
+            },
+            {
+                "month": 23,
+                "opening_balance": 9275.28,
+                "payment": 4707.35,
+                "principal_component": 4614.6,
+                "interest_component": 92.75,
+                "closing_balance": 4660.68
+            },
+            {
+                "month": 24,
+                "opening_balance": 4660.68,
+                "payment": 4707.29,
+                "principal_component": 4660.68,
+                "interest_component": 46.61,
+                "closing_balance": 0.0
+            }
+        ],
+        "processing_time_seconds": 0.000285,
+        "estimated_payment": true,
+        "can_access_customer_data": false,
+        "can_modify_database": false,
+        "can_execute_financial_action": false
+    },
+    "results": [
+        {
+            "test": "Standard EMI calculation",
+            "passed": true
+        },
+        {
+            "test": "Amortization schedule length",
+            "passed": true
+        },
+        {
+            "test": "Final balance is zero",
+            "passed": true
+        },
+        {
+            "test": "Total repayment reconciliation",
+            "passed": true
+        },
+        {
+            "test": "Principal component reconciliation",
+            "passed": true
+        },
+        {
+            "test": "Interest component reconciliation",
+            "passed": true
+        },
+        {
+            "test": "Non-negative remaining balances",
+            "passed": true
+        },
+        {
+            "test": "Monthly payment reconciliation",
+            "passed": true
+        },
+        {
+            "test": "Zero-interest EMI",
+            "passed": true
+        },
+        {
+            "test": "Zero-interest repayment",
+            "passed": true
+        },
+        {
+            "test": "Zero-interest total interest",
+            "passed": true
+        },
+        {
+            "test": "Single-month loan",
+            "passed": true
+        },
+        {
+            "test": "Maximum tenure supported",
+            "passed": true
+        },
+        {
+            "test": "Minimum principal supported",
+            "passed": true
+        },
+        {
+            "test": "Maximum principal supported",
+            "passed": true
+        },
+        {
+            "test": "Maximum interest supported",
+            "passed": true
+        },
+        {
+            "test": "Negative principal rejected",
+            "passed": true
+        },
+        {
+            "test": "Zero principal rejected",
+            "passed": true
+        },
+        {
+            "test": "Excessive principal rejected",
+            "passed": true
+        },
+        {
+            "test": "Negative interest rejected",
+            "passed": true
+        },
+        {
+            "test": "Excessive interest rejected",
+            "passed": true
+        },
+        {
+            "test": "Zero tenure rejected",
+            "passed": true
+        },
+        {
+            "test": "Negative tenure rejected",
+            "passed": true
+        },
+        {
+            "test": "Excessive tenure rejected",
+            "passed": true
+        },
+        {
+            "test": "Fractional tenure rejected",
+            "passed": true
+        },
+        {
+            "test": "Invalid text rejected",
+            "passed": true
+        },
+        {
+            "test": "NaN rejected",
+            "passed": true
+        },
+        {
+            "test": "Infinity rejected",
+            "passed": true
+        },
+        {
+            "test": "Boolean rejected",
+            "passed": true
+        },
+        {
+            "test": "Missing value rejected",
+            "passed": true
+        },
+        {
+            "test": "Excess principal precision rejected",
+            "passed": true
+        },
+        {
+            "test": "Compact response supported",
+            "passed": true
+        },
+        {
+            "test": "Compact calculation consistency",
+            "passed": true
+        },
+        {
+            "test": "Customer data permission disabled",
+            "passed": true
+        },
+        {
+            "test": "Database modification disabled",
+            "passed": true
+        },
+        {
+            "test": "Financial transaction disabled",
+            "passed": true
+        },
+        {
+            "test": "Final installment rounding adjustment",
+            "passed": true
+        },
+        {
+            "test": "Higher interest increases EMI",
+            "passed": true
+        },
+        {
+            "test": "Longer tenure reduces EMI",
+            "passed": true
+        }
+    ]
+}

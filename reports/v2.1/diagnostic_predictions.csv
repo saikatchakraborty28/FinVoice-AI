@@ -1,0 +1,46 @@
+﻿text,language,intent,v1_prediction,v2_prediction,confidence,final_prediction,correct,V1.0 Baseline_prediction,V1.0 Baseline_correct,V2.0 Raw SVM_prediction,V2.0 Raw SVM_correct,V2.0 Calibrated_prediction,V2.0 Calibrated_correct
+Hi is anyone available,en,greeting,greeting,greeting,0.6254480078841841,greeting,True,greeting,True,greeting,True,greeting,True
+हाय कोई है,hi,greeting,payment_due,payment_due,0.41263026068548436,payment_due,False,payment_due,False,payment_due,False,payment_due,False
+হ্যালো কেউ আছেন,bn,greeting,greeting,greeting,0.7151504114010574,greeting,True,greeting,True,greeting,True,greeting,True
+That is all for today bye,en,goodbye,out_of_scope,out_of_scope,0.43238571022394956,out_of_scope,False,out_of_scope,False,goodbye,True,out_of_scope,False
+आज के लिए बस इतना ही,hi,goodbye,loan_eligibility,goodbye,0.3381915602630041,clarification_required,True,loan_eligibility,False,loan_eligibility,False,goodbye,True
+আজ আর কিছু জানার নেই বিদায়,bn,goodbye,goodbye,goodbye,0.7001590806596188,goodbye,True,goodbye,True,goodbye,True,goodbye,True
+I need funds for my wedding without collateral,en,personal_loan,personal_loan,personal_loan,0.2549951441398713,clarification_required,True,personal_loan,True,payment_due,False,personal_loan,True
+शादी के खर्च के लिए बिना गिरवी पैसे चाहिए,hi,personal_loan,personal_loan,personal_loan,0.27718492324038074,clarification_required,True,personal_loan,True,personal_loan,True,personal_loan,True
+বিয়ের খরচের জন্য জামানত ছাড়া টাকা চাই,bn,personal_loan,loan_foreclosure,personal_loan,0.3576318934388814,clarification_required,True,loan_foreclosure,False,personal_loan,True,personal_loan,True
+Can I use my gold bangles to borrow cash,en,gold_loan,gold_loan,gold_loan,0.5651706268156466,gold_loan,True,gold_loan,True,gold_loan,True,gold_loan,True
+सोने की चूड़ियों पर पैसे मिलेंगे क्या,hi,gold_loan,gold_loan,gold_loan,0.4028355199521968,gold_loan,True,gold_loan,True,gold_loan,True,gold_loan,True
+সোনার চুড়ি রেখে টাকা ধার পাব কি,bn,gold_loan,gold_loan,gold_loan,0.24253061934323927,clarification_required,True,gold_loan,True,gold_loan,True,gold_loan,True
+Will my low salary affect my chances of qualifying,en,loan_eligibility,loan_status,emi_status,0.3556143847081299,clarification_required,False,loan_status,False,loan_status,False,emi_status,False
+कम वेतन होने पर ऋण मिल पाएगा क्या,hi,loan_eligibility,gold_loan,gold_loan,0.16987488052633037,clarification_required,False,gold_loan,False,gold_loan,False,gold_loan,False
+কম বেতন হলে ঋণ পাওয়ার যোগ্য হব কি,bn,loan_eligibility,loan_eligibility,emi_status,0.22756884210114067,clarification_required,False,loan_eligibility,True,loan_eligibility,True,emi_status,False
+What annual percentage rate would I pay,en,interest_rate,interest_rate,interest_rate,0.641552097727572,interest_rate,True,interest_rate,True,interest_rate,True,interest_rate,True
+मुझे साल में कितने प्रतिशत ब्याज देना होगा,hi,interest_rate,interest_rate,interest_rate,0.7067481170306746,interest_rate,True,interest_rate,True,interest_rate,True,interest_rate,True
+বছরে কত শতাংশ হারে সুদ দিতে হবে,bn,interest_rate,interest_rate,payment_due,0.30731748731097785,clarification_required,False,interest_rate,True,interest_rate,True,payment_due,False
+Work out the monthly repayment on 80000 rupees,en,emi_calculation,emi_calculation,emi_calculation,0.5205064075472047,emi_calculation,True,emi_calculation,True,emi_calculation,True,emi_calculation,True
+80000 रुपये की मासिक किस्त का हिसाब लगाएं,hi,emi_calculation,emi_calculation,emi_calculation,0.6471178852364895,emi_calculation,True,emi_calculation,True,emi_calculation,True,emi_calculation,True
+80000 টাকার মাসিক কিস্তি হিসাব করে দিন,bn,emi_calculation,emi_calculation,emi_calculation,0.6551792376688602,emi_calculation,True,emi_calculation,True,emi_calculation,True,emi_calculation,True
+Did yesterday's installment reach your account,en,emi_status,emi_status,goodbye,0.32303215092569365,clarification_required,False,emi_status,True,goodbye,False,goodbye,False
+कल भेजी गई किस्त आपके खाते में पहुंची क्या,hi,emi_status,emi_status,emi_status,0.2508002756809121,clarification_required,True,emi_status,True,emi_status,True,emi_status,True
+গতকালের কিস্তি আপনাদের অ্যাকাউন্টে পৌঁছেছে কি,bn,emi_status,emi_status,emi_status,0.31471438690297066,clarification_required,True,emi_status,True,emi_status,True,emi_status,True
+How many days are left before my next installment,en,payment_due,payment_due,payment_due,0.35202653081078367,clarification_required,True,payment_due,True,payment_due,True,payment_due,True
+अगली किस्त देने में कितने दिन बाकी हैं,hi,payment_due,payment_due,payment_due,0.48642182333775785,payment_due,True,payment_due,True,payment_due,True,payment_due,True
+পরের কিস্তি দেওয়ার আর কত দিন বাকি,bn,payment_due,payment_due,payment_due,0.33579854783802193,clarification_required,True,payment_due,True,payment_due,True,payment_due,True
+Is my borrowing request awaiting approval,en,loan_status,loan_status,loan_status,0.324485067856476,clarification_required,True,loan_status,True,payment_due,False,loan_status,True
+क्या मेरा ऋण अनुरोध मंजूरी का इंतजार कर रहा है,hi,loan_status,loan_status,loan_status,0.6498015068320115,loan_status,True,loan_status,True,loan_status,True,loan_status,True
+আমার ঋণের অনুরোধ কি অনুমোদনের অপেক্ষায় আছে,bn,loan_status,loan_status,loan_status,0.6935388083400698,loan_status,True,loan_status,True,loan_status,True,loan_status,True
+Should I bring my salary slips and identity card,en,loan_documents,payment_due,loan_documents,0.6390810138600637,loan_documents,True,payment_due,False,loan_documents,True,loan_documents,True
+क्या वेतन पर्ची और पहचान पत्र लेकर आना होगा,hi,loan_documents,loan_documents,interest_rate,0.1673058894985553,clarification_required,False,loan_documents,True,loan_eligibility,False,interest_rate,False
+বেতনের স্লিপ আর পরিচয়পত্র নিয়ে আসতে হবে কি,bn,loan_documents,loan_documents,goodbye,0.23140594590911728,clarification_required,False,loan_documents,True,loan_documents,True,goodbye,False
+I want to pay off the entire remaining debt today,en,loan_foreclosure,loan_foreclosure,complaint,0.30127379404916327,clarification_required,False,loan_foreclosure,True,loan_foreclosure,True,complaint,False
+आज ही पूरा बचा हुआ कर्ज चुकाना है,hi,loan_foreclosure,loan_foreclosure,emi_status,0.1913969397758283,clarification_required,False,loan_foreclosure,True,loan_foreclosure,True,emi_status,False
+আজই সম্পূর্ণ বাকি ঋণ শোধ করতে চাই,bn,loan_foreclosure,loan_foreclosure,loan_foreclosure,0.5021259355378577,loan_foreclosure,True,loan_foreclosure,True,loan_foreclosure,True,loan_foreclosure,True
+Your company deducted more money than agreed,en,complaint,greeting,goodbye,0.6039066937266985,goodbye,False,greeting,False,goodbye,False,goodbye,False
+आपकी कंपनी ने तय रकम से ज्यादा पैसे काटे,hi,complaint,human_agent,greeting,0.28663898128692283,clarification_required,False,human_agent,False,complaint,True,greeting,False
+আপনাদের কোম্পানি নির্ধারিত টাকার চেয়ে বেশি কেটেছে,bn,complaint,loan_foreclosure,out_of_scope,0.1757878178670767,clarification_required,False,loan_foreclosure,False,complaint,True,out_of_scope,False
+Put me through to your branch manager,en,human_agent,human_agent,goodbye,0.46254694043914213,goodbye,False,human_agent,True,human_agent,True,goodbye,False
+मुझे शाखा प्रबंधक से बात कराइए,hi,human_agent,human_agent,human_agent,0.6778511531460865,human_agent,True,human_agent,True,human_agent,True,human_agent,True
+আমাকে শাখা ব্যবস্থাপকের সঙ্গে কথা বলিয়ে দিন,bn,human_agent,human_agent,human_agent,0.4502710262177991,human_agent,True,human_agent,True,human_agent,True,human_agent,True
+Explain how to cook biryani,en,out_of_scope,human_agent,greeting,0.41892801537067414,greeting,False,human_agent,False,greeting,False,greeting,False
+बिरयानी बनाने की विधि बताओ,hi,out_of_scope,emi_calculation,complaint,0.23124467843043273,clarification_required,False,emi_calculation,False,emi_calculation,False,complaint,False
+বিরিয়ানি রান্নার পদ্ধতি বলুন,bn,out_of_scope,payment_due,loan_foreclosure,0.3319206822166646,clarification_required,False,payment_due,False,loan_foreclosure,False,loan_foreclosure,False

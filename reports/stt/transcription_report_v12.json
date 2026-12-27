@@ -1,0 +1,50 @@
+{
+    "version": "1.2",
+    "model": "faster-whisper-base",
+    "device": "cpu",
+    "compute_type": "int8",
+    "beam_size": 5,
+    "text": "When is my next EMI payment due?",
+    "preliminary_text": "When is my next EMI command you?",
+    "language": "en",
+    "language_name": "English",
+    "language_detection_mode": "automatic",
+    "language_probability": 0.6746,
+    "language_probability_measured": true,
+    "accepted": true,
+    "reason": "transcription_safety_passed",
+    "next_action": "classify_intent",
+    "safety": {
+        "passed": true,
+        "reason": "transcription_safety_passed",
+        "script_distribution": {
+            "en": 1.0
+        }
+    },
+    "audio": {
+        "sample_rate": 16000,
+        "channels": 1,
+        "duration": 5.0,
+        "samples": 80000,
+        "rms_amplitude": 0.022542,
+        "normalized_peak": 0.75,
+        "normalized_rms": 0.058174
+    },
+    "duration_after_vad": 3.512,
+    "model_load_time": 0.6975,
+    "language_detection_time": 2.7892,
+    "decoding_time": 1.0443,
+    "processing_time": 3.836,
+    "real_time_factor": 0.7672,
+    "faster_than_real_time": true,
+    "segment_count": 1,
+    "segments": [
+        {
+            "start": 1.49,
+            "end": 22.49,
+            "text": "When is my next EMI payment due?",
+            "avg_logprob": -0.4477,
+            "no_speech_probability": 0.0262
+        }
+    ]
+}

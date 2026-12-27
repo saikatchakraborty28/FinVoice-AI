@@ -1,0 +1,96 @@
+{
+    "project": "FinVoice AI",
+    "report_version": "1.0",
+    "task_id": "04.7.8",
+    "generated_at": "2026-12-07T15:28:28.417229+00:00",
+    "component_versions": {
+        "intent_classifier": "2.2",
+        "speech_to_text": "1.3.1",
+        "stt_safety": "1.3",
+        "input_handler": "1.0",
+        "input_pipeline": "1.0"
+    },
+    "regression_summary": {
+        "expected_tests": 197,
+        "total_tests": 197,
+        "passed": 197,
+        "failed": 0,
+        "errors": 0,
+        "skipped": 0,
+        "success_rate": 100.0,
+        "execution_time_seconds": 4.147
+    },
+    "module_results": {
+        "test_input_pipeline": {
+            "total": 69,
+            "passed": 69,
+            "failed": 0,
+            "errors": 0,
+            "skipped": 0,
+            "execution_time": 2.804,
+            "success_rate": 100.0
+        },
+        "test_intent_classifier": {
+            "total": 76,
+            "passed": 76,
+            "failed": 0,
+            "errors": 0,
+            "skipped": 0,
+            "execution_time": 0.221,
+            "success_rate": 100.0
+        },
+        "test_stt_safety_v13": {
+            "total": 35,
+            "passed": 35,
+            "failed": 0,
+            "errors": 0,
+            "skipped": 0,
+            "execution_time": 0.037,
+            "success_rate": 100.0
+        },
+        "test_stt_v131": {
+            "total": 17,
+            "passed": 17,
+            "failed": 0,
+            "errors": 0,
+            "skipped": 0,
+            "execution_time": 0.017,
+            "success_rate": 100.0
+        }
+    },
+    "supported_languages": [
+        "English",
+        "Hindi",
+        "Bengali"
+    ],
+    "supported_input_modes": [
+        "voice",
+        "text"
+    ],
+    "verified_capabilities": [
+        "Text validation and normalization",
+        "Multilingual typed input",
+        "Simulated confirmed voice input",
+        "Automatic typed fallback",
+        "Intent classification",
+        "Confidence-based routing",
+        "Account verification routing",
+        "Unconfirmed input rejection",
+        "Unsupported action restriction",
+        "Session termination"
+    ],
+    "known_limitations": [
+        "Multilingual STT accuracy requires improvement.",
+        "Voice integration tests use simulated recordings.",
+        "Regression success does not equal ML accuracy.",
+        "Customer authentication is not implemented.",
+        "Financial execution remains disabled.",
+        "Production readiness has not been established."
+    ],
+    "approval": {
+        "regression_passed": true,
+        "prototype_integration_approved": true,
+        "production_approved": false,
+        "ready_for_task_05": true
+    }
+}

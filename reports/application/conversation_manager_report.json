@@ -1,0 +1,122 @@
+{
+    "project": "FinVoice AI",
+    "task": "08.3",
+    "component": "Multilingual Conversation Management",
+    "version": "1.1",
+    "configuration": {
+        "project": "FinVoice AI",
+        "version": "1.0",
+        "project_root": "D:\\FinVoice-AI",
+        "language": "auto",
+        "input_mode": "menu",
+        "supported_languages": [
+            "auto",
+            "en",
+            "hi",
+            "bn"
+        ],
+        "speech_enabled": true,
+        "offline_only": false,
+        "private_text_only": false,
+        "online_public_tts_enabled": true,
+        "private_offline_tts_enabled": true,
+        "online_private_tts_enabled": false,
+        "financial_transactions_enabled": false,
+        "synthetic_demo_only": true,
+        "database_path": "D:\\FinVoice-AI\\data\\finvoice.db",
+        "knowledge_base_path": "D:\\FinVoice-AI\\knowledge_base\\financial_kb.json",
+        "intent_model_directory": "D:\\FinVoice-AI\\models\\v2.2",
+        "stt_model_directory": "D:\\FinVoice-AI\\models\\stt\\base",
+        "audio_runtime_directory": "D:\\FinVoice-AI\\audio\\tts_runtime",
+        "report_directory": "D:\\FinVoice-AI\\reports\\application"
+    },
+    "summary": {
+        "total_tests": 6,
+        "passed": 6,
+        "failed": 0,
+        "success_rate": 100.0,
+        "neural_speech_successes": 6,
+        "execution_time_seconds": 76.558738,
+        "approved": true
+    },
+    "results": [
+        {
+            "test": "language_switch_en",
+            "passed": true,
+            "speech_status": "success",
+            "speech_engine": "edge-neural"
+        },
+        {
+            "test": "financial_response_en",
+            "language": "en",
+            "expected_source": "KB004",
+            "source_match": true,
+            "response_available": true,
+            "financial_safety": true,
+            "correct_language": true,
+            "business_status": "generated",
+            "next_action": "continue_session",
+            "session_active": true,
+            "authorized": false,
+            "database_modified": false,
+            "confirmation_preserved": true,
+            "speech_status": "success",
+            "speech_engine": "edge-neural",
+            "speech_content_type": "approved_public",
+            "processing_time": 12.849616,
+            "passed": true
+        },
+        {
+            "test": "language_switch_hi",
+            "passed": true,
+            "speech_status": "success",
+            "speech_engine": "edge-neural"
+        },
+        {
+            "test": "financial_response_hi",
+            "language": "hi",
+            "expected_source": "KB001",
+            "source_match": true,
+            "response_available": true,
+            "financial_safety": true,
+            "correct_language": true,
+            "business_status": "generated",
+            "next_action": "request_confirmation",
+            "session_active": true,
+            "authorized": false,
+            "database_modified": false,
+            "confirmation_preserved": true,
+            "speech_status": "success",
+            "speech_engine": "edge-neural",
+            "speech_content_type": "approved_public",
+            "processing_time": 25.17204,
+            "passed": true
+        },
+        {
+            "test": "language_switch_bn",
+            "passed": true,
+            "speech_status": "success",
+            "speech_engine": "edge-neural"
+        },
+        {
+            "test": "financial_response_bn",
+            "language": "bn",
+            "expected_source": "KB002",
+            "source_match": true,
+            "response_available": true,
+            "financial_safety": true,
+            "correct_language": true,
+            "business_status": "generated",
+            "next_action": "request_confirmation",
+            "session_active": true,
+            "authorized": false,
+            "database_modified": false,
+            "confirmation_preserved": true,
+            "speech_status": "success",
+            "speech_engine": "edge-neural",
+            "speech_content_type": "approved_public",
+            "processing_time": 24.371217,
+            "passed": true
+        }
+    ]
+}

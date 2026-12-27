@@ -1,0 +1,111 @@
+{
+    "project": "FinVoice AI",
+    "task": "06.1",
+    "component": "SQLite Database Service",
+    "statistics": {
+        "database_service_version": "1.0",
+        "database_path": "D:\\FinVoice-AI\\data\\finvoice.db",
+        "database_size_bytes": 28672,
+        "total_customers": 5,
+        "total_loans": 5,
+        "total_complaints": 0,
+        "schema_validated": true,
+        "integrity_check_passed": true,
+        "foreign_key_check_passed": true,
+        "read_only": true,
+        "initialization_time_seconds": 0.00948
+    },
+    "summary": {
+        "total_tests": 14,
+        "passed": 14,
+        "failed": 0,
+        "success_rate": 100.0,
+        "approved": true
+    },
+    "results": [
+        {
+            "test": "Database schema and integrity",
+            "passed": true,
+            "error": null,
+            "duration_seconds": 0.000767
+        },
+        {
+            "test": "Existing customer lookup",
+            "passed": true,
+            "error": null,
+            "duration_seconds": 0.000922
+        },
+        {
+            "test": "Unknown customer rejection",
+            "passed": true,
+            "error": null,
+            "duration_seconds": 0.000436
+        },
+        {
+            "test": "Customer identifier normalization",
+            "passed": true,
+            "error": null,
+            "duration_seconds": 0.000355
+        },
+        {
+            "test": "Customer loan retrieval",
+            "passed": true,
+            "error": null,
+            "duration_seconds": 0.000428
+        },
+        {
+            "test": "Valid customer and loan relationship",
+            "passed": true,
+            "error": null,
+            "duration_seconds": 0.001086
+        },
+        {
+            "test": "Cross-customer loan lookup blocked",
+            "passed": true,
+            "error": null,
+            "duration_seconds": 0.001163
+        },
+        {
+            "test": "Unknown loan rejection",
+            "passed": true,
+            "error": null,
+            "duration_seconds": 0.000652
+        },
+        {
+            "test": "Unknown customer loan list",
+            "passed": true,
+            "error": null,
+            "duration_seconds": 0.000521
+        },
+        {
+            "test": "Complaint retrieval",
+            "passed": true,
+            "error": null,
+            "duration_seconds": 0.000476
+        },
+        {
+            "test": "SQL injection input rejection",
+            "passed": true,
+            "error": null,
+            "duration_seconds": 1e-05
+        },
+        {
+            "test": "Read-only database protection",
+            "passed": true,
+            "error": null,
+            "duration_seconds": 0.001251
+        },
+        {
+            "test": "Expected synthetic customer count",
+            "passed": true,
+            "error": null,
+            "duration_seconds": 0.000726
+        },
+        {
+            "test": "Expected synthetic loan count",
+            "passed": true,
+            "error": null,
+            "duration_seconds": 0.001207
+        }
+    ]
+}

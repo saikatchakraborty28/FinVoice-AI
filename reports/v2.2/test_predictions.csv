@@ -1,0 +1,91 @@
+﻿text,intent,language,split,source,group_id,prediction,confidence,accepted,correct
+नमस्कार,greeting,hi,legacy_test,v2_base,V22_G0000,greeting,0.9968917399000131,True,True
+ब्याज दर फिक्स है या फ्लोटिंग,interest_rate,hi,legacy_test,v2_base,V22_G0010,interest_rate,0.99945401494904,True,True
+am i eligible for a loan,loan_eligibility,en,legacy_test,v2_base,V22_G0015,loan_eligibility,0.9650971777250161,True,True
+কিস্তির পেমেন্ট স্ট্যাটাস দেখুন,emi_status,bn,legacy_test,v2_base,V22_G0018,emi_status,0.6878309734901941,False,True
+i want to borrow money for personal expenses,personal_loan,en,legacy_test,v2_base,V22_G0021,personal_loan,0.9992016575287445,True,True
+my payment was incorrectly recorded,complaint,en,legacy_test,v2_base,V22_G0022,emi_status,0.6828940812678163,False,False
+what are the prepayment charges,loan_foreclosure,en,legacy_test,v2_base,V22_G0023,loan_foreclosure,0.7785472779191565,True,True
+मेरी किस्त का स्टेटस बताइए,emi_status,hi,legacy_test,v2_base,V22_G0024,emi_status,0.49320769825470606,False,True
+अगला भुगतान कब करना है,payment_due,hi,legacy_test,v2_base,V22_G0037,payment_due,0.5132141344128958,False,True
+लोन दस्तावेजों की सूची बताइए,loan_documents,hi,legacy_test,v2_base,V22_G0039,loan_documents,0.9576824656366875,True,True
+পুরো ঋণ পরিশোধ করতে চাই,loan_foreclosure,bn,legacy_test,v2_base,V22_G0045,loan_foreclosure,0.9281864225240963,True,True
+ईएमआई कैलकुलेटर दिखाइए,emi_calculation,hi,legacy_test,v2_base,V22_G0051,emi_status,0.9081054459288381,True,False
+show my emi payment history,emi_status,en,legacy_test,v2_base,V22_G0052,emi_status,0.49673917557671027,False,True
+क्या पिछला भुगतान मिला,emi_status,hi,legacy_test,v2_base,V22_G0053,emi_status,0.986139765267705,True,True
+পরবর্তী কিস্তি কবে দিতে হবে,payment_due,bn,legacy_test,v2_base,V22_G0054,payment_due,0.8953814787055967,True,True
+क्या आप पर्सनल लोन देते हैं,personal_loan,hi,legacy_test,v2_base,V22_G0056,personal_loan,0.7976763148009938,True,True
+নমস্কার,greeting,bn,legacy_test,v2_base,V22_G0060,greeting,0.9905490974300224,True,True
+আপনারা কি পার্সোনাল লোন দেন,personal_loan,bn,legacy_test,v2_base,V22_G0062,personal_loan,0.973458727196159,True,True
+সুদের হার স্থির না পরিবর্তনশীল,interest_rate,bn,legacy_test,v2_base,V22_G0066,interest_rate,0.999752207833477,True,True
+ঋণের যোগ্যতার শর্ত কী,loan_eligibility,bn,legacy_test,v2_base,V22_G0068,loan_eligibility,0.991936745697732,True,True
+can i borrow money against gold,gold_loan,en,legacy_test,v2_base,V22_G0076,gold_loan,0.9986297710745868,True,True
+मुझे गोल्ड लोन चाहिए,gold_loan,hi,legacy_test,v2_base,V22_G0078,gold_loan,0.9731205283343013,True,True
+मेरे लोन का स्टेटस बताइए,loan_status,hi,legacy_test,v2_base,V22_G0081,complaint,0.5585271247039204,False,False
+is income proof necessary,loan_documents,en,legacy_test,v2_base,V22_G0090,loan_documents,0.7331313808680485,True,True
+i want to estimate monthly repayments,emi_calculation,en,legacy_test,v2_base,V22_G0091,emi_calculation,0.9588126591204796,True,True
+प्रतिनिधि से संपर्क कराइए,human_agent,hi,legacy_test,v2_base,V22_G0095,human_agent,0.994471858737306,True,True
+calculate emi for one lakh rupees,emi_calculation,en,legacy_test,v2_base,V22_G0099,emi_calculation,0.9897687404620151,True,True
+আমার ইএমআই হিসাব করুন,emi_calculation,bn,legacy_test,v2_base,V22_G0106,emi_calculation,0.9855934602980316,True,True
+ঋণের আবেদন ট্র্যাক করুন,loan_status,bn,legacy_test,v2_base,V22_G0111,loan_status,0.9552975015013163,True,True
+how much interest do you charge,interest_rate,en,legacy_test,v2_base,V22_G0112,interest_rate,0.986321238380513,True,True
+गाना चलाओ,out_of_scope,hi,legacy_test,v2_base,V22_G0118,out_of_scope,0.18339552311347176,False,True
+আমার পেমেন্ট ভুলভাবে নথিভুক্ত হয়েছে,complaint,bn,legacy_test,v2_base,V22_G0119,emi_status,0.7379538638054317,True,False
+सुप्रभात,greeting,hi,legacy_test,v2_base,V22_G0120,out_of_scope,0.16990210670337266,False,False
+how does a gold loan work,gold_loan,en,legacy_test,v2_base,V22_G0128,gold_loan,0.9884743552535735,True,True
+ঋণ ফোরক্লোজার কীভাবে করব,loan_foreclosure,bn,legacy_test,v2_base,V22_G0129,out_of_scope,0.7599570457722432,True,False
+मुझसे गलत शुल्क लिया गया,complaint,hi,legacy_test,v2_base,V22_G0135,complaint,0.9964660476153017,True,True
+আমার গোল্ড লোন দরকার,gold_loan,bn,legacy_test,v2_base,V22_G0139,gold_loan,0.8416143098086103,True,True
+क्या लोन जल्दी बंद कर सकता हूं,loan_foreclosure,hi,legacy_test,v2_base,V22_G0152,loan_foreclosure,0.9936140371864487,True,True
+when is my next payment due,payment_due,en,legacy_test,v2_base,V22_G0154,payment_due,0.9970704294284888,True,True
+আপনার দিন ভালো কাটুক,goodbye,bn,legacy_test,v2_base,V22_G0159,goodbye,0.6991356502060676,False,True
+मेरी ईएमआई की गणना करें,emi_calculation,hi,legacy_test,v2_base,V22_G0161,emi_calculation,0.7806932266682098,True,True
+बातचीत समाप्त करें,goodbye,hi,legacy_test,v2_base,V22_G0168,goodbye,0.7664534777841866,True,True
+ঋণের জন্য কত আয় দরকার,loan_eligibility,bn,legacy_test,v2_base,V22_G0172,loan_eligibility,0.8846863639631952,True,True
+একজন মানুষের সঙ্গে কথা বলতে চাই,human_agent,bn,legacy_test,v2_base,V22_G0173,human_agent,0.994622618760657,True,True
+मुझे किसी अधिकारी से बात करनी है,human_agent,hi,legacy_test,v2_base,V22_G0180,human_agent,0.9997004434443265,True,True
+लोन के लिए कितनी आय चाहिए,loan_eligibility,hi,legacy_test,v2_base,V22_G0183,loan_eligibility,0.45849587296629074,False,True
+একটি কৌতুক বলুন,out_of_scope,bn,legacy_test,v2_base,V22_G0187,out_of_scope,0.992440455277711,True,True
+see you later,goodbye,en,legacy_test,v2_base,V22_G0188,goodbye,0.997017209975837,True,True
+মাসিক পরিশোধের হিসাব দিন,emi_calculation,bn,legacy_test,v2_base,V22_G0192,emi_calculation,0.9608825787868103,True,True
+क्या मेरा आवेदन लंबित है,loan_status,hi,legacy_test,v2_base,V22_G0199,loan_status,0.9955712456217339,True,True
+ইএমআই দেওয়ার শেষ তারিখ বলুন,payment_due,bn,legacy_test,v2_base,V22_G0210,payment_due,0.9714269038996576,True,True
+what is the cricket score,out_of_scope,en,legacy_test,v2_base,V22_G0214,out_of_scope,0.657751302011264,False,True
+ঋণে কত সুদ দিতে হবে,interest_rate,bn,legacy_test,v2_base,V22_G0219,interest_rate,0.7609253018910329,True,True
+শুভ সন্ধ্যা,greeting,bn,legacy_test,v2_base,V22_G0221,goodbye,0.5039914772360227,False,False
+greetings to you,greeting,en,legacy_test,v2_base,V22_G0228,greeting,0.998968066764586,True,True
+hello customer support,greeting,en,legacy_test,v2_base,V22_G0231,human_agent,0.7429614081841048,True,False
+এখনকার মতো বিদায়,goodbye,bn,legacy_test,v2_base,V22_G0236,goodbye,0.9167896567493449,True,True
+please disconnect the call,goodbye,en,legacy_test,v2_base,V22_G0240,human_agent,0.283654192397823,False,False
+कॉल बंद कर दीजिए,goodbye,hi,legacy_test,v2_base,V22_G0241,goodbye,0.747123497976692,True,True
+बिना गारंटी का पर्सनल लोन चाहिए,personal_loan,hi,legacy_test,v2_base,V22_G0244,personal_loan,0.9987396253395969,True,True
+জরুরি ব্যক্তিগত ঋণ নিতে চাই,personal_loan,bn,legacy_test,v2_base,V22_G0248,personal_loan,0.9997307463808801,True,True
+i want a personal loan for medical expenses,personal_loan,en,legacy_test,v2_base,V22_G0249,personal_loan,0.9982996621865651,True,True
+सोने का हार गिरवी रखना है,gold_loan,hi,legacy_test,v2_base,V22_G0256,gold_loan,0.9948147330210111,True,True
+সোনার হার বন্ধক রাখতে চাই,gold_loan,bn,legacy_test,v2_base,V22_G0257,gold_loan,0.9960199957771869,True,True
+क्या बेरोजगार व्यक्ति लोन ले सकता है,loan_eligibility,hi,legacy_test,v2_base,V22_G0265,human_agent,0.4992865885526185,False,False
+check whether i qualify for borrowing,loan_eligibility,en,legacy_test,v2_base,V22_G0267,loan_eligibility,0.9120198783927638,True,True
+सालाना ब्याज कितना लगता है,interest_rate,hi,legacy_test,v2_base,V22_G0274,interest_rate,0.999317057749986,True,True
+is there a lower interest rate available,interest_rate,en,legacy_test,v2_base,V22_G0276,interest_rate,0.9567111694219856,True,True
+confirm receipt of my installment,emi_status,en,legacy_test,v2_base,V22_G0291,emi_status,0.9959669627937525,True,True
+আমার পেমেন্ট সম্পন্ন হয়েছে কি দেখুন,emi_status,bn,legacy_test,v2_base,V22_G0296,emi_status,0.9609949996308872,True,True
+how much overdue emi do i owe,payment_due,en,legacy_test,v2_base,V22_G0300,emi_calculation,0.49886148948822945,False,False
+आगामी भुगतान की तारीख दिखाएं,payment_due,hi,legacy_test,v2_base,V22_G0304,payment_due,0.9447623595029996,True,True
+has my application been rejected,loan_status,en,legacy_test,v2_base,V22_G0306,loan_status,0.9892311469593666,True,True
+is my application still under review,loan_status,en,legacy_test,v2_base,V22_G0309,loan_status,0.9888839086275404,True,True
+ঋণের টাকা বিতরণ হয়েছে কি,loan_status,bn,legacy_test,v2_base,V22_G0314,emi_status,0.5830557098092494,False,False
+क्या आवेदन के लिए पैन कार्ड चाहिए,loan_documents,hi,legacy_test,v2_base,V22_G0316,loan_status,0.5072710249999086,False,False
+which kyc documents should i submit,loan_documents,en,legacy_test,v2_base,V22_G0318,loan_documents,0.9995336437599446,True,True
+কোন কেওয়াইসি নথি জমা দেব,loan_documents,bn,legacy_test,v2_base,V22_G0320,loan_documents,0.9126793824562063,True,True
+ব্যাংক স্টেটমেন্ট কি প্রয়োজন,loan_documents,bn,legacy_test,v2_base,V22_G0323,loan_documents,0.8705942996284223,True,True
+i want to close my loan account permanently,loan_foreclosure,en,legacy_test,v2_base,V22_G0324,loan_foreclosure,0.5778713159106799,False,True
+समयपूर्व ऋण निपटान की प्रक्रिया बताएं,loan_foreclosure,hi,legacy_test,v2_base,V22_G0331,loan_foreclosure,0.9944239050019861,True,True
+my account was charged twice,complaint,en,legacy_test,v2_base,V22_G0336,complaint,0.9216395651222873,True,True
+আমার অ্যাকাউন্ট থেকে দুবার টাকা কাটা হয়েছে,complaint,bn,legacy_test,v2_base,V22_G0338,complaint,0.9874586317565348,True,True
+आपकी सेवा के खिलाफ शिकायत दर्ज करें,complaint,hi,legacy_test,v2_base,V22_G0340,complaint,0.9915877567850633,True,True
+transfer this call to your staff,human_agent,en,legacy_test,v2_base,V22_G0345,human_agent,0.5613663298948405,False,True
+কলটি কর্মচারীর কাছে ট্রান্সফার করুন,human_agent,bn,legacy_test,v2_base,V22_G0347,goodbye,0.39304792396851035,False,False
+i do not want automated support,human_agent,en,legacy_test,v2_base,V22_G0348,human_agent,0.9856438863916737,True,True
+फुटबॉल मैच किसने जीता,out_of_scope,hi,legacy_test,v2_base,V22_G0355,out_of_scope,0.8494836934956662,True,True
+ফুটবল ম্যাচে কে জিতেছে,out_of_scope,bn,legacy_test,v2_base,V22_G0356,out_of_scope,0.7924424418743822,True,True
+order a pizza for me,out_of_scope,en,legacy_test,v2_base,V22_G0357,human_agent,0.4616610567753532,False,False
