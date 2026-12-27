@@ -1,0 +1,3 @@
+UPI and UPI PIN safety
+
+Unified Payments Interface (UPI) is a real-time bank payment system developed by NPCI. A UPI PIN is a secret used to authorize relevant transactions in a payment application. It must not be revealed to another person, including someone claiming to provide customer support. A request for payment should be checked in the trusted application before authorization. FinVoice AI can explain payments but cannot initiate or authorize a transfer.

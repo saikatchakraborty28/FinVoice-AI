@@ -1,0 +1,3 @@
+Protecting OTPs and financial credentials
+
+Treat a one-time password, banking PIN, card security code and account password as private. An unexpected phone call or message claiming to be from a bank does not prove the caller's identity. Use the organization's official contact channels independently. Do not enter real authentication details into FinVoice AI or share them with someone offering assistance.

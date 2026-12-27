@@ -1,0 +1,85 @@
+{
+    "company": "FinVoice Demo Finance",
+    "version": "1.0.0",
+    "data_type": "synthetic_demo",
+    "documents": [
+        {
+            "id": "KB001",
+            "intent": "personal_loan",
+            "title": "Personal Loan",
+            "content": "Personal loans are unsecured loans used for personal expenses. Approval depends on income, credit history and repayment capacity."
+        },
+        {
+            "id": "KB002",
+            "intent": "gold_loan",
+            "title": "Gold Loan",
+            "content": "A gold loan is a secured loan against eligible gold jewellery. The loan amount depends on gold purity, valuation and applicable lending policies."
+        },
+        {
+            "id": "KB003",
+            "intent": "loan_eligibility",
+            "title": "Loan Eligibility",
+            "content": "Loan eligibility depends on age, income, employment status, credit profile and repayment capacity. Final eligibility requires lender verification."
+        },
+        {
+            "id": "KB004",
+            "intent": "interest_rate",
+            "title": "Interest Rates",
+            "content": "Interest rates depend on the loan product, borrower profile and applicable terms. Confirm the actual rate using an approved loan quotation."
+        },
+        {
+            "id": "KB005",
+            "intent": "emi_calculation",
+            "title": "EMI Calculation",
+            "content": "EMI is the equated monthly installment calculated using the principal amount, annual interest rate and loan tenure in months."
+        },
+        {
+            "id": "KB006",
+            "intent": "emi_status",
+            "title": "EMI Payment Status",
+            "content": "Customers can check installment payment status after successful identity verification."
+        },
+        {
+            "id": "KB007",
+            "intent": "payment_due",
+            "title": "Payment Due Date",
+            "content": "The next payment date and outstanding installment can be retrieved from the verified customer loan record."
+        },
+        {
+            "id": "KB008",
+            "intent": "loan_status",
+            "title": "Loan Application Status",
+            "content": "A loan application may be pending, under review, approved, rejected or disbursed. Customer verification is required before disclosure."
+        },
+        {
+            "id": "KB009",
+            "intent": "loan_documents",
+            "title": "Required Documents",
+            "content": "Loan applications may require identity proof, address proof, income documents and other product-specific documentation."
+        },
+        {
+            "id": "KB010",
+            "intent": "loan_foreclosure",
+            "title": "Loan Foreclosure",
+            "content": "Loan foreclosure means repayment of the outstanding loan before the scheduled tenure ends. Applicable charges depend on the loan agreement and regulations."
+        },
+        {
+            "id": "KB011",
+            "intent": "complaint",
+            "title": "Complaint Registration",
+            "content": "Customers can register a complaint and receive a reference number. Unresolved complaints should be escalated to the appropriate support team."
+        },
+        {
+            "id": "KB012",
+            "intent": "human_agent",
+            "title": "Human Support",
+            "content": "Customers can request human assistance for unresolved, sensitive or complex financial queries."
+        },
+        {
+            "id": "KB013",
+            "intent": "out_of_scope",
+            "title": "Unsupported Queries",
+            "content": "FinVoice AI supports loan enquiries, payment information and financial customer service. Unrelated requests are outside its supported scope."
+        }
+    ]
+}
